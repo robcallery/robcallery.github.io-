@@ -1,6 +1,17 @@
 {
  "posts": [
   {
+   "url": "/football-tales/leeds-3-0-coventry-2026-11-28/",
+   "section": "Football Tales",
+   "date": "2026-11-28",
+   "title": "It’s Raining Goals at Elland Road!",
+   "kick": "Leeds United",
+   "teaser": "Calvert-Lewin heads in a Longstaff free-kick, then Longstaff scores twice: a third straight Premier League win for Leeds.",
+   "standfirst": "Calvert-Lewin heads in a Longstaff free-kick, then Longstaff scores twice: a third straight Premier League win for Leeds.",
+   "dek": "Leeds United 3–0 Coventry City at Elland Road: a Calvert-Lewin header and a Sean Longstaff double make it three Premier League wins in a row.",
+   "thumb": "<svg viewBox=\"0 0 1200 630\" preserveAspectRatio=\"xMidYMid slice\" aria-hidden=\"true\" focusable=\"false\"><defs><linearGradient id=\"ft6g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1838\"/><stop offset=\"1\" stop-color=\"#1d428a\"/></linearGradient></defs><rect width=\"1200\" height=\"630\" fill=\"url(#ft6g)\"/><rect x=\"1020\" y=\"0\" width=\"60\" height=\"630\" fill=\"#ffffff\" opacity=\".9\"/><rect x=\"1080\" y=\"0\" width=\"60\" height=\"630\" fill=\"#ffcd00\" opacity=\".9\"/><rect x=\"1140\" y=\"0\" width=\"60\" height=\"630\" fill=\"#1d428a\" opacity=\".9\"/><rect x=\"40\" y=\"40\" width=\"330\" height=\"62\" rx=\"6\" fill=\"#ffcd00\"/><text x=\"205\" y=\"86\" text-anchor=\"middle\" font-family=\"Bebas Neue,Impact,sans-serif\" font-size=\"46\" letter-spacing=\"4\" fill=\"#0a1838\" textLength=\"290\" lengthAdjust=\"spacingAndGlyphs\">FOOTBALL TALES</text><text x=\"980\" y=\"86\" text-anchor=\"end\" font-family=\"Bebas Neue,Impact,sans-serif\" font-size=\"44\" letter-spacing=\"4\" fill=\"#ffcd00\">CARD 6</text><g font-family=\"Bebas Neue,Impact,sans-serif\" text-anchor=\"middle\"><rect x=\"60\" y=\"190\" width=\"260\" height=\"230\" rx=\"14\" fill=\"#ffffff\"/><text x=\"190\" y=\"352\" font-size=\"130\" fill=\"#1d428a\" textLength=\"190\" lengthAdjust=\"spacingAndGlyphs\">LEE</text><rect x=\"680\" y=\"190\" width=\"260\" height=\"230\" rx=\"14\" fill=\"#6cace4\"/><text x=\"810\" y=\"352\" font-size=\"130\" fill=\"#ffffff\" textLength=\"190\" lengthAdjust=\"spacingAndGlyphs\">COV</text><text x=\"500\" y=\"360\" font-size=\"170\" fill=\"#fff\" textLength=\"230\" lengthAdjust=\"spacingAndGlyphs\">3–0</text></g><text x=\"60\" y=\"560\" font-family=\"Inter,sans-serif\" font-weight=\"800\" font-size=\"40\" fill=\"#fff\">Elland Road</text></svg>"
+  },
+  {
    "url": "/football-tales/chelsea-1-4-leeds-2026-11-21/",
    "section": "Football Tales",
    "date": "2026-11-21",
