@@ -1,6 +1,17 @@
 {
  "posts": [
   {
+   "url": "/var-and-firkin/bar-talk/holiday-ever-after-disney-world/",
+   "section": "Bar Talk",
+   "date": "2026-11-30",
+   "title": "Holiday Ever After – A Disney World Wish Come True",
+   "kick": "TV & Film",
+   "teaser": "Hallmark’s Walt Disney World Christmas film, watched by someone just back from the parks: last-minute Polynesian bungalows, Mickey on demand and a very odd route round EPCOT.",
+   "standfirst": "A Christmas film or the world’s longest Walt Disney World advert?",
+   "dek": "Bar Talk reviews Holiday Ever After: A Disney World Wish Come True, Hallmark’s Christmas film shot at Walt Disney World, through the eyes of a regular visitor.",
+   "thumb": "<svg viewBox=\"0 0 1200 630\" preserveAspectRatio=\"xMidYMid slice\" aria-hidden=\"true\" focusable=\"false\"><defs><radialGradient id=\"sholidayeverafterdig\" cx=\".35\" cy=\".35\" r=\".9\"><stop offset=\"0\" stop-color=\"#3a4a40\"/><stop offset=\"1\" stop-color=\"#1c2620\"/></radialGradient></defs><rect width=\"1200\" height=\"630\" fill=\"#5a3a1e\"/><rect x=\"22\" y=\"22\" width=\"1156\" height=\"586\" rx=\"10\" fill=\"url(#sholidayeverafterdig)\"/><g fill=\"none\" stroke=\"#f4efe2\" stroke-opacity=\".08\" stroke-width=\"14\"><path d=\"M80 60 q60 40 140 10\"/><path d=\"M340 60 q60 40 140 10\"/><path d=\"M600 60 q60 40 140 10\"/><path d=\"M860 60 q60 40 140 10\"/></g><g transform=\"translate(900 120)\"><path d=\"M0 0 L200 0 L180 380 L20 380 Z\" fill=\"#d9921f\" opacity=\".92\"/><path d=\"M-6 -40 Q20 -80 60 -50 Q100 -90 140 -50 Q180 -80 206 -40 L200 10 L0 10 Z\" fill=\"#f4efe2\"/><path d=\"M0 0 L200 0 L180 380 L20 380 Z\" fill=\"none\" stroke=\"#f4efe2\" stroke-opacity=\".6\" stroke-width=\"6\"/></g><text x=\"70\" y=\"140\" font-family=\"Bebas Neue,Impact,sans-serif\" font-size=\"110\" fill=\"#ffcd00\" letter-spacing=\"4\">BAR TALK</text><text x=\"74\" y=\"200\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"38\" fill=\"#f4efe2\" opacity=\".85\">from the VAR &amp; Firkin</text><text x=\"70\" y=\"560\" font-family=\"Bebas Neue,Impact,sans-serif\" font-size=\"96\" fill=\"#f4efe2\" letter-spacing=\"2\" textLength=\"378\" lengthAdjust=\"spacingAndGlyphs\">TV &amp; FILM</text><rect x=\"74\" y=\"580\" width=\"160\" height=\"8\" fill=\"#ffcd00\"/></svg>"
+  },
+  {
    "url": "/football-tales/leeds-3-0-coventry-2026-11-28/",
    "section": "Football Tales",
    "date": "2026-11-28",
