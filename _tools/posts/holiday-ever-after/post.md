@@ -36,6 +36,18 @@ Apparently, all you need to do is star in a Christmas movie and the usual rules 
 
 Meanwhile, the rest of us are checking My Disney Experience to work out where Mickey is meeting guests and whether the queue is worth sacrificing our next ride for.
 
+## Who’s who in the cast
+
+Leading the way is Lacey Chabert, the reigning queen of Hallmark Christmas films and, for those of us of a certain age, forever Gretchen Wieners from *Mean Girls*. She plays Lindsey, who heads to Walt Disney World with her extended family for Christmas.
+
+Travis Van Winkle plays Philip, who just happens to be on a family trip to Disney World too. Their paths keep crossing around the resort and, slowly but surely, the frost between them starts to thaw. It’s a Hallmark film. You know exactly where this is going.
+
+The supporting cast comes with plenty of Disney credentials. Christy Carlson Romano was the voice of *Kim Possible* and starred in *Even Stevens*, so she’s practically back on home turf. Richard Kind gave us Bing Bong in Pixar’s *Inside Out*, which means somebody in the cast has already made a whole generation cry in a Disney film.
+
+Bryce Durfee (*General Hospital*), Taegen Burns (*The Mighty Ducks: Game Changers*) and Asher Alexander (*Hal & Harper*) round out the families.
+
+Ryan Landels wrote and directed it, and I’d love to know how many meetings he had with Disney about what everything had to be called.
+
 ## Patrick Renna takes the lead… sort of!
 
 It was great to see Patrick Renna, probably best known as Ham Porter from *The Sandlot*, taking on the role of a Jungle Cruise skipper.
