@@ -77,8 +77,15 @@ def leeds_kit(p):
     return p['home']['kit'] if p['home']['name'] == 'Leeds United' else p['away']['kit']
 
 
+def star_team(p):
+    """The star man's club: Leeds United unless the post says otherwise (star.team names the other side)."""
+    want = p['star'].get('team') or 'Leeds United'
+    side = next((p[x] for x in ('home', 'away') if p[x]['name'] == want), None)
+    return (side['name'], side['kit']) if side else ('Leeds United', leeds_kit(p))
+
+
 def star_art(p):
-    s, k = p['star'], leeds_kit(p)
+    s, k = p['star'], star_team(p)[1]
     fill = k[1]; stroke = k[2] if k[0] == 'plain' else '#1d428a'
     if fill.lower() == stroke.lower():
         stroke = '#ffffff'
@@ -97,7 +104,7 @@ def star_card(p):
     return (f'<aside class="tcard" aria-labelledby="sm-h"><div class="tc-in"><p class="tc-top"><span>Star man</span><span>MD{p["matchday"]}</span></p>'
             f'<div class="tc-art">{star_art(p)}<span class="tc-no" aria-hidden="true"></span></div>'
             f'<h2 class="tc-name" id="sm-h"><span class="vh">Star man: </span><small>{esc(s["first"])}</small>{esc(s["last"])}</h2>'
-            f'<p class="tc-pos">{esc(s["pos"])} · Leeds United</p><dl class="tc-stats">{stats}</dl><p class="tc-line">{esc(s["line"])}</p></div></aside>')
+            f'<p class="tc-pos">{esc(s["pos"])} · {esc(star_team(p)[0])}</p><dl class="tc-stats">{stats}</dl><p class="tc-line">{esc(s["line"])}</p></div></aside>')
 
 
 def thumb_svg(p, no):

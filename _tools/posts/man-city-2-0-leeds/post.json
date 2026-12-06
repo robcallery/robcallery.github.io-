@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-02",
+ "competition": "Premier League",
+ "season": "26/27",
+ "matchday": 13,
+ "venue": "Etihad Stadium",
+ "attendance": "55,224",
+ "kind": "away",
+ "home": {
+  "name": "Manchester City",
+  "short": "MCI",
+  "kit": [
+   "plain",
+   "#6cabdd",
+   "#ffffff",
+   "#1c2c5b"
+  ]
+ },
+ "away": {
+  "name": "Leeds United",
+  "short": "LEE",
+  "kit": [
+   "plain",
+   "#ffcd00",
+   "#1d428a",
+   "#ffcd00"
+  ]
+ },
+ "score": [
+  2,
+  0
+ ],
+ "scorers": "Fernández 28' · Haaland 40'",
+ "slug": "man-city-2-0-leeds-2026-12-02",
+ "stats": [
+  [
+   "Possession",
+   "51%",
+   "49%"
+  ],
+  [
+   "Shots",
+   11,
+   9
+  ],
+  [
+   "On target",
+   3,
+   1
+  ],
+  [
+   "Corners",
+   5,
+   5
+  ]
+ ],
+ "teaser": "Three wins on the bounce, then a dismal night at the Etihad: one shot on target in 78 minutes, and a Leeds-born Haaland scores his 100th goal there.",
+ "description": "Manchester City 2–0 Leeds United: Enzo Fernández and Erling Haaland score in the first half as City end a five-game winless run and Leeds barely threaten.",
+ "star": {
+  "first": "Erling",
+  "last": "Haaland",
+  "pos": "Forward",
+  "stats": [
+   [
+    "Goal",
+    "40'"
+   ],
+   [
+    "Born in",
+    "Leeds"
+   ],
+   [
+    "City all-time",
+    "2nd"
+   ]
+  ],
+  "line": "Born in Leeds while his dad played for us. His 100th goal at the Etihad.",
+  "big": "100",
+  "caption": "Etihad goals",
+  "team": "Manchester City"
+ },
+ "sources": [
+  [
+   "ESPN: Man City 2-0 Leeds, match stats",
+   "https://www.espn.co.uk/football/match/_/gameId/401879218"
+  ],
+  [
+   "Manchester City: Haaland hits triple milestone",
+   "https://www.mancity.com/news/mens/manchester-city-leeds-united-202627-match-report-63931835"
+  ],
+  [
+   "101 Great Goals: Man City 2-0 Leeds report",
+   "https://www.101greatgoals.com/match-reports/manchester-city-2-0-leeds-report-result-goals/"
+  ]
+ ],
+ "board": [
+  "DISMAL NIGHT",
+  "OVER THE PENNINES",
+  "MCI 2–0 LEE"
+ ],
+ "hub_kick": "Leeds United"
+}
