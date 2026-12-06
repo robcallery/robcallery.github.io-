@@ -186,15 +186,16 @@ def build(folder, dry=False):
     p.setdefault('slug', f'{kit.slugify(h["short"] if False else h["name"].split()[0])}-{sc[0]}-{sc[1]}-{kit.slugify(a["name"].split()[0])}-{p["date"]}')
     slug = p['slug']; url = kit.ORIGIN + BASE + slug + '/'
     cards = album_cards()
-    if any(c['url'] == BASE + slug + '/' for c in cards):
-        cards = [c for c in cards if c['url'] != BASE + slug + '/']
-    no = p.get('card') or (max([c['no'] for c in cards] or [0]) + 1)
+    existing = next((c for c in cards if c['url'] == BASE + slug + '/'), None)   # rebuilding a published card keeps its number
+    cards = [c for c in cards if c['url'] != BASE + slug + '/']
+    no = p.get('card') or (existing['no'] if existing else (max([c['no'] for c in cards] or [0]) + 1))
     prev = max([c for c in cards if c['no'] < no], key=lambda c: c['no'], default=None)
+    later = min([c for c in cards if c['no'] > no], key=lambda c: c['no'], default=None)
     kicker = p.get('kicker') or ('Home day' if p['kind'] == 'home' else 'Away day')
     title_disp = re.sub(r'(\d)\s*–\s*(\d)', lambda m: m.group(1) + WJ + '–' + WJ + m.group(2), title)
 
     # template: the newest match report (it has a scoreboard)
-    tpl_url = next(c['url'] for c in reversed(cards) if c['kind'] in ('home', 'away'))
+    tpl_url = existing['url'] if existing else next(c['url'] for c in reversed(cards) if c['kind'] in ('home', 'away'))
     t = kit.read(tpl_url + 'index.html')
 
     # head
@@ -239,8 +240,9 @@ def build(folder, dry=False):
     # card to card
     pv = (f'<a class="cn-tile cn-prev" href="{prev["url"]}" rel="prev"><span class="cn-k"><span aria-hidden="true">← </span>Previous card</span>'
           f'<span class="cn-no">No. {prev["no"]} · {prev["kicker"]}</span><b>{esc(prev["title"])}</b></a>') if prev else '<div class="cn-tile cn-none"><span class="cn-k">Previous card</span><span>The first card in the album.</span></div>'
-    nav = (f'<nav class="cardnav" aria-label="Card to card">{pv}<a class="cn-album" href="/football-tales/">Back to the album</a>'
-           '<div class="cn-tile cn-none"><span class="cn-k">Next card</span><span>The newest card in the album.</span></div></nav>')
+    nx = (f'<a class="cn-tile cn-next" href="{later["url"]}" rel="next"><span class="cn-k">Next card<span aria-hidden="true"> →</span></span>'
+          f'<span class="cn-no">No. {later["no"]} · {later["kicker"]}</span><b>{esc(later["title"])}</b></a>') if later else '<div class="cn-tile cn-none"><span class="cn-k">Next card</span><span>The newest card in the album.</span></div>'
+    nav = f'<nav class="cardnav" aria-label="Card to card">{pv}<a class="cn-album" href="/football-tales/">Back to the album</a>{nx}</nav>'
     t = re.sub(r'<nav class="cardnav".*?</nav>', lambda m: nav, t, count=1, flags=re.S)
     kit.write(BASE + slug + '/index.html', t)
 
@@ -261,8 +263,10 @@ def build(folder, dry=False):
     # Chronicle, newsstand, sitemap, share image
     kit.Hub.add({'url': BASE + slug + '/', 'section': 'Football Tales', 'date': p['date'], 'title': title, 'kick': p.get('hub_kick', 'Leeds United' if p['kind'] == 'home' else 'Away day'),
                  'teaser': p['teaser'], 'standfirst': p.get('standfirst', p['teaser']), 'dek': desc, 'thumb': thumb_svg(p, no)})
-    newsstand(BASE + slug + '/', title, p.get('board') or kit.wrap(title.upper(), 11)[:3])
-    kit.sitemap_add(BASE + slug + '/', p['date']); kit.sitemap_touch(BASE, p['date'])
+    if not later:   # only the newest card goes on the newsstand and dates the album
+        newsstand(BASE + slug + '/', title, p.get('board') or kit.wrap(title.upper(), 11)[:3])
+        kit.sitemap_touch(BASE, p['date'])
+    kit.sitemap_add(BASE + slug + '/', p['date'])
     kit.og_jpg(og_svg(p, no, title), BASE + slug + '/og.jpg')
     print('Football Tale', no, 'written:', BASE + slug + '/')
     return BASE + slug + '/'
