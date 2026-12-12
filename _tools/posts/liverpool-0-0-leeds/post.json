@@ -1,17 +1,100 @@
-{"date": "2026-12-12", "competition": "Premier League", "season": "26/27", "matchday": 15,
- "venue": "Anfield", "kind": "away",
- "home": {"name": "Liverpool", "short": "LIV", "kit": ["plain", "#c8102e", "#ffffff", "#f6eb61"]},
- "away": {"name": "Leeds United", "short": "LEE", "kit": ["plain", "#ffcd00", "#1d428a", "#ffcd00"]},
- "score": [0, 0], "scorers": "No goals: Trafford six saves",
+{
+ "date": "2026-12-12",
+ "competition": "Premier League",
+ "season": "26/27",
+ "matchday": 15,
+ "venue": "Anfield",
+ "kind": "away",
+ "home": {
+  "name": "Liverpool",
+  "short": "LIV",
+  "kit": [
+   "plain",
+   "#c8102e",
+   "#ffffff",
+   "#f6eb61"
+  ]
+ },
+ "away": {
+  "name": "Leeds United",
+  "short": "LEE",
+  "kit": [
+   "plain",
+   "#ffffff",
+   "#1d428a",
+   "#ffcd00"
+  ]
+ },
+ "score": [
+  0,
+  0
+ ],
+ "scorers": "No goals: Trafford six saves",
  "slug": "liverpool-0-0-leeds-2026-12-12",
- "stats": [["Possession", "51%", "49%"], ["Shots", 18, 12], ["On target", 7, 1], ["Corners", 9, 3]],
+ "stats": [
+  [
+   "Possession",
+   "51%",
+   "49%"
+  ],
+  [
+   "Shots",
+   18,
+   12
+  ],
+  [
+   "On target",
+   7,
+   1
+  ],
+  [
+   "Corners",
+   9,
+   3
+  ]
+ ],
  "teaser": "Liverpool have 18 shots and seven on target, and James Trafford saves the lot: a clean sheet and a point at Anfield.",
  "description": "Liverpool 0–0 Leeds United at Anfield: James Trafford makes six saves to keep a clean sheet and earn Leeds a point.",
- "star": {"first": "James", "last": "Trafford", "pos": "Goalkeeper",
-          "stats": [["Saves", "6"], ["Shots faced", "18"], ["Clean sheet", "Yes"]],
-          "line": "Kept out all seven of Liverpool’s shots on target, including a late double save.", "big": "6", "caption": "Saves"},
- "sources": [["Sofascore: Trafford's six saves earn a point at Anfield", "https://www.sofascore.com/news/liverpool-0-0-leeds-united-traffords-six-saves-earn-a-point-at-anfield"],
-             ["TNT Sports: Liverpool 0-0 Leeds United, result and stats", "https://www.tntsports.co.uk/football/premier-league/2026-2027/liverpool-leeds-united_mtc21883336/live-commentary.shtml"],
-             ["ESPN: Liverpool 0-0 Leeds", "https://www.espn.co.uk/football/match/_/gameId/401878743"]],
- "board": ["TRAFFORD", "SAVES THE DAY", "LIV 0–0 LEE"],
- "hub_kick": "Away day"}
+ "star": {
+  "first": "James",
+  "last": "Trafford",
+  "pos": "Goalkeeper",
+  "stats": [
+   [
+    "Saves",
+    "6"
+   ],
+   [
+    "Shots faced",
+    "18"
+   ],
+   [
+    "Clean sheet",
+    "Yes"
+   ]
+  ],
+  "line": "Kept out all seven of Liverpool’s shots on target, including a late double save.",
+  "big": "6",
+  "caption": "Saves"
+ },
+ "sources": [
+  [
+   "Sofascore: Trafford's six saves earn a point at Anfield",
+   "https://www.sofascore.com/news/liverpool-0-0-leeds-united-traffords-six-saves-earn-a-point-at-anfield"
+  ],
+  [
+   "TNT Sports: Liverpool 0-0 Leeds United, result and stats",
+   "https://www.tntsports.co.uk/football/premier-league/2026-2027/liverpool-leeds-united_mtc21883336/live-commentary.shtml"
+  ],
+  [
+   "ESPN: Liverpool 0-0 Leeds",
+   "https://www.espn.co.uk/football/match/_/gameId/401878743"
+  ]
+ ],
+ "board": [
+  "TRAFFORD",
+  "SAVES THE DAY",
+  "LIV 0–0 LEE"
+ ],
+ "hub_kick": "Away day"
+}
