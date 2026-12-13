@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#07093f">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Nunito:wght@400;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Cormorant+SC:wght@700&family=Nunito:wght@400;800;900&display=swap" rel="stylesheet">
 <style>
 :root{--gold:#f1c45c}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -25,8 +25,9 @@ body{min-height:100vh;display:flex;flex-direction:column;font-family:Nunito,syst
 .fw1{left:6%;top:34%}.fw2{right:8%;top:30%}.fw3{left:40%;top:44%;width:100px;height:100px}.fw4{right:30%;top:16%;width:90px;height:90px}.fw5{left:22%;top:12%;width:80px;height:80px}.fw6{right:2%;top:52%;width:110px;height:110px}
 main{position:relative;z-index:2;flex:1;width:100%;max-width:860px;margin:0 auto;padding:clamp(30px,8vh,80px) 16px 20px;text-align:center}
 .hello{font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-size:clamp(.72rem,2.6vw,.9rem)}
-h1{font-family:Cinzel,"Trajan Pro",Georgia,serif;font-weight:700;font-size:clamp(2.6rem,11vw,5.4rem);line-height:1.02;letter-spacing:.02em;margin:.15em 0 .25em;text-shadow:0 0 28px rgba(255,255,255,.4),0 2px 0 rgba(0,0,0,.25)}
+h1{font-family:"Cormorant SC",Cinzel,Georgia,serif;font-weight:700;font-size:clamp(1.9rem,9.4vw,5.8rem);line-height:1;letter-spacing:.03em;margin:.15em 0 .25em;text-shadow:0 0 28px rgba(255,255,255,.4),0 2px 0 rgba(0,0,0,.25)}
 h1 span{display:block;color:var(--gold)}
+h1 .vi{color:inherit;margin-bottom:.12em;white-space:nowrap}
 .lines{font-size:clamp(1rem,3.8vw,1.2rem);line-height:1.55;text-shadow:0 1px 6px rgba(0,0,0,.35)}
 .lines b{font-weight:800}
 .lines .tap{margin-top:10px;font-size:.85rem;opacity:.75}
@@ -86,8 +87,7 @@ footer{position:fixed;z-index:3;left:0;right:0;bottom:4px;text-align:center;font
 <g class="veh b1" tabindex="0" role="button" aria-label="A motorbike" data-msg="Beep beep! Hanoi traffic waits for no one."><g class="b1-move"><circle cx="0" cy="22" r="8" fill="#15143f" stroke="#9aa0c8" stroke-width="2"/><circle cx="40" cy="22" r="8" fill="#15143f" stroke="#9aa0c8" stroke-width="2"/><path d="M4 18 L18 8 L34 8 L42 18 Z" fill="#e4303f"/><rect x="16" y="-6" width="10" height="16" rx="4" fill="#2a2f6a"/><circle cx="21" cy="-12" r="6" fill="#e9c9a0"/><path d="M10 -14 L21 -26 L32 -14 Z" fill="#e9d29a"/><circle cx="44" cy="12" r="3" fill="#fff6c9"/></g></g><g class="veh b2" tabindex="0" role="button" aria-label="A motorbike" data-msg="Beep beep! Hanoi traffic waits for no one."><g class="b2-move"><circle cx="0" cy="22" r="8" fill="#15143f" stroke="#9aa0c8" stroke-width="2"/><circle cx="40" cy="22" r="8" fill="#15143f" stroke="#9aa0c8" stroke-width="2"/><path d="M4 18 L18 8 L34 8 L42 18 Z" fill="#3f9c8c"/><rect x="16" y="-6" width="10" height="16" rx="4" fill="#2a2f6a"/><circle cx="21" cy="-12" r="6" fill="#e9c9a0"/><path d="M15 -15 a6 6 0 0 1 12 0 Z" fill="#e4303f"/><circle cx="44" cy="12" r="3" fill="#fff6c9"/></g></g>
 </svg></div>
 <main>
-  <p class="hello" lang="vi">Chào mừng trở về</p>
-  <h1>Welcome home, <span>Adam</span></h1>
+  <h1><span class="vi" lang="vi">Chào mừng trở về</span> Welcome home, <span>Adam</span></h1>
   <div class="lines"><p>From Hanoi to Yorkshire: <b>about 5,700 miles</b>, and it’s good to have you back. 🎉</p>
 </div>
 </main>
