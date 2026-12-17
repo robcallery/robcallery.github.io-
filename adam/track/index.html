@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0f2e">
+<title>Adam’s flights home</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@700&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#f4c95d;--ink:#eef0ff;--muted:#a9b0dc;--card:#141a46;--line:#2c3474;--sea:#0d1440;--land:#232c66;--border:#3a4590;--live:#ff4d5e;--ok:#4fd18b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{min-height:100vh;background:radial-gradient(ellipse 90% 50% at 50% 0,#2a2a8a 0,#141a4f 45%,#0b0f2e 100%) no-repeat,#0b0f2e;color:var(--ink);font-family:Nunito,system-ui,sans-serif;line-height:1.5}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:18px 16px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
+.back{font-size:.9rem;font-weight:800;text-decoration:none;padding:.4em .9em;border:1.5px solid rgba(238,240,255,.35);border-radius:999px;white-space:nowrap}
+.back:hover{border-color:var(--gold)}
+.kick{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--gold)}
+h1{font-family:"Cormorant SC",Georgia,serif;font-weight:700;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;margin:.1em 0 .2em}
+h1 i{font-style:normal;color:var(--gold)}
+.hero{text-align:center;margin:6px 0 14px}
+.eta{color:var(--muted);font-size:1rem}
+.eta b{color:var(--ink)}
+.mapbox{position:relative;border-radius:18px;overflow:hidden;border:1.5px solid var(--line);background:var(--sea);height:min(62vh,560px);min-height:320px;touch-action:none;user-select:none;-webkit-user-select:none}
+.mapbox svg{display:block;width:100%;height:100%;cursor:grab}
+.mapbox svg.drag{cursor:grabbing}
+.land{fill:var(--land);stroke:#323d86;stroke-width:1;vector-effect:non-scaling-stroke}
+.border{fill:none;stroke:var(--border);stroke-width:.7;vector-effect:non-scaling-stroke;stroke-dasharray:2 2}
+.grat{fill:none;stroke:rgba(255,255,255,.05);stroke-width:1;vector-effect:non-scaling-stroke}
+.route{fill:none;stroke:rgba(244,201,93,.55);stroke-width:2;vector-effect:non-scaling-stroke;stroke-dasharray:6 6}
+.flown{fill:none;stroke:var(--gold);stroke-width:3;vector-effect:non-scaling-stroke}
+.trail{fill:none;stroke:#7fe0ff;stroke-width:2.5;vector-effect:non-scaling-stroke}
+.apt circle{fill:#fff;stroke:#0b0f2e;stroke-width:2;vector-effect:non-scaling-stroke}
+.apt text,.plab{font-family:Nunito,sans-serif;font-weight:800;fill:#fff;paint-order:stroke;stroke:#0b0f2e;stroke-width:4px;stroke-linejoin:round}
+.plane path{fill:var(--gold);stroke:#0b0f2e;stroke-width:1.2}
+.plane.live path{fill:#fff}
+.plane.wait path{fill:#9aa3d6}
+.ctrls{position:absolute;top:10px;left:10px;display:flex;flex-wrap:wrap;gap:6px;z-index:2}
+.ctrls button,.zoom button{font:800 .82rem Nunito,sans-serif;color:var(--ink);background:rgba(11,15,46,.85);border:1.5px solid var(--line);border-radius:999px;padding:.45em .9em;cursor:pointer;min-height:36px}
+.ctrls button[aria-pressed="true"]{border-color:var(--gold);color:var(--gold)}
+.zoom{position:absolute;right:10px;bottom:10px;display:flex;flex-direction:column;gap:6px;z-index:2}
+.zoom button{width:40px;height:40px;padding:0;font-size:1.2rem;border-radius:12px}
+.attr{position:absolute;left:10px;bottom:8px;font-size:.7rem;color:var(--muted);z-index:2;background:rgba(11,15,46,.7);padding:2px 8px;border-radius:8px}
+.legs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:16px}
+.leg{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px 18px}
+.leg.now{border-color:var(--gold)}
+.lh{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.fn{font-weight:900;letter-spacing:.04em}
+.fn small{font-weight:700;color:var(--muted);letter-spacing:0}
+.pill{font-size:.75rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;padding:.25em .7em;border-radius:999px;background:#262e6e;color:var(--muted);white-space:nowrap}
+.pill.air{background:#4a3c10;color:var(--gold)}
+.pill.live{background:#5a1420;color:#ffd1d6}
+.pill.live::before{content:"";display:inline-block;width:.55em;height:.55em;border-radius:50%;background:var(--live);margin-right:.4em;vertical-align:.05em}
+@media (prefers-reduced-motion:no-preference){.pill.live::before{animation:blink 1.6s infinite}}
+@keyframes blink{50%{opacity:.3}}
+.pill.done{background:#123a2a;color:var(--ok)}
+.rt{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;margin:12px 0 8px}
+.rt .code{display:block;font-family:"Cormorant SC",Georgia,serif;font-size:2.1rem;line-height:1}
+.rt .r{text-align:right}
+.rt small{display:block;color:var(--muted);font-size:.8rem}
+.rt .t{font-weight:900;font-size:1.05rem}
+.rt .uk{color:var(--muted);font-size:.8rem}
+.mid{color:var(--gold);font-size:1.3rem}
+.bar{height:8px;border-radius:99px;background:#262e6e;overflow:hidden;margin:6px 0 10px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#c9a227,var(--gold));border-radius:99px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.88rem;color:var(--muted)}
+.facts b{color:var(--ink)}
+.status{font-size:.92rem;margin-top:6px}
+.note{color:var(--muted);font-size:.82rem;margin-top:16px;line-height:1.6}
+.note a{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span class="kick">Adam’s journey home</span><a class="back" href="/adam/">← Back</a></div>
+  <section class="hero" aria-labelledby="h">
+    <h1 id="h">Hanoi <i>✈</i> Beijing <i>✈</i> London</h1>
+    <p class="eta" id="eta" role="status" aria-live="polite">Working out where Adam is…</p>
+  </section>
+
+  <div class="mapbox" id="mapbox">
+    <svg id="map" role="img" aria-label="Map of Adam’s two flights, from Hanoi to Beijing and Beijing to London, with the planes’ positions"><g id="world"></g><g id="routes"></g><g id="apts"></g><g id="planes"></g></svg>
+    <div class="ctrls" role="group" aria-label="Map view">
+      <button type="button" data-view="all" aria-pressed="true">Whole journey</button>
+      <button type="button" data-view="0" aria-pressed="false">CA884</button>
+      <button type="button" data-view="1" aria-pressed="false">CA855</button>
+    </div>
+    <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button></div>
+    <p class="attr">Map: Natural Earth · Live: adsb.lol, airplanes.live</p>
+  </div>
+
+  <div class="legs" id="legs"></div>
+
+  <p class="note">Live positions come from the volunteer receiver networks <a href="https://adsb.lol" rel="noopener">adsb.lol</a> and <a href="https://airplanes.live" rel="noopener">airplanes.live</a>, checked every 30 seconds. They see planes well over Vietnam and Europe, but there are very few receivers over China, Mongolia and Russia. When the plane can’t be seen, the map shows <b>an estimate</b> from the timetable along the most direct route, so the real plane may be a little ahead or behind, and the route it flies will differ. Times are the scheduled ones from the airline: local time at each airport, with UK time underneath.</p>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var LEGS=[
+    {fn:'CA884',cs:'CCA884',from:'HAN',to:'PEK',dep:'2026-12-17T21:30:00Z',arr:'2026-12-18T00:50:00Z'},
+    {fn:'CA855',cs:'CCA855',from:'PEK',to:'LHR',dep:'2026-12-18T04:35:00Z',arr:'2026-12-18T15:55:00Z'}
+  ];
+  var APT={HAN:{name:'Hanoi',lat:21.2212,lon:105.8072,tz:'Asia/Ho_Chi_Minh'},PEK:{name:'Beijing',lat:40.0801,lon:116.5846,tz:'Asia/Shanghai'},LHR:{name:'London Heathrow',lat:51.47,lon:-0.4543,tz:'Europe/London'}};
+  var SVGNS='http://www.w3.org/2000/svg',$=function(i){return document.getElementById(i)};
+  var R=Math.PI/180;
+  LEGS.forEach(function(l){l.t0=Date.parse(l.dep);l.t1=Date.parse(l.arr);l.trail=[];l.live=null});
+
+  /* ---------- projection (Mercator, in degrees) ---------- */
+  function my(lat){lat=Math.max(-85,Math.min(85,lat));return -Math.log(Math.tan(Math.PI/4+lat*R/2))/R}
+  function P(lon,lat){return [lon,my(lat)]}
+  function el(n,a,p){var e=document.createElementNS(SVGNS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+  function pathD(pts){return pts.map(function(p,i){var q=P(p[0],p[1]);return (i?'L':'M')+q[0].toFixed(3)+' '+q[1].toFixed(3)}).join('')}
+
+  /* ---------- great circle ---------- */
+  function v3(lon,lat){var a=lat*R,b=lon*R;return [Math.cos(a)*Math.cos(b),Math.cos(a)*Math.sin(b),Math.sin(a)]}
+  function ll(v){return [Math.atan2(v[1],v[0])/R,Math.atan2(v[2],Math.hypot(v[0],v[1]))/R]}
+  function gc(a,b,f){var A=v3(a.lon,a.lat),B=v3(b.lon,b.lat),d=Math.acos(Math.min(1,A[0]*B[0]+A[1]*B[1]+A[2]*B[2]));if(!d)return [a.lon,a.lat];var s=Math.sin(d),k1=Math.sin((1-f)*d)/s,k2=Math.sin(f*d)/s;return ll([k1*A[0]+k2*B[0],k1*A[1]+k2*B[1],k1*A[2]+k2*B[2]])}
+  function dist(a,b){var A=v3(a[0],a[1]),B=v3(b[0],b[1]);return 3440.065*Math.acos(Math.min(1,A[0]*B[0]+A[1]*B[1]+A[2]*B[2]))}
+  function bearing(a,b){var f1=a[1]*R,f2=b[1]*R,dl=(b[0]-a[0])*R;return (Math.atan2(Math.sin(dl)*Math.cos(f2),Math.cos(f1)*Math.sin(f2)-Math.sin(f1)*Math.cos(f2)*Math.cos(dl))/R+360)%360}
+  LEGS.forEach(function(l){var a=APT[l.from],b=APT[l.to];l.pts=[];for(var i=0;i<=96;i++)l.pts.push(gc(a,b,i/96));l.nm=dist([a.lon,a.lat],[b.lon,b.lat])});
+
+  /* ---------- draw the map ---------- */
+  var svg=$('map'),world=$('world');
+  for(var g=-20;g<=80;g+=20)el('path',{class:'grat',d:pathD([[-60,g],[180,g]])},world);
+  for(var m=-60;m<=180;m+=20)el('path',{class:'grat',d:pathD([[m,-30],[m,85]])},world);
+  fetch('/adam/track/world.json').then(function(r){return r.json()}).then(function(w){
+    var d='';w.land.forEach(function(a){for(var i=0;i<a.length;i+=2){var q=P(a[i]/10,a[i+1]/10);d+=(i?'L':'M')+q[0]+' '+q[1].toFixed(2)}d+='Z'});
+    el('path',{class:'land',d:d},world);
+    var b='';w.borders.forEach(function(a){for(var i=0;i<a.length;i+=2){var q=P(a[i]/10,a[i+1]/10);b+=(i?'L':'M')+q[0]+' '+q[1].toFixed(2)}});
+    el('path',{class:'border',d:b},world);
+  }).catch(function(){});
+  LEGS.forEach(function(l){l.routeEl=el('path',{class:'route',d:pathD(l.pts)},$('routes'));l.flownEl=el('path',{class:'flown',d:''},$('routes'));l.trailEl=el('path',{class:'trail',d:''},$('routes'))});
+  var aptEls=[];Object.keys(APT).forEach(function(k){var a=APT[k],p=P(a.lon,a.lat),gEl=el('g',{class:'apt'},$('apts'));el('circle',{cx:p[0],cy:p[1],r:.5},gEl);var t=el('text',{x:p[0],y:p[1]},gEl);t.textContent=k;aptEls.push({g:gEl,c:gEl.firstChild,t:t,p:p})});
+  var PLANE='M0-14 L2.2-5 L13 2 L13 4.5 L2.2 1.5 L1.6 9 L5 12 L5 14 L0 12.6 L-5 14 L-5 12 L-1.6 9 L-2.2 1.5 L-13 4.5 L-13 2 L-2.2-5Z';
+  LEGS.forEach(function(l){l.pg=el('g',{class:'plane'},$('planes'));el('path',{d:PLANE},l.pg);l.lab=el('text',{class:'plab'},$('planes'));l.lab.textContent=l.fn});
+
+  /* ---------- view: pan and zoom ---------- */
+  var view={x:0,y:0,w:1,h:1};
+  function size(){var r=svg.getBoundingClientRect();return [r.width||1,r.height||1]}
+  function fit(b,pad){var s=size(),a=s[0]/s[1];var x0=b[0],x1=b[2],y0=b[1],y1=b[3];var w=(x1-x0)*(1+(pad||.18)),h=(y1-y0)*(1+(pad||.18));if(w/h<a)w=h*a;else h=w/a;view={x:(x0+x1)/2-w/2,y:(y0+y1)/2-h/2,w:w,h:h};apply()}
+  function bounds(pts){var xs=[],ys=[];pts.forEach(function(p){var q=P(p[0],p[1]);xs.push(q[0]);ys.push(q[1])});return [Math.min.apply(0,xs),Math.min.apply(0,ys),Math.max.apply(0,xs),Math.max.apply(0,ys)]}
+  function apply(){
+    svg.setAttribute('viewBox',view.x+' '+view.y+' '+view.w+' '+view.h);
+    var px=view.w/size()[0];   /* degrees per screen pixel */
+    aptEls.forEach(function(a){a.c.setAttribute('r',5*px);a.t.style.fontSize=(13*px)+'px';a.t.setAttribute('x',a.p[0]+8*px);a.t.setAttribute('y',a.p[1]-8*px);a.t.style.strokeWidth=4*px});
+    LEGS.forEach(function(l){if(l.pos)placePlane(l)});
+  }
+  function zoomAt(f,cx,cy){var nw=Math.max(1.5,Math.min(260,view.w*f)),k=nw/view.w;view={x:cx-(cx-view.x)*k,y:cy-(cy-view.y)*k,w:nw,h:view.h*k};apply()}
+  function toMap(ev){var r=svg.getBoundingClientRect();return [view.x+(ev.clientX-r.left)/r.width*view.w,view.y+(ev.clientY-r.top)/r.height*view.h]}
+  var ptrs={},last=null,pinch=null;
+  svg.addEventListener('pointerdown',function(e){svg.setPointerCapture(e.pointerId);ptrs[e.pointerId]=e;svg.classList.add('drag');follow=null;press(null)});
+  svg.addEventListener('pointermove',function(e){if(!ptrs[e.pointerId])return;var ids=Object.keys(ptrs);
+    if(ids.length===1){var p=ptrs[e.pointerId],r=svg.getBoundingClientRect();view.x-=(e.clientX-p.clientX)/r.width*view.w;view.y-=(e.clientY-p.clientY)/r.height*view.h;ptrs[e.pointerId]=e;apply()}
+    else if(ids.length===2){ptrs[e.pointerId]=e;var a=ptrs[ids[0]],b=ptrs[ids[1]],d=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);if(pinch){var mid=toMap({clientX:(a.clientX+b.clientX)/2,clientY:(a.clientY+b.clientY)/2});zoomAt(pinch/d,mid[0],mid[1])}pinch=d}});
+  function up(e){delete ptrs[e.pointerId];pinch=null;if(!Object.keys(ptrs).length)svg.classList.remove('drag')}
+  svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);
+  svg.addEventListener('wheel',function(e){e.preventDefault();var m=toMap(e);zoomAt(Math.exp(e.deltaY*.0015),m[0],m[1])},{passive:false});
+  $('zin').onclick=function(){zoomAt(.7,view.x+view.w/2,view.y+view.h/2)};
+  $('zout').onclick=function(){zoomAt(1/.7,view.x+view.w/2,view.y+view.h/2)};
+  var follow=null;
+  function press(v){Array.prototype.forEach.call(document.querySelectorAll('.ctrls button'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-view')===v?'true':'false')})}
+  function showAll(){var pts=[];LEGS.forEach(function(l){pts=pts.concat(l.pts)});fit(bounds(pts),.3)}
+  function showLeg(i){var l=LEGS[i];if(l.state==='air'&&l.pos){var c=P(l.pos[0],l.pos[1]),w=Math.max(18,Math.min(40,(bounds(l.pts)[2]-bounds(l.pts)[0])*.7));fit([c[0]-w/2,c[1]-w/3,c[0]+w/2,c[1]+w/3],0)}else fit(bounds(l.pts),.25)}
+  Array.prototype.forEach.call(document.querySelectorAll('.ctrls button'),function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-view');press(v);if(v==='all'){follow=null;showAll()}else{follow=+v;showLeg(+v)}})});
+  window.addEventListener('resize',function(){if(follow!=null)showLeg(follow);else showAll()});
+
+  /* ---------- times ---------- */
+  function fmt(t,tz,o){return new Intl.DateTimeFormat('en-GB',Object.assign({timeZone:tz},o)).format(new Date(t))}
+  function hm(t,tz){return fmt(t,tz,{hour:'2-digit',minute:'2-digit',hourCycle:'h23'})}
+  function day(t,tz){return fmt(t,tz,{weekday:'short',day:'numeric',month:'short'})}
+  function ukt(t){return fmt(t,'Europe/London',{weekday:'short'})+' '+hm(t,'Europe/London')+' UK'}
+  function dur(ms){ms=Math.max(0,ms);var m=Math.round(ms/60000),h=Math.floor(m/60);m%=60;return (h?h+'h ':'')+(m<10&&h?'0':'')+m+'m'}
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+  /* ---------- the cards ---------- */
+  $('legs').innerHTML=LEGS.map(function(l,i){var a=APT[l.from],b=APT[l.to];
+    return '<article class="leg" id="leg'+i+'" aria-labelledby="fn'+i+'"><div class="lh"><span class="fn" id="fn'+i+'">'+l.fn+' <small>Air China · '+esc(a.name)+' to '+esc(b.name)+'</small></span><span class="pill" id="pill'+i+'">Scheduled</span></div>'+
+      '<div class="rt"><div><span class="code">'+l.from+'</span><span class="t">'+hm(l.t0,a.tz)+'</span> <small>'+day(l.t0,a.tz)+' · <span class="uk">'+ukt(l.t0)+'</span></small></div><span class="mid" aria-hidden="true">✈</span>'+
+      '<div class="r"><span class="code">'+l.to+'</span><span class="t">'+hm(l.t1,b.tz)+'</span> <small>'+day(l.t1,b.tz)+' · <span class="uk">'+ukt(l.t1)+'</span></small></div></div>'+
+      '<div class="bar" role="progressbar" aria-label="'+l.fn+' progress" aria-valuemin="0" aria-valuemax="100" id="bar'+i+'"><i></i></div>'+
+      '<p class="status" id="st'+i+'"></p><p class="facts" id="fx'+i+'"></p></article>'}).join('');
+
+  /* ---------- positions ---------- */
+  function along(l,f){f=Math.max(0,Math.min(1,f));var x=f*96,i=Math.min(95,Math.floor(x)),k=x-i,a=l.pts[i],b=l.pts[i+1];return {p:[a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k],h:bearing(a,b),i:i}}
+  function nearestF(l,p){var best=0,bd=1e9;l.pts.forEach(function(q,i){var d=dist(p,q);if(d<bd){bd=d;best=i}});return best/96}
+  function placePlane(l){var px=view.w/size()[0],q=P(l.pos[0],l.pos[1]);l.pg.setAttribute('transform','translate('+q[0]+' '+q[1]+') rotate('+(l.hdg||0)+') scale('+(px*1.15)+')');l.lab.setAttribute('x',q[0]+12*px);l.lab.setAttribute('y',q[1]+18*px);l.lab.style.fontSize=(12*px)+'px';l.lab.style.strokeWidth=4*px}
+  function update(){
+    var now=Date.now(),cur=null;
+    LEGS.forEach(function(l,i){
+      var live=l.live&&l.live.seenPos!=null&&l.live.seenPos<180?l.live:null, f, s, pill=$('pill'+i), st=$('st'+i), fx=$('fx'+i), a=APT[l.from], b=APT[l.to];
+      var tf=(now-l.t0)/(l.t1-l.t0);
+      if(live&&!live.ground&&now>l.t0-36e5&&now<l.t1+3*36e5){l.state='air';l.pos=[live.lon,live.lat];l.hdg=live.track||0;f=nearestF(l,l.pos);l.mode='live'}
+      else if(now<l.t0){l.state='wait';l.pos=[a.lon,a.lat];l.hdg=bearing(l.pts[0],l.pts[1]);f=0;l.mode='sched'}
+      else if(now>=l.t1){l.state='done';l.pos=[b.lon,b.lat];l.hdg=bearing(l.pts[95],l.pts[96]);f=1;l.mode='sched'}
+      else{s=along(l,tf);l.state='air';l.pos=s.p;l.hdg=s.h;f=tf;l.mode='est'}
+      if(live&&live.ground){l.mode='ground'}
+      l.f=f;
+      if(l.state==='air'&&!cur)cur=i;
+      pill.className='pill'+(l.mode==='live'?' live':l.state==='air'?' air':l.state==='done'?' done':'');
+      pill.textContent=l.mode==='live'?'Live':l.state==='air'?'In the air':l.state==='done'?'Landed':(l.mode==='ground'?'On the ground':'Scheduled');
+      $('leg'+i).classList.toggle('now',l.state==='air');
+      var bar=$('bar'+i);bar.firstChild.style.width=(f*100).toFixed(1)+'%';bar.setAttribute('aria-valuenow',Math.round(f*100));
+      var left=Math.round(dist(l.pos,[b.lon,b.lat])*1.15078);
+      if(l.state==='wait')st.innerHTML=(l.mode==='ground'?'Seen on the ground (live). ':'')+'Departs '+esc(a.name)+' in <b>'+dur(l.t0-now)+'</b>.';
+      else if(l.state==='done')st.innerHTML='Due to have landed in '+esc(b.name)+' at '+hm(l.t1,b.tz)+(b.tz==='Europe/London'?'.':' local time ('+hm(l.t1,'Europe/London')+' UK).');
+      else st.innerHTML=(l.mode==='live'?'<b>Live position.</b> ':'<b>Estimated position</b> from the timetable. ')+'About <b>'+left.toLocaleString('en-GB')+' miles</b> and <b>'+dur(l.t1-now)+'</b> to '+esc(b.name)+'.';
+      var facts=[];
+      if(live){if(live.alt!=null&&!live.ground)facts.push('Altitude <b>'+Math.round(live.alt).toLocaleString('en-GB')+' ft</b>');if(live.gs!=null)facts.push('Speed <b>'+Math.round(live.gs*1.15078)+' mph</b>');if(live.reg)facts.push('Plane <b>'+esc(live.reg)+(live.type?' · '+esc(live.type):'')+'</b>');facts.push('Seen '+Math.round(live.seenPos)+'s ago via '+esc(live.src))}
+      fx.innerHTML=facts.join('<span aria-hidden="true"> · </span>');
+      /* line drawn behind the plane */
+      var flownPts=l.pts.slice(0,Math.floor(f*96)+1);if(l.mode!=='live')flownPts.push(l.pos);l.flownEl.setAttribute('d',l.state==='wait'?'':pathD(flownPts));
+      if(l.mode==='live'){var t=l.trail,lastP=t[t.length-1];if(!lastP||lastP[0]!==l.pos[0]||lastP[1]!==l.pos[1])t.push(l.pos.slice())}
+      l.trailEl.setAttribute('d',l.trail.length>1?pathD(l.trail):'');
+      l.pg.setAttribute('class','plane'+(l.mode==='live'?' live':l.state==='wait'?' wait':''));
+      /* only show the plane on the leg he's on: hide leg 2's plane until leg 1 lands, and leg 1's once leg 2 starts */
+      var show=(i===0&&now<LEGS[1].t0-30*6e4)||(i===1&&now>=LEGS[0].t1-10*6e4);
+      l.pg.style.display=l.lab.style.display=show?'':'none';
+      placePlane(l);
+    });
+    var e=$('eta'),L2=LEGS[1],L1=LEGS[0];
+    if(now<L1.t0)e.innerHTML='First flight leaves Hanoi in <b>'+dur(L1.t0-now)+'</b>. Landing at Heathrow in <b>'+dur(L2.t1-now)+'</b>.';
+    else if(now<L1.t1)e.innerHTML='Flying to Beijing now. Landing at Heathrow in <b>'+dur(L2.t1-now)+'</b>, at '+hm(L2.t1,'Europe/London')+' UK time.';
+    else if(now<L2.t0)e.innerHTML='Changing planes in Beijing. CA855 to London leaves in <b>'+dur(L2.t0-now)+'</b>.';
+    else if(now<L2.t1)e.innerHTML='On the way to London. Landing at Heathrow in <b>'+dur(L2.t1-now)+'</b>, at '+hm(L2.t1,'Europe/London')+' UK time.';
+    else e.innerHTML='Due to have landed at Heathrow at '+hm(L2.t1,'Europe/London')+'. Welcome home, Adam! 🎉';
+    if(follow!=null&&LEGS[follow].state==='air')showLeg(follow);
+  }
+
+  /* ---------- live data, every 30 seconds while the page is open ---------- */
+  var timer=null;
+  function poll(){
+    clearTimeout(timer);if(document.hidden)return;
+    var now=Date.now(),want=LEGS.filter(function(l){return now>l.t0-2*36e5&&now<l.t1+2*36e5}).map(function(l){return l.cs});
+    if(!want.length){timer=setTimeout(poll,60000);return}
+    fetch('/api/track?cs='+want.join(','),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){
+      if(j&&j.flights)LEGS.forEach(function(l){if(l.cs in j.flights)l.live=j.flights[l.cs]});update();
+    }).catch(function(){}).then(function(){timer=setTimeout(poll,30000)});
+  }
+  document.addEventListener('visibilitychange',function(){if(!document.hidden){update();poll()}});
+  requestAnimationFrame(function(){showAll();update();poll();setInterval(update,15000)});
+})();
+</script>
+</body>
+</html>

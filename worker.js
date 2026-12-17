@@ -295,6 +295,46 @@ async function live(env, ctx) {
   return res;
 }
 
+// ---- Flight tracking for /adam/track/ (public) ----
+// GET /api/track?cs=CCA884,CCA855 -> {now, flights:{CCA884:{lat,lon,alt,gs,track,seenPos,reg,type,hex,src}|null}}
+// Positions come from community ADS-B networks with no key: adsb.lol first, airplanes.live as a backup.
+// Coverage over China and Russia is thin, so a flight is often null mid-route; the page then shows an estimate.
+// Cached for 20 seconds per Cloudflare location so visitors don't multiply the requests.
+const TRACK_SOURCES = [
+  ['adsb.lol', cs => `https://api.adsb.lol/v2/callsign/${cs}`],
+  ['airplanes.live', cs => `https://api.airplanes.live/v2/callsign/${cs}`],
+];
+async function trackOne(cs) {
+  for (const [src, url] of TRACK_SOURCES) {
+    try {
+      const r = await fetch(url(cs), { headers: { 'user-agent': 'callery.co.uk flight tracker (personal, non-commercial)' }, cf: { cacheTtl: 0 } });
+      if (!r.ok) continue;
+      const j = await r.json();
+      const list = (j.ac || j.aircraft || []).filter(a => a && String(a.flight || '').trim().toUpperCase() === cs && typeof a.lat === 'number' && typeof a.lon === 'number');
+      if (!list.length) continue;
+      const a = list.sort((x, y) => (x.seen_pos ?? 99) - (y.seen_pos ?? 99))[0];
+      return { lat: a.lat, lon: a.lon, alt: a.alt_baro === 'ground' ? 0 : (typeof a.alt_baro === 'number' ? a.alt_baro : (a.alt_geom ?? null)),
+        ground: a.alt_baro === 'ground', gs: a.gs ?? null, track: a.track ?? a.true_heading ?? null, seenPos: a.seen_pos ?? a.seen ?? null,
+        reg: a.r || null, type: a.t || null, hex: a.hex || null, src };
+    } catch (e) { /* try the next source */ }
+  }
+  return null;
+}
+async function track(url, ctx) {
+  const list = [...new Set((url.searchParams.get('cs') || '').toUpperCase().split(',').filter(s => /^[A-Z0-9]{3,8}$/.test(s)))].slice(0, 4);
+  if (!list.length) return json({ error: 'Give cs=CALLSIGN' }, 400);
+  const key = new Request('https://callery.co.uk/api/track?cs=' + list.sort().join(','));
+  const cache = caches.default;
+  const hit = await cache.match(key);
+  if (hit) return hit;
+  const found = await Promise.all(list.map(trackOne));
+  const flights = {}; list.forEach((c, i) => { flights[c] = found[i]; });
+  const res = json({ now: new Date().toISOString(), flights }, 200, 20);
+  res.headers.set('cache-control', 'public, max-age=15, s-maxage=20');   // the Cache API ignores 'private' responses
+  ctx.waitUntil(cache.put(key, res.clone()));
+  return res;
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -304,6 +344,10 @@ export default {
         if (request.method !== 'GET' && request.method !== 'HEAD') return json({ error: 'Method not allowed' }, 405);
         if (!PARKS[m[1]]) return json({ error: 'Unknown park' }, 404);
         return await waits(m[1], ctx);
+      }
+      if (url.pathname === '/api/track') {
+        if (request.method !== 'GET' && request.method !== 'HEAD') return json({ error: 'Method not allowed' }, 405);
+        return await track(url, ctx);
       }
       if (url.pathname === '/api/live') {
         if (request.method !== 'GET' && request.method !== 'HEAD') return json({ error: 'Method not allowed' }, 405);
