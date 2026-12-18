@@ -335,6 +335,38 @@ async function track(url, ctx) {
   return res;
 }
 
+// ---- Premier League scores for /homehub/ (public) ----
+// GET /api/scores -> {now, matches:[{id,date,state:'pre'|'in'|'post',detail,home:{name,abbr,score},away:{...}}]}
+// From ESPN's public scoreboard feed (no key): the last 7 days plus the next 2, cached for 60 seconds.
+async function scores(ctx) {
+  const key = new Request('https://callery.co.uk/api/scores');
+  const cache = caches.default;
+  const hit = await cache.match(key);
+  if (hit) return hit;
+  const ymd = d => d.toISOString().slice(0, 10).replace(/-/g, '');
+  const now = Date.now();
+  const url = `https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?limit=100&dates=${ymd(new Date(now - 7 * 864e5))}-${ymd(new Date(now + 2 * 864e5))}`;
+  let matches = null;
+  try {
+    const r = await fetch(url, { headers: { 'user-agent': 'callery.co.uk home hub (personal)' } });
+    if (r.ok) {
+      const j = await r.json();
+      matches = (j.events || []).map(e => {
+        const c = (e.competitions || [])[0] || {};
+        const side = h => { const x = (c.competitors || []).find(t => t.homeAway === h) || {}; const tm = x.team || {};
+          return { name: tm.shortDisplayName || tm.displayName || '?', abbr: tm.abbreviation || '', score: x.score ?? null }; };
+        const st = (e.status || c.status || {}).type || {};
+        return { id: e.id, date: e.date, state: st.state || 'pre', detail: st.shortDetail || st.detail || '', home: side('home'), away: side('away') };
+      });
+    }
+  } catch (e) { /* fall through */ }
+  if (!matches) return json({ error: 'Scores unavailable' }, 502);
+  const res = json({ now: new Date().toISOString(), matches }, 200, 60);
+  res.headers.set('cache-control', 'public, max-age=30, s-maxage=60');
+  ctx.waitUntil(cache.put(key, res.clone()));
+  return res;
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -344,6 +376,10 @@ export default {
         if (request.method !== 'GET' && request.method !== 'HEAD') return json({ error: 'Method not allowed' }, 405);
         if (!PARKS[m[1]]) return json({ error: 'Unknown park' }, 404);
         return await waits(m[1], ctx);
+      }
+      if (url.pathname === '/api/scores') {
+        if (request.method !== 'GET' && request.method !== 'HEAD') return json({ error: 'Method not allowed' }, 405);
+        return await scores(ctx);
       }
       if (url.pathname === '/api/track') {
         if (request.method !== 'GET' && request.method !== 'HEAD') return json({ error: 'Method not allowed' }, 405);

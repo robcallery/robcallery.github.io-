@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#000000">
+<title>Home hub</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#000;overflow:hidden}
+body{cursor:none}
+.view{position:fixed;inset:0;opacity:0;visibility:hidden;transition:opacity .8s ease,visibility 0s linear .8s}
+.view.on{opacity:1;visibility:visible;transition:opacity .8s ease}
+@media (prefers-reduced-motion:reduce){.view,.view.on{transition:none}}
+#adam iframe{width:100%;height:100%;border:0;display:block;background:#0b0f2e}
+#tt{display:flex;align-items:center;justify-content:center;background:#000}
+.screen{font-family:VT323,"Courier New",monospace;line-height:1;white-space:pre;color:#fff;position:relative}
+.row{display:block;height:1em}
+.dh{height:2em}
+.dh span.d{display:inline-block;transform:scaleY(2);transform-origin:top}
+.w{color:#fff}.y{color:#ffff00}.c{color:#00ffff}.g{color:#00ff00}.r{color:#ff0000}.m{color:#ff00ff}.b{color:#0000ff}
+.bgB{background:#0000ff}.bgR{background:#ff0000}.bgG{background:#00ff00}.bgY{background:#ffff00}.bgC{background:#00ffff}
+.k{color:#000}
+.flash{animation:fl 1s steps(1) infinite}
+@keyframes fl{50%{visibility:hidden}}
+@media (prefers-reduced-motion:reduce){.flash{animation:none}}
+/* a faint scanline, like an old telly */
+.screen::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px)}
+.hint{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);font:16px system-ui,sans-serif;color:#fff;background:rgba(0,0,0,.6);padding:6px 14px;border-radius:999px;z-index:5;transition:opacity 1s}
+.hint.gone{opacity:0}
+</style>
+</head>
+<body>
+<div class="view on" id="adam" aria-label="Welcome home, Adam"><iframe src="/adam/" title="Welcome home, Adam"></iframe></div>
+<div class="view" id="tt" aria-label="Premier League scores"><div class="screen" id="screen" role="img" aria-label="Premier League scores, teletext style"></div></div>
+<div id="tap" style="position:fixed;inset:0;z-index:4"></div>
+<p class="hint" id="hint">Tap for full screen</p>
+<script>
+(function(){
+  'use strict';
+  var COLS=40,ROWS=25,SHOW=30000,$=function(i){return document.getElementById(i)},TZ='Europe/London';
+  var views=[$('adam'),$('tt')],cur=0,data=null,sub=0,subs=[[]],subTimer=null;
+
+  /* ---------- teletext helpers: every row is exactly 40 characters ---------- */
+  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+  function fit(s,n,right){s=String(s);if(s.length>n)s=s.slice(0,n);return right?' '.repeat(n-s.length)+s:s+' '.repeat(n-s.length)}
+  function mid(s,n){s=String(s).slice(0,n);var l=Math.floor((n-s.length)/2);return ' '.repeat(l)+s+' '.repeat(n-s.length-l)}
+  /* a row is a list of [text, classes] runs */
+  function row(runs,cls){var len=0,h='';runs.forEach(function(r){len+=r[0].length;h+='<span class="'+(r[1]||'w')+'">'+esc(r[0])+'</span>'});if(len<COLS)h+=' '.repeat(COLS-len);return '<span class="row'+(cls?' '+cls:'')+'">'+h+'</span>'}
+  function fmt(d,o){return new Intl.DateTimeFormat('en-GB',Object.assign({timeZone:TZ},o)).format(d)}
+
+  function header(){
+    var d=new Date(),t=fmt(d,{hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).replace(/:(\d\d)$/,'/$1');
+    var day=fmt(d,{weekday:'short',day:'2-digit',month:'short'}).replace(',','');
+    return row([['P302 ','w'],['CALLFAX','y'],[' 302 ','w'],[fit(day,11),'w'],[' '+t,'y']].map(function(r,i,a){return r}).concat([[' '.repeat(Math.max(0,COLS-5-7-5-11-9)),'w']]));
+  }
+  function title(pg,pages){
+    var t=' PREMIER LEAGUE';return '<span class="row dh">'+'<span class="d"><span class="bgB y">'+esc(fit(t,COLS-6))+'</span><span class="bgB w">'+esc(fit(pages>1?pg+'/'+pages+' ':'',6,true))+'</span></span></span>';
+  }
+  function fastext(){return row([[mid('Leeds',10),'r'],[mid('Table',10),'g'],[mid('Results',10),'y'],[mid('Index',10),'c']])}
+
+  /* ---------- build the pages of scores ---------- */
+  function build(){
+    var lines=[];
+    if(!data){lines.push(row([['','w']]));lines.push(row([[mid('SCORES NOT AVAILABLE',COLS),'y']]));lines.push(row([[mid('Back after this short break',COLS),'c']]));subs=[lines];return}
+    var m=data.slice().sort(function(a,b){return Date.parse(a.date)-Date.parse(b.date)});
+    var live=m.filter(function(x){return x.state==='in'}),done=m.filter(function(x){return x.state==='post'}),next=m.filter(function(x){return x.state==='pre'});
+    var pick=done.slice(-10).concat(live).concat(next.slice(0,Math.max(0,20-done.slice(-10).length-live.length)));
+    pick.sort(function(a,b){return Date.parse(a.date)-Date.parse(b.date)});
+    var byDay=[],last='';
+    pick.forEach(function(x){var d=fmt(new Date(x.date),{weekday:'long',day:'numeric',month:'long'}).toUpperCase();if(d!==last){byDay.push({d:d,m:[]});last=d}byDay[byDay.length-1].m.push(x)});
+    byDay.forEach(function(g){
+      lines.push(row([[' '+g.d,'c']]));
+      g.m.forEach(function(x){
+        var leeds=/leeds/i.test(x.home.name+x.away.name),nc=leeds?'y':'w';
+        var sc,st,stc;
+        if(x.state==='pre'){sc=' v ';st=fmt(new Date(x.date),{hour:'2-digit',minute:'2-digit',hourCycle:'h23'});stc='c'}
+        else{sc=(x.home.score==null?'-':x.home.score)+'-'+(x.away.score==null?'-':x.away.score);st=x.state==='in'?(x.detail||'LIVE').replace(/\s+/g,''):'FT';stc=x.state==='in'?'g flash':'w'}
+        lines.push(row([[' '+fit(x.home.name,14),nc],[mid(sc,6),x.state==='pre'?'c':'y'],[fit(x.away.name,14),nc],[fit(st,5,true),stc]]));
+      });
+    });
+    if(!lines.length)lines.push(row([[mid('NO MATCHES THIS WEEK',COLS),'y']]));
+    /* 19 rows are free between the title and the fastext bar */
+    subs=[];var page=[];
+    lines.forEach(function(l){if(page.length>=19){subs.push(page);page=[]}page.push(l)});
+    if(page.length)subs.push(page);
+  }
+  function render(){
+    var p=subs[sub]||[],h=header()+title(sub+1,subs.length)+row([['','w']]);
+    h+=p.join('');for(var i=p.length;i<19;i++)h+=row([['','w']]);
+    h+=row([['','w']])+fastext();
+    $('screen').innerHTML=h;
+  }
+  /* size the 40 x 25 grid to fill the screen */
+  function size(){
+    var s=$('screen');s.style.fontSize='100px';s.innerHTML='<span class="row">'+'M'.repeat(COLS)+'</span>';
+    var w=s.firstChild.getBoundingClientRect().width/100,ratio=1.2;     /* stretch each cell a little wider, like a TV */
+    var fs=Math.min(window.innerWidth*.96/(w*ratio*COLS/COLS),window.innerHeight*.94/ROWS);
+    s.style.fontSize=fs+'px';s.style.transform='scaleX('+ratio+')';
+    render();
+  }
+
+  /* ---------- data ---------- */
+  function load(){return fetch('/api/scores',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){data=j&&j.matches||null}).catch(function(){data=null}).then(build)}
+
+  /* ---------- the loop: Adam's page for 30 seconds, then the scores for 30, and round again ---------- */
+  function show(i){
+    views.forEach(function(v,k){v.classList.toggle('on',k===i)});cur=i;clearInterval(subTimer);
+    if(i===1){sub=0;render();if(subs.length>1)subTimer=setInterval(function(){sub=(sub+1)%subs.length;render()},SHOW/subs.length)}
+    else setTimeout(load,SHOW-8000);                                   /* fetch fresh scores just before they're shown */
+  }
+  function next(){
+    var n=(cur+1)%views.length;
+    if(n===1)setTimeout(function(){var f=$('adam').querySelector('iframe');f.src=f.src},2000);   /* reload Adam's page while it's hidden, so it starts fresh next time */
+    show(n);
+  }
+  setInterval(function(){if(cur===1)render()},1000);                  /* the clock in the header */
+  load().then(function(){size()});
+  window.addEventListener('resize',size);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(size);
+  show(0);setInterval(next,SHOW);
+
+  /* tap: full screen, and ask the screen to stay awake */
+  var wl=null;
+  document.addEventListener('click',function(){
+    var d=document.documentElement;if(!document.fullscreenElement&&d.requestFullscreen)d.requestFullscreen().catch(function(){});
+    if('wakeLock' in navigator&&!wl)navigator.wakeLock.request('screen').then(function(x){wl=x;x.addEventListener('release',function(){wl=null})}).catch(function(){});
+    $('hint').classList.add('gone');
+  });
+  setTimeout(function(){$('hint').classList.add('gone')},8000);
+  /* keys: right arrow or space skips to the next screen */
+  document.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key===' '){next()}});
+})();
+</script>
+</body>
+</html>
