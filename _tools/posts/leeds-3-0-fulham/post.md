@@ -40,10 +40,8 @@ After some of the highs and lows we’ve experienced as Leeds supporters over th
 
 Next up is a Boxing Day trip to Villa Park, but for now, let’s enjoy the festivities and another victory.
 
-Merry Christmas to all my fellow Leeds fans and everyone who has watched and supported the matchday vlogs throughout 2026.
+Merry Christmas to all my fellow Leeds fans.
 
 *Marching On Together. Always. 💛🤍💙*
-
-*Watch my full Leeds United vs Fulham matchday vlog below.*
 
 ## My verdict: Late, nervy, and fourth in the Premier League for Christmas.

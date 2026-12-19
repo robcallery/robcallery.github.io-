@@ -64,13 +64,9 @@ Would I take another performance like this next week if it guaranteed three poin
 
 There will be better performances, more entertaining afternoons and hopefully a few games where my Apple Watch doesn’t think I’m doing a cardiovascular workout while standing in the South Stand.
 
-For now, though, it’s another victory, another three points and another matchday vlog in the collection.
+For now, though, it’s another victory and another three points.
 
 It wasn’t fun. It wasn’t pretty. But three points are three points.
-
-## Watch the matchday vlog
-
-Join me for another afternoon at Elland Road, capturing the atmosphere, the frustrations and the reality of following Leeds United.
 
 Not every adventure is a thriller, even when you’re travelling the world one beer at a time.
 
