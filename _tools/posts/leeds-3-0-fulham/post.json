@@ -1,17 +1,100 @@
-{"date": "2026-12-19", "competition": "Premier League", "season": "26/27", "matchday": 16,
- "venue": "Elland Road", "attendance": "36,151", "kind": "home",
- "home": {"name": "Leeds United", "short": "LEE", "kit": ["plain", "#ffffff", "#1d428a", "#ffcd00"]},
- "away": {"name": "Fulham", "short": "FUL", "kit": ["plain", "#ffffff", "#000000", "#cc0000"]},
- "score": [3, 0], "scorers": "Calvert-Lewin 78', 90+2' · James 86'",
+{
+ "date": "2026-12-19",
+ "competition": "Premier League",
+ "season": "26/27",
+ "matchday": 16,
+ "venue": "Elland Road",
+ "attendance": "36,151",
+ "kind": "home",
+ "home": {
+  "name": "Leeds United",
+  "short": "LEE",
+  "kit": [
+   "plain",
+   "#ffffff",
+   "#1d428a",
+   "#ffcd00"
+  ]
+ },
+ "away": {
+  "name": "Fulham",
+  "short": "FUL",
+  "kit": [
+   "check",
+   "#c8102e",
+   "#111111"
+  ]
+ },
+ "score": [
+  3,
+  0
+ ],
+ "scorers": "Calvert-Lewin 78', 90+2' · James 86'",
  "slug": "leeds-3-0-fulham-2026-12-19",
- "stats": [["Possession", "54%", "46%"], ["Shots", 15, 5], ["On target", 7, 2], ["Red cards", 0, 1]],
+ "stats": [
+  [
+   "Possession",
+   "54%",
+   "46%"
+  ],
+  [
+   "Shots",
+   15,
+   5
+  ],
+  [
+   "On target",
+   7,
+   2
+  ],
+  [
+   "Red cards",
+   0,
+   1
+  ]
+ ],
  "teaser": "Calvert-Lewin scores twice, Dan James adds a third against ten-man Fulham, and Leeds go fourth for Christmas.",
  "description": "Leeds United 3–0 Fulham at Elland Road: all three goals in the last 12 minutes, twelve home games unbeaten and Leeds up to fourth.",
- "star": {"first": "Dominic", "last": "Calvert-Lewin", "pos": "Forward",
-          "stats": [["Goals", "78', 90+2'"], ["League goals", "10"], ["Result", "3–0"]],
-          "line": "Had his penalty saved, scored the rebound, then wrapped it up in stoppage time.", "big": "2", "caption": "Goals"},
- "sources": [["Leeds United: match centre", "https://www.leedsunited.com/en/matches/mens/leeds-united-fc-v-fulham-fc-premier-league-20261219?tab=live"],
-             ["Sky Sports: Leeds 3-0 Fulham report", "https://www.skysports.com/football/leeds-united-vs-fulham/8618156850924835232"],
-             ["Flashscore: Calvert-Lewin bags brace as Leeds beat 10-man Fulham", "https://www.flashscoreusa.com/news/soccer-premier-league-calvert-lewin-bags-brace-as-leeds-punish-fulham-after-robinson-s-red/Ee8Stqwg/"]],
- "board": ["THREE POINTS", "FOR CHRISTMAS", "LEE 3–0 FUL"],
- "hub_kick": "Leeds United"}
+ "star": {
+  "first": "Dominic",
+  "last": "Calvert-Lewin",
+  "pos": "Forward",
+  "stats": [
+   [
+    "Goals",
+    "78', 90+2'"
+   ],
+   [
+    "League goals",
+    "10"
+   ],
+   [
+    "Result",
+    "3–0"
+   ]
+  ],
+  "line": "Had his penalty saved, scored the rebound, then wrapped it up in stoppage time.",
+  "big": "2",
+  "caption": "Goals"
+ },
+ "sources": [
+  [
+   "Leeds United: match centre",
+   "https://www.leedsunited.com/en/matches/mens/leeds-united-fc-v-fulham-fc-premier-league-20261219?tab=live"
+  ],
+  [
+   "Sky Sports: Leeds 3-0 Fulham report",
+   "https://www.skysports.com/football/leeds-united-vs-fulham/8618156850924835232"
+  ],
+  [
+   "Flashscore: Calvert-Lewin bags brace as Leeds beat 10-man Fulham",
+   "https://www.flashscoreusa.com/news/soccer-premier-league-calvert-lewin-bags-brace-as-leeds-punish-fulham-after-robinson-s-red/Ee8Stqwg/"
+  ]
+ ],
+ "board": [
+  "THREE POINTS",
+  "FOR CHRISTMAS",
+  "LEE 3–0 FUL"
+ ],
+ "hub_kick": "Leeds United"
+}

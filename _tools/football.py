@@ -21,6 +21,8 @@ def board_kit(kit_, side):
     t = kit_[0]
     if t == 'stripes':
         return f'repeating-linear-gradient(90deg,{kit_[1]} 0 25%,{kit_[2]} 25% 50%)'
+    if t == 'check':
+        return f'repeating-conic-gradient({kit_[1]} 0 25%,{kit_[2]} 0 50%) 0 0/6px 6px'
     main, t1, t2 = kit_[1], kit_[2], kit_[3]
     if side == 'home':
         return f'linear-gradient(90deg,{t2} 0 20%,{t1} 20% 40%,{main} 40%)'
@@ -31,6 +33,8 @@ def card_half(kit_, side):
     x0 = 18 if side == 'home' else 120
     if kit_[0] == 'stripes':
         return ''.join(f'<rect x="{x0 + 17 * k:.1f}" y="44" width="17.0" height="196" fill="{kit_[1 + k % 2]}"/>' for k in range(6))
+    if kit_[0] == 'check':   # a chequerboard of 17 x 14 squares
+        return ''.join(f'<rect x="{x0 + 17 * i}" y="{44 + 14 * j}" width="17" height="14" fill="{kit_[1 + (i + j) % 2]}"/>' for i in range(6) for j in range(14))
     main, t1, t2 = kit_[1], kit_[2], kit_[3]
     if side == 'home':
         return (f'<rect x="18" y="44" width="102" height="196" fill="{main}"/><rect x="110" y="44" width="4" height="196" fill="{t2}"/>'
@@ -45,7 +49,7 @@ def main_colour(kit_):
 
 def ink_colour(kit_):
     """A readable colour to write on the kit's main colour."""
-    if kit_[0] == 'stripes':
+    if kit_[0] in ('stripes', 'check'):
         return '#ffffff'
     c = kit_[1].lstrip('#'); r, g, b = (int(c[i:i + 2], 16) for i in (0, 2, 4))
     light = (0.299 * r + 0.587 * g + 0.114 * b) > 150
@@ -131,8 +135,9 @@ def og_svg(p, no, title):
                     else f'<rect x="{x}" y="110" width="12" height="200" fill="{k[2]}"/><rect x="{x + 12}" y="110" width="8" height="200" fill="{k[3]}"/>')
             body = f'<rect x="{x}" y="110" width="320" height="200" rx="14" fill="{k[1]}"/>'
         else:
-            body = f'<clipPath id="og{side}"><rect x="{x}" y="110" width="320" height="200" rx="14"/></clipPath><g clip-path="url(#og{side})">' + ''.join(
-                f'<rect x="{x + 40 * i}" y="110" width="40" height="200" fill="{k[1 + i % 2]}"/>' for i in range(8)) + '</g>'
+            cells = (''.join(f'<rect x="{x + 40 * i}" y="{110 + 40 * j}" width="40" height="40" fill="{k[1 + (i + j) % 2]}"/>' for i in range(8) for j in range(5))
+                     if k[0] == 'check' else ''.join(f'<rect x="{x + 40 * i}" y="110" width="40" height="200" fill="{k[1 + i % 2]}"/>' for i in range(8)))
+            body = f'<clipPath id="og{side}"><rect x="{x}" y="110" width="320" height="200" rx="14"/></clipPath><g clip-path="url(#og{side})">' + cells + '</g>'
         lx = x + 160 if side == 'home' else x + 160
         return body + trim + f'<rect x="{lx - 70}" y="236" width="140" height="56" rx="8" fill="#0a1838"/><text x="{lx}" y="280" text-anchor="middle" font-family="Bebas Neue,Impact,sans-serif" font-size="44" fill="#fff" letter-spacing="2">{esc(short)}</text>'
     t = kit.wrap(title, 36)[:2]
