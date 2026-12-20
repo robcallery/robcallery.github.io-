@@ -25,6 +25,8 @@ def read(path):
 
 
 def write(path, text):
+    import consent_tag
+    text = consent_tag.tag(path.lstrip('/'), text)
     p = os.path.join(ROOT, path.lstrip('/'))
     os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, 'w', encoding='utf-8').write(text)

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cookie Policy - Rob Callery</title>
-<meta name="description" content="Callery.co.uk&#x27;s cookie policy: no analytics or advertising cookies, and the only cookies are Cloudflare security cookies.">
+<meta name="description" content="Callery.co.uk&#x27;s cookie policy: no advertising cookies; Google Analytics cookies only if you accept, plus Cloudflare security cookies.">
 <link rel="canonical" href="https://callery.co.uk/cookies/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -46,7 +46,8 @@
   .note{background:#efe6cc;border-left:4px solid var(--yellow);padding:.7em .9em;border-radius:0 8px 8px 0;margin:.4em 0 1em;font-size:.95rem}
   footer{text-align:center;padding:22px 16px;color:var(--muted);font-size:.85rem;background:#3b2312}
   @media (max-width:520px){.brand span{display:none}header{padding:16px}}
-</style>
+.ccbtn{font:inherit;font-weight:600;padding:8px 14px;border-radius:8px;border:2px solid currentColor;background:none;color:inherit;cursor:pointer;margin-right:6px}</style>
+<script src="/consent.js" defer></script>
 </head>
 <body>
 <header>
@@ -56,10 +57,10 @@
 <main>
   <div class="kick">The small print</div>
   <h1>Cookie Policy</h1>
-  <p class="lede">How Callery.co.uk uses cookies and browser storage. Short version: the site doesn't, apart from a Cloudflare security check if one is ever needed.</p>
+  <p class="lede">How Callery.co.uk uses cookies and browser storage. Short version: Google Analytics cookies only if you press “Accept”, and a Cloudflare security check if one is ever needed.</p>
   <nav class="switch" aria-label="Policies"><a href="/privacy/">Privacy Policy</a><a href="/cookies/" aria-current="page">Cookie Policy</a></nav>
   <article class="doc">
-    <p class="upd">Callery.co.uk · Last updated: 21 November 2026</p>
+    <p class="upd">Callery.co.uk · Last updated: 20 December 2026</p>
 
     <h2>1. About this policy</h2>
     <p>This policy explains how Callery.co.uk uses cookies and similar browser technologies.</p>
@@ -72,12 +73,12 @@
     <p>Similar technologies include local storage and session storage within your browser.</p>
 
     <h2>3. How Callery.co.uk uses cookies</h2>
+    <p>Callery.co.uk uses <strong>Google Analytics</strong> to count visits, but only if you accept analytics cookies in the banner (see section 5).</p>
     <p>Callery.co.uk does not use:</p>
     <ul>
-      <li>Google Analytics or other visitor analytics services.</li>
       <li>Advertising or remarketing cookies.</li>
       <li>Behavioural tracking or profiling cookies.</li>
-      <li>Embedded social media posts. The <a href="/live/">Live</a> page can show Twitch’s player and chat, but only after you press play (see section 6).</li>
+      <li>Embedded social media posts. The <a href="/live/">Live</a> page can show Twitch’s player and chat, but only after you press play (see section 7).</li>
     </ul>
     <p>The website runs on Cloudflare infrastructure, which may set a cookie when required for security, such as checking that a visitor is not an automated attack.</p>
     <p>This helps protect the website against automated abuse and malicious requests.</p>
@@ -92,31 +93,39 @@
     <p>Cloudflare's bot cookie <code>__cf_bm</code> is <strong>not</strong> currently used on Callery.co.uk, because Bot Fight Mode is switched off.</p>
     <p>These cookies are strictly necessary for security, so under the UK's Privacy and Electronic Communications Regulations they may be used without prior consent. Cloudflare describes them in its <a href="https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/" rel="noopener">cookie documentation</a>.</p>
 
-    <h2>5. Functional browser storage</h2>
-    <p>Callery.co.uk's own pages do not set cookies. One page uses your browser's local storage: the <strong>Disney checklists</strong> save which rides you have ticked off (and a copy of each park's ride list, so it still works with a weak signal). The copy on your device is there so the checklist still works with a weak signal; your ticks are also saved to your account so they follow you between devices (see the <a href="/privacy/">Privacy Policy</a>). It is only there because you asked the page to remember your ticks, so it is strictly necessary and does not need consent. You can clear it with the page’s “Start this park again” button or by clearing site data in your browser.</p><p>Other interactive features, such as the beer passport, travel guides, Football Tales album, match centre and CALFAX, keep any temporary settings only while the page is open.</p>
+    <h2>5. Analytics cookies (only with your consent)</h2>
+    <p>If you press “Accept” in the cookie banner, Google Analytics loads and sets these cookies. If you press “No thanks” or ignore the banner, Google Analytics is not loaded and they are never set.</p>
+    <div class="tbl"><table><thead><tr><th>Cookie</th><th>Provider</th><th>Purpose</th><th>Duration</th></tr></thead><tbody>
+      <tr><td><code>_ga</code></td><td>Google Analytics</td><td>Tells visitors apart with a random ID, so visits can be counted.</td><td>2 years</td></tr>
+      <tr><td><code>_ga_S59YKYE659</code></td><td>Google Analytics</td><td>Keeps track of the current visit (session).</td><td>2 years</td></tr>
+    </tbody></table></div>
+    <p>Browsers may delete these sooner; Safari, for example, limits how long such cookies last. Advertising features and Google signals are switched off. Google describes these cookies in its <a href="https://support.google.com/analytics/answer/11397207" rel="noopener">cookie usage article</a>, and how it uses the data in <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites that use its services</a>.</p>
+    <p><button type="button" class="ccbtn" onclick="window.calleryCookieSettings&&calleryCookieSettings()">Change cookie settings</button> Pressing “No thanks” there withdraws your consent and deletes the Google Analytics cookies.</p>
 
-    <h2>6. Live data and third-party websites</h2>
+    <h2>6. Functional browser storage</h2>
+    <p>Your cookie choice is kept in your browser's local storage (<code>callery-consent</code>) for a year, so the banner doesn't keep reappearing. This is needed to respect your choice, so it doesn't need consent. Apart from that, one page uses local storage: the <strong>Disney checklists</strong> save which rides you have ticked off (and a copy of each park's ride list, so it still works with a weak signal). The copy on your device is there so the checklist still works with a weak signal; your ticks are also saved to your account so they follow you between devices (see the <a href="/privacy/">Privacy Policy</a>). It is only there because you asked the page to remember your ticks, so it is strictly necessary and does not need consent. You can clear it with the page’s “Start this park again” button or by clearing site data in your browser.</p><p>Other interactive features, such as the beer passport, travel guides, Football Tales album, match centre and CALFAX, keep any temporary settings only while the page is open.</p>
+
+    <h2>7. Live data and third-party websites</h2>
     <p>Some pages show live football scores or the weather in Leeds. Your browser fetches this information directly from the provider, such as ESPN, FotMob or Open-Meteo, and the site's typefaces come from Google Fonts. These requests are listed in our <a href="/privacy/">Privacy Policy</a>. Callery.co.uk does not ask these providers to set cookies, and none were found when the site was checked on 30 October 2026.</p>
     <p><strong>Twitch on the Live page.</strong> The <a href="/live/">Live</a> page loads nothing from Twitch until you press “Watch Stream” or “Load the chat”. Once you do, Twitch’s player and chat load inside the page and Twitch may set its own cookies, including sign-in and advertising cookies. Those cookies are Twitch’s, not ours, and are described in <a href="https://legal.twitch.com/legal/cookie-notice" rel="noopener">Twitch’s cookie notice</a>. Pressing play is how you choose to allow them; if you would rather not, use the “Open on twitch.tv” link instead.</p>
     <p>Callery.co.uk also contains links to websites operated by third parties.</p>
     <p>Following an external link takes you to a separate service that may have its own cookies and privacy policy.</p>
     <p>Callery.co.uk does not control the cookies used by those external websites.</p>
 
-    <h2>7. Managing cookies</h2>
+    <h2>8. Managing cookies</h2>
     <p>Most web browsers allow you to inspect, block or delete cookies through their privacy and security settings.</p>
     <p>Please be aware that blocking cookies needed for website security may stop you passing a Cloudflare security check if one is shown.</p>
 
-    <h2>8. Cookie consent</h2>
-    <p>Callery.co.uk does not use non-essential cookies, so there is no cookie banner.</p>
-    <p>If non-essential cookies or similar technologies are introduced that require consent under UK law, appropriate consent controls will be implemented before those technologies are activated.</p>
+    <h2>9. Cookie consent</h2>
+    <p>Google Analytics cookies are not strictly necessary, so under the UK's Privacy and Electronic Communications Regulations they need your consent. A banner asks on your first visit, with “Accept” and “No thanks” buttons of equal weight, and nothing is loaded from Google until you accept. Your choice is asked again after a year, and you can change it at any time with the button in section 5.</p>
 
-    <h2>9. Changes to this policy</h2>
+    <h2>10. Changes to this policy</h2>
     <p>This policy will be reviewed whenever website functionality or the technologies used to operate the site change.</p>
 
-    <h2>10. Contact</h2>
+    <h2>11. Contact</h2>
     <p>For questions about this policy, contact:</p>
     <p>Rob Callery<br>Website: <a href="https://callery.co.uk">https://callery.co.uk</a><br>Email: <a href="mailto:hello@callery.co.uk">hello@callery.co.uk</a></p>
-    <p class="upd">Last updated: 21 November 2026</p>
+    <p class="upd">Last updated: 20 December 2026</p>
 
   </article>
 </main>

@@ -147,3 +147,11 @@ Add a flight from a small JSON file of local times (each at its own airport), th
 airline, colour, aircraft family and distance from earlier flights, then rebuilds all six pages.
 `python3 _tools/aviation.py check` should then say "No page would change."
 A new airline, aircraft type or route needs extra fields (and, for a new route, a map arc), and the script says so.
+
+## Google Analytics and cookie consent
+
+`/consent.js` shows the cookie banner and loads Google Analytics (G-S59YKYE659) **only after "Accept"**.
+Every public page has `<script src="/consent.js" defer></script>` before `</head>`. `kit.write()` adds it to
+pages the tools write; for hand-made pages run `python3 _tools/consent_tag.py`. Not tagged: /stream/,
+/starting-soon.html, /homehub/ and the private Disney pages. The banner never shows inside frames.
+If anything else starts setting cookies, update /privacy/ and /cookies/.
