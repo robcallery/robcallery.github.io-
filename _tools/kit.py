@@ -388,7 +388,7 @@ def discuss(p):
     main = th or inv
     lab = 'Talk about this on Discord' if th else 'Join the chat on Discord'
     join = (f'<p class="dc-j">New to the server? <a href="{esc(inv)}" target="_blank" rel="noopener">Join it first<span class="vh"> (opens Discord)</span></a>, then come back to this link.</p>'
-            if th and inv else '')
+            if th and inv and 'discord.gg/' not in th else '')   # a channel invite joins them anyway
     return ('<section class="dc" aria-label="Comments on Discord"><style>.dc{margin:2rem 0 1rem;padding:1.1rem 1.2rem;border-radius:14px;background:#eef0fe;border:2px solid #5865f2;color:#1e1f2e}'
             '.dc .dc-h{margin:0 0 .3rem;font:700 1.2rem/1.2 Inter,system-ui,sans-serif}.dc p{margin:.2rem 0 .8rem}.dc .dc-b{display:inline-block;background:#5865f2;color:#fff;font-weight:700;'
             'padding:.7rem 1.1rem;border-radius:10px;text-decoration:none}.dc .dc-b:hover,.dc .dc-b:focus-visible{background:#4752c4}.dc p.dc-j{font-size:.9rem;margin:14px 0 0 !important;line-height:1.4}'
