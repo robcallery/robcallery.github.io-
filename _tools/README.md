@@ -155,3 +155,10 @@ Every public page has `<script src="/consent.js" defer></script>` before `</head
 pages the tools write; for hand-made pages run `python3 _tools/consent_tag.py`. Not tagged: /stream/,
 /starting-soon.html, /homehub/ and the private Disney pages. The banner never shows inside frames.
 If anything else starts setting cookies, update /privacy/ and /cookies/.
+
+## Discord comments button
+
+Put the server invite in `_tools/data/discord.json` (`{"invite": "https://discord.gg/..."}`) and, for each
+post, its forum-thread link in post.json as `"discord": "https://discord.com/channels/<server>/<thread>"`.
+Football Tales and Bar Talk posts then end with "Talk about this on Discord" (plus a "join the server first"
+link). With only the invite set, the button says "Join the chat on Discord". With neither, nothing shows.

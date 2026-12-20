@@ -375,3 +375,23 @@ def seo_block(desc, url, title, image, og_type='article', extra=''):
 def set_seo(h, block, title):
     h = re.sub(r'<!-- seo -->.*?<!-- /seo -->', lambda m: block, h, count=1, flags=re.S)
     return re.sub(r'<title>.*?</title>', lambda m: f'<title>{esc(title, False)}</title>', h, count=1, flags=re.S)
+
+
+def discuss(p):
+    """'Talk about this on Discord' button for the end of a post.
+    The server invite lives in data/discord.json ({"invite": "https://discord.gg/..."}); a post's own forum
+    thread goes in its post.json as "discord". With neither set, nothing is shown."""
+    inv = load('discord').get('invite', '').strip()
+    th = (p.get('discord') or '').strip()
+    if not (inv or th):
+        return ''
+    main = th or inv
+    lab = 'Talk about this on Discord' if th else 'Join the chat on Discord'
+    join = (f'<p class="dc-j">New to the server? <a href="{esc(inv)}" target="_blank" rel="noopener">Join it first<span class="vh"> (opens Discord)</span></a>, then come back to this link.</p>'
+            if th and inv else '')
+    return ('<section class="dc" aria-label="Comments on Discord"><style>.dc{margin:2rem 0 1rem;padding:1.1rem 1.2rem;border-radius:14px;background:#eef0fe;border:2px solid #5865f2;color:#1e1f2e}'
+            '.dc .dc-h{margin:0 0 .3rem;font:700 1.2rem/1.2 Inter,system-ui,sans-serif}.dc p{margin:.2rem 0 .8rem}.dc .dc-b{display:inline-block;background:#5865f2;color:#fff;font-weight:700;'
+            'padding:.7rem 1.1rem;border-radius:10px;text-decoration:none}.dc .dc-b:hover,.dc .dc-b:focus-visible{background:#4752c4}.dc p.dc-j{font-size:.9rem;margin:14px 0 0 !important;line-height:1.4}'
+            '.dc .dc-j a{color:#3b46b8}</style>'
+            '<p class="dc-h">Join the conversation</p><p>Agree? Disagree? Comments live on my Discord server.</p>'
+            f'<a class="dc-b" href="{esc(main)}" target="_blank" rel="noopener">{lab}<span class="vh"> (opens Discord)</span></a>{join}</section>')

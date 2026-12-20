@@ -240,6 +240,7 @@ def build(folder, dry=False):
     story = (f'<div class="story paper">\n    <p class="kicker"><span>Match report</span>{esc(kicker)}</p>\n    <h1>{esc(title_disp, False)}</h1>\n'
              f'    <p class="by">By Rob Callery · <time datetime="{p["date"]}">{kit.day_date(p["date"])}</time> · {esc(p["venue"])}</p>\n    {body}\n'
              f'    <p class="mot">{esc(p.get("sign_off", "Marching On Together."))}</p>\n'
+             + (f'    {kit.discuss(p)}\n' if kit.discuss(p) else '')
              + (f'    <details class="srcfold"><summary>Sources for the match facts</summary><ul>{srcs}</ul></details>\n' if srcs else '') + '  </div>')
     t = re.sub(r'<div class="story paper">.*?\n  </div>\n  <nav class="cardnav"', lambda m: story + '\n  <nav class="cardnav"', t, count=1, flags=re.S)
     # card to card

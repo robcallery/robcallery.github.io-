@@ -136,7 +136,7 @@ def build_post(p, src, title, body):
              f'    <p class="by">By <a href="/">Rob Callery</a> · <time datetime="{p["date"]}">{kit.long_date(p["date"])}</time> · {mins} min read</p></header>')
     t = re.sub(r'<header class="board chalk".*?</header>', lambda m: board, t, count=1, flags=re.S)
     body = re.sub(r'<!--w:[\w-]+-->', '', body)
-    paper = f'<div class="paper">\n    <div class="prose">{body}</div>\n    {ask_box(p.get("ask"))}\n    {kit.share(title, url)}\n  </div>'
+    paper = f'<div class="paper">\n    <div class="prose">{body}</div>\n    {ask_box(p.get("ask"))}\n    {kit.discuss(p)}\n    {kit.share(title, url)}\n  </div>'
     t = re.sub(r'<div class="paper">.*?</section>\n  </div>(?=\n  <section class="board-wrap rel")', lambda m: paper, t, count=1, flags=re.S)
     me = {'cat': cat, 'url': path, 'label': p['sport'], 'sub': sub, 'title': title, 'teaser': p['teaser'], 'date': p['date'], 'mins': mins}
     t = re.sub(r'(<section class="board-wrap rel"[^>]*><h2[^>]*>.*?</h2><ul class="notes">).*?(</ul></section>)', lambda m: m.group(1) + related(notes, path) + m.group(2), t, count=1, flags=re.S)
@@ -194,7 +194,7 @@ def build_rant(p, src, title, body):
     t = head(t, p, title, url, p['description'], 'Make It Make Sense?!', crumbs, ['Make It Make Sense', 'Bar Talk', 'Rants'], src, mins, series)
     sheet = (f'<div class="sheet">\n    <p class="f-k"><span>Make it make sense?!</span>Rant No. {no}</p>\n    <h1>{esc(title)}</h1>\n    <p class="q">{esc(p["question"])}</p>\n'
              f'    <p class="by">By <a href="/">Rob Callery</a> · <time datetime="{p["date"]}">{kit.long_date(p["date"])}</time> · {mins} min read · Found on the wall of the VAR &amp; Firkin gents</p>\n'
-             f'    <div class="prose">{re.sub(r"<!--w:[\w-]+-->", "", body)}</div>\n    {ask_box(p.get("ask"))}\n    {kit.share(title, url)}\n  </div>')
+             f'    <div class="prose">{re.sub(r"<!--w:[\w-]+-->", "", body)}</div>\n    {ask_box(p.get("ask"))}\n    {kit.discuss(p)}\n    {kit.share(title, url)}\n  </div>')
     t = re.sub(r'<div class="sheet">.*?</section>\n  </div>', lambda m: sheet, t, count=1, flags=re.S)
     pv = (f'<a class="rn prev" href="{prev["url"]}" rel="prev"><small>← Previous rant</small><b>{esc(prev["question"])}</b></a>' if prev
           else '<div class="rn none prev"><small>Previous rant</small><b>This is where it all started.</b></div>')
