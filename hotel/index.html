@@ -70,6 +70,7 @@ ul li{padding:calc(var(--u)*.38) 0 calc(var(--u)*.38) calc(var(--u)*1.6);positio
 ul li::before{content:"✦";position:absolute;left:0;color:var(--gold);font-size:.8em;top:calc(var(--u)*.5)}
 .wifi{display:grid;gap:calc(var(--u)*1.1);font-size:calc(var(--u)*1.15);line-height:1.5}
 .wifi .net{font-family:"Playfair Display",serif;font-size:calc(var(--u)*1.7);font-weight:700}
+.qrrow{display:flex;align-items:center;gap:calc(var(--u)*1.8)}.qr{width:calc(var(--u)*13);height:auto;image-rendering:pixelated;background:#fff;padding:calc(var(--u)*.4);border:1px solid rgba(184,149,90,.6);flex:none}
 .wifi .tip{background:#ebe5d8;padding:calc(var(--u)*1) calc(var(--u)*1.2);border-left:3px solid var(--gold)}
 .rec{font-size:calc(var(--u)*1.2);line-height:1.6}
 .rec p+p{margin-top:calc(var(--u)*.9)}
@@ -144,8 +145,8 @@ footer{position:absolute;left:0;right:0;bottom:0;height:calc(var(--u)*5.4);displ
       </div>
       <div class="pg"><h2><small>Stay connected</small>Complimentary Guest Wi-Fi</h2>
         <div class="wifi">
-          <div class="net">Details on your welcome card</div>
-          <div>Scan the QR code on the card to connect.</div>
+          <div class="qrrow"><img class="qr" src="/hotel/wifi-qr.png" alt="QR code to join the guest Wi-Fi" width="704" height="706">
+            <div><div class="net">Scan to connect</div>Point your phone’s camera at the code and tap to join.</div></div>
           <div class="tip"><b>Technical support:</b> Rob.<br>Complaints about Wi-Fi speed are subject to a <span style="white-space:nowrap">call-out</span> charge.</div>
         </div>
       </div>
