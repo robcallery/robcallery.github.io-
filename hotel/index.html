@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome home, Yoshi · The Owl &amp; The Pussycat</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#13283b">
+<link rel="icon" href="/hotel/crest.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#13283b;--navy2:#0c1b29;--gold:#b8955a;--gold2:#e2c58f;--cream:#f6f1e7;--u:min(1vw,1.7778vh)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--navy2);overflow:hidden}
+body{font-family:"Open Sans",system-ui,sans-serif;color:var(--cream);display:grid;place-items:center;cursor:default;-webkit-font-smoothing:antialiased}
+/* a 16:9 "TV" that scales to any screen */
+.tv{position:relative;width:calc(var(--u)*100);height:calc(var(--u)*56.25);overflow:hidden;
+  background:radial-gradient(ellipse 70% 90% at 28% 45%,#22405a 0%,var(--navy) 45%,var(--navy2) 100%)}
+.tv::before{content:"";position:absolute;inset:0;opacity:.07;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M30 4l6 26-6 26-6-26z' fill='none' stroke='%23e2c58f' stroke-width='1'/%3E%3C/svg%3E");background-size:calc(var(--u)*5) calc(var(--u)*5)}
+.frame{position:absolute;inset:calc(var(--u)*1.4);border:1px solid rgba(184,149,90,.55);pointer-events:none}
+.frame::after{content:"";position:absolute;inset:calc(var(--u)*.45);border:1px solid rgba(184,149,90,.25)}
+.glow{position:absolute;width:calc(var(--u)*60);height:calc(var(--u)*60);border-radius:50%;left:-10%;top:-20%;
+  background:radial-gradient(circle,rgba(226,197,143,.14),transparent 65%);animation:drift 26s ease-in-out infinite alternate;pointer-events:none}
+@keyframes drift{to{transform:translate(calc(var(--u)*30),calc(var(--u)*14))}}
+.snow{position:absolute;inset:0;pointer-events:none}
+.snow i{position:absolute;top:-2%;width:calc(var(--u)*.35);height:calc(var(--u)*.35);border-radius:50%;background:#fff;opacity:.5;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(calc(var(--u)*3),calc(var(--u)*60))}}
+
+header{position:absolute;left:calc(var(--u)*4);right:calc(var(--u)*4);top:calc(var(--u)*3);display:flex;align-items:center;gap:calc(var(--u)*1.6)}
+header img{height:calc(var(--u)*6.4);width:auto}
+.brand b{display:block;font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:calc(var(--u)*2.1);letter-spacing:.06em}
+.brand span{display:block;font-weight:700;font-size:calc(var(--u)*.95);letter-spacing:.28em;color:var(--gold);margin-top:calc(var(--u)*.3)}
+.right{margin-left:auto;display:flex;align-items:center;gap:calc(var(--u)*2.4);text-align:right}
+.wx{font-size:calc(var(--u)*1.05);color:rgba(246,241,231,.8);line-height:1.35}
+.wx b{display:block;font-family:"Playfair Display",serif;font-size:calc(var(--u)*2.1);color:var(--cream);font-weight:600}
+.clock b{display:block;font-family:"Playfair Display",serif;font-weight:600;font-size:calc(var(--u)*3.6);line-height:1;font-variant-numeric:lining-nums tabular-nums}
+.clock span{font-size:calc(var(--u)*1.05);letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
+.sep{width:1px;height:calc(var(--u)*4.6);background:rgba(184,149,90,.5)}
+
+.hero{position:absolute;left:calc(var(--u)*6);top:calc(var(--u)*15.5);width:calc(var(--u)*50)}
+.greet{font-weight:700;font-size:calc(var(--u)*1.15);letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+h1{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;font-size:calc(var(--u)*6.4);line-height:1.02;margin:calc(var(--u)*1) 0 calc(var(--u)*1.4)}
+h1 em{display:block;font-style:italic;font-weight:600;color:var(--gold2)}
+.rule{width:calc(var(--u)*9);height:1px;background:var(--gold);margin-bottom:calc(var(--u)*1.6)}
+.hero p{font-size:calc(var(--u)*1.45);line-height:1.6;color:rgba(246,241,231,.88);max-width:calc(var(--u)*44)}
+.chips{display:flex;gap:calc(var(--u)*1);margin-top:calc(var(--u)*2.4);flex-wrap:wrap}
+.chip{border:1px solid rgba(184,149,90,.6);border-radius:calc(var(--u)*3);padding:calc(var(--u)*.7) calc(var(--u)*1.5);font-size:calc(var(--u)*1.1);font-weight:600;letter-spacing:.04em;background:rgba(12,27,41,.35)}
+.chip b{color:var(--gold2)}
+
+.panel{position:absolute;right:calc(var(--u)*5);top:calc(var(--u)*13.5);width:calc(var(--u)*36);height:calc(var(--u)*35);
+  background:rgba(246,241,231,.97);color:var(--navy);border-radius:calc(var(--u)*.5);box-shadow:0 calc(var(--u)*1.5) calc(var(--u)*4) rgba(0,0,0,.4);overflow:hidden;display:flex;flex-direction:column}
+.panel::before{content:"";position:absolute;inset:calc(var(--u)*.6);border:1px solid rgba(184,149,90,.5);pointer-events:none;border-radius:2px}
+nav{display:flex;border-bottom:1px solid rgba(184,149,90,.45);margin:calc(var(--u)*1.2) calc(var(--u)*1.6) 0}
+nav button{flex:1;background:none;border:0;font:700 calc(var(--u)*.9)/1 "Open Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#8a7a62;padding:calc(var(--u)*1) 0 calc(var(--u)*.9);cursor:pointer;position:relative}
+nav button.on{color:var(--navy)}
+nav button.on::after{content:"";position:absolute;left:20%;right:20%;bottom:-1px;height:2px;background:var(--gold)}
+.pages{position:relative;flex:1}
+.pg{position:absolute;inset:0;padding:calc(var(--u)*1.4) calc(var(--u)*2.4) calc(var(--u)*2.6);opacity:0;transform:translateY(calc(var(--u)*.8));transition:opacity .35s,transform .35s;pointer-events:none}
+.pg.on{opacity:1;transform:none;pointer-events:auto;transition:opacity .7s .35s,transform .7s .35s}
+.pg h2{font-family:"Playfair Display",serif;font-weight:700;font-size:calc(var(--u)*2);margin-bottom:calc(var(--u)*1.1)}
+.pg h2 small{display:block;font:700 calc(var(--u)*.85)/1.2 "Open Sans",sans-serif;letter-spacing:.24em;color:var(--gold);text-transform:uppercase;margin-bottom:calc(var(--u)*.4)}
+dl{display:grid;grid-template-columns:auto 1fr;font-size:calc(var(--u)*1.08)}
+dt,dd{padding:calc(var(--u)*.34) calc(var(--u)*.8)}
+dt{font-weight:700}
+dl>:nth-child(4n+1),dl>:nth-child(4n+2){background:#ebe5d8}
+ul{list-style:none;font-size:calc(var(--u)*1.12);line-height:1.5}
+ul li{padding:calc(var(--u)*.38) 0 calc(var(--u)*.38) calc(var(--u)*1.6);position:relative}
+ul li::before{content:"✦";position:absolute;left:0;color:var(--gold);font-size:.8em;top:calc(var(--u)*.5)}
+.wifi{display:grid;gap:calc(var(--u)*1.1);font-size:calc(var(--u)*1.15);line-height:1.5}
+.wifi .net{font-family:"Playfair Display",serif;font-size:calc(var(--u)*1.7);font-weight:700}
+.wifi .tip{background:#ebe5d8;padding:calc(var(--u)*1) calc(var(--u)*1.2);border-left:3px solid var(--gold)}
+.rec{font-size:calc(var(--u)*1.2);line-height:1.6}
+.rec p+p{margin-top:calc(var(--u)*.9)}
+.rec .stars{color:var(--gold);letter-spacing:.3em;font-size:calc(var(--u)*1.6);margin-top:calc(var(--u)*1.2)}
+.rec small{display:block;font-style:italic;color:#7a6f60;font-size:calc(var(--u)*.85)}
+.dots{position:absolute;bottom:calc(var(--u)*1.3);left:0;right:0;display:flex;justify-content:center;gap:calc(var(--u)*.6)}
+.dots i{width:calc(var(--u)*.55);height:calc(var(--u)*.55);border-radius:50%;background:#cdbf9f}
+.dots i.on{background:var(--gold);width:calc(var(--u)*1.6);border-radius:calc(var(--u)*.5);transition:width .5s}
+
+footer{position:absolute;left:0;right:0;bottom:0;height:calc(var(--u)*5.4);display:flex;align-items:center;background:rgba(8,18,28,.8);border-top:1px solid rgba(184,149,90,.45)}
+.tag{flex:none;height:100%;display:flex;align-items:center;padding:0 calc(var(--u)*2.2);background:var(--gold);color:var(--navy2);font:700 calc(var(--u)*.95)/1 "Open Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.tick{flex:1;overflow:hidden;white-space:nowrap;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.tick div{display:inline-block;padding-left:100%;animation:tick 75s linear infinite;font-size:calc(var(--u)*1.25)}
+.tick span{margin-right:calc(var(--u)*4)}
+.tick span::before{content:"✦";color:var(--gold);margin-right:calc(var(--u)*1.2)}
+@keyframes tick{to{transform:translateX(-100%)}}
+.hint{position:absolute;right:calc(var(--u)*5);top:calc(var(--u)*49.3);font-size:calc(var(--u)*.85);color:rgba(246,241,231,.45);letter-spacing:.08em}
+@media (prefers-reduced-motion:reduce){.glow,.snow,.tick div{animation:none}.tick div{padding-left:2%}}
+</style>
+</head>
+<body>
+<main class="tv" id="tv" aria-label="Welcome screen">
+  <div class="glow"></div><div class="snow" id="snow" aria-hidden="true"></div><div class="frame"></div>
+
+  <header>
+    <img src="/hotel/crest.webp" alt="The Owl &amp; The Pussycat crest" width="353" height="255">
+    <div class="brand"><b>THE OWL &amp; THE PUSSYCAT</b><span>BOUTIQUE FAMILY RESORT &amp; SPA</span></div>
+    <div class="right">
+      <div class="wx" id="wx" hidden><b id="wxT">–°</b><span id="wxD">Boroughbridge</span></div>
+      <div class="sep" id="wxSep" hidden></div>
+      <div class="clock"><b id="time">--:--</b><span id="date"></span></div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="greet" id="greet">Good evening</div>
+    <h1>Welcome home, <em>Yoshi!</em></h1>
+    <div class="rule"></div>
+    <p>Thank you for choosing The Owl &amp; The Pussycat for your 14-night Christmas getaway. Enjoy your stay at Yorkshire’s most exclusive, unaccredited family resort.</p>
+    <div class="chips"><div class="chip" id="xmas"></div><div class="chip">Concierge: <b>Mum</b></div></div>
+  </section>
+
+  <section class="panel" aria-label="Guest information">
+    <nav id="nav">
+      <button type="button" class="on">Directory</button><button type="button">Policies</button><button type="button">Wi-Fi</button><button type="button">Reception</button>
+    </nav>
+    <div class="pages">
+      <div class="pg on"><h2><small>At your service</small>Guest Directory</h2>
+        <dl>
+          <dt>Check-in</dt><dd>Whenever you turn up</dd>
+          <dt>Checkout</dt><dd>Unfortunately, in two weeks</dd>
+          <dt>Breakfast</dt><dd>Subject to Mum’s availability</dd>
+          <dt>Housekeeping</dt><dd>Do it yourself</dd>
+          <dt>Laundry service</dt><dd>Ask nicely</dd>
+          <dt>Restaurant</dt><dd>Set menu. No substitutions.</dd>
+          <dt>Residents’ bar</dt><dd>Bring your own beer</dd>
+          <dt>Spa</dt><dd>Bathroom, subject to availability</dd>
+          <dt>Entertainment</dt><dd>Leeds United and family gossip</dd>
+          <dt>Currency</dt><dd>GBP. Vietnamese dong not accepted.</dd>
+        </dl>
+      </div>
+      <div class="pg"><h2><small>House rules</small>Resort Policies</h2>
+        <ul>
+          <li>Heating is controlled exclusively by management.</li>
+          <li>All Leeds United matchdays must be observed.</li>
+          <li>Complaints about British weather will be ignored.</li>
+          <li>Outside food is permitted, provided you bring enough for everyone.</li>
+          <li>Management may ask whether you’ve eaten, regardless of when you last ate.</li>
+          <li>All-inclusive does not mean you can empty the fridge.</li>
+          <li>Late checkout may result in permanent residency.</li>
+        </ul>
+      </div>
+      <div class="pg"><h2><small>Stay connected</small>Complimentary Guest Wi-Fi</h2>
+        <div class="wifi">
+          <div class="net">Details on your welcome card</div>
+          <div>Scan the QR code on the card to connect.</div>
+          <div class="tip"><b>Technical support:</b> Rob.<br>Complaints about Wi-Fi speed are subject to a <span style="white-space:nowrap">call-out</span> charge.</div>
+        </div>
+      </div>
+      <div class="pg"><h2><small>Guest satisfaction</small>Reception</h2>
+        <div class="rec">
+          <p>For any issues during your stay, contact reception (shout downstairs).</p>
+          <p>Complaints will be investigated and subsequently ignored.</p>
+          <div class="stars">★★★★★</div>
+          <small>Self-awarded five-star rating. Not affiliated with any reputable hospitality organisation.</small>
+        </div>
+      </div>
+    </div>
+    <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
+  </section>
+  <div class="hint">Tap for full screen · ← → to browse</div>
+
+  <footer>
+    <div class="tag">Resort news</div>
+    <div class="tick"><div>
+      <span>Enjoy your stay &amp; Merry Christmas! — The Management</span>
+      <span>Heating is controlled exclusively by management</span>
+      <span>All Leeds United matchdays must be observed</span>
+      <span>Management may ask whether you’ve eaten, regardless of when you last ate</span>
+      <span>All-inclusive does not mean you can empty the fridge</span>
+      <span>Residents’ bar: bring your own beer</span>
+      <span>Late checkout may result in permanent residency</span>
+    </div></div>
+  </footer>
+</main>
+<script>
+(function(){
+  var T='Europe/London';
+  function parts(d){var o={};new Intl.DateTimeFormat('en-GB',{timeZone:T,hour:'2-digit',minute:'2-digit',hour12:false,weekday:'long',day:'numeric',month:'long',year:'numeric'}).formatToParts(d).forEach(function(p){o[p.type]=p.value});return o}
+  function tick(){
+    var d=new Date(),p=parts(d),h=+p.hour%24;
+    document.getElementById('time').textContent=(p.hour==='24'?'00':p.hour)+':'+p.minute;
+    document.getElementById('date').textContent=p.weekday+' '+p.day+' '+p.month;
+    document.getElementById('greet').textContent=h<5?'Good evening':h<12?'Good morning':h<17?'Good afternoon':'Good evening';
+    // Christmas countdown in UK days
+    var y=+p.year,m=new Date(p.month+' 1, 2000').getMonth()+1,day=+p.day;
+    var today=Date.UTC(y,m-1,day),xm=Date.UTC(y,11,25),n=Math.round((xm-today)/864e5),x=document.getElementById('xmas');
+    if(n>1)x.innerHTML='<b>'+n+'</b> sleeps until Christmas';
+    else if(n===1)x.innerHTML='<b>1</b> sleep until Christmas!';
+    else if(n===0)x.innerHTML='<b>Merry Christmas!</b> 🎄';
+    else if(m===12&&day===31)x.innerHTML='<b>Happy New Year’s Eve!</b> 🥂';
+    else if(m===12)x.innerHTML='<b>Season’s greetings</b>';
+    else x.innerHTML='<b>Happy New Year!</b> 🎆';
+  }
+  tick();setInterval(tick,1000);
+
+  // guest information panel: rotates every 14 s; arrows, tap or click to browse
+  var tabs=[].slice.call(document.querySelectorAll('nav button')),pgs=[].slice.call(document.querySelectorAll('.pg')),dots=[].slice.call(document.querySelectorAll('.dots i')),cur=0,timer;
+  function show(i){cur=(i+pgs.length)%pgs.length;[tabs,pgs,dots].forEach(function(a){a.forEach(function(e,k){e.classList.toggle('on',k===cur)})});clearInterval(timer);timer=setInterval(function(){show(cur+1)},14000)}
+  tabs.forEach(function(b,k){b.addEventListener('click',function(e){e.stopPropagation();show(k)})});
+  document.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key===' '){show(cur+1);e.preventDefault()}else if(e.key==='ArrowLeft'){show(cur-1);e.preventDefault()}});
+  show(0);
+
+  // gentle snow
+  var s=document.getElementById('snow');
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)for(var i=0;i<40;i++){var f=document.createElement('i');f.style.left=(Math.random()*100)+'%';f.style.animationDuration=(14+Math.random()*16)+'s';f.style.animationDelay=(-Math.random()*30)+'s';f.style.opacity=(.15+Math.random()*.45).toFixed(2);var z=.5+Math.random();f.style.transform='scale('+z+')';s.appendChild(f)}
+
+  // local weather (fixed town coordinates, no visitor location)
+  var W={0:'Clear',1:'Mainly clear',2:'Partly cloudy',3:'Overcast',45:'Fog',48:'Freezing fog',51:'Light drizzle',53:'Drizzle',55:'Heavy drizzle',56:'Freezing drizzle',57:'Freezing drizzle',61:'Light rain',63:'Rain',65:'Heavy rain',66:'Freezing rain',67:'Freezing rain',71:'Light snow',73:'Snow',75:'Heavy snow',77:'Snow grains',80:'Showers',81:'Showers',82:'Heavy showers',85:'Snow showers',86:'Snow showers',95:'Thunderstorm',96:'Thunderstorm',99:'Thunderstorm'};
+  function wx(){fetch('https://api.open-meteo.com/v1/forecast?latitude=54.0947&longitude=-1.3974&current=temperature_2m,weather_code&timezone=Europe%2FLondon').then(function(r){return r.json()}).then(function(j){var c=j.current;if(!c)return;
+    document.getElementById('wxT').textContent=Math.round(c.temperature_2m)+'°C';document.getElementById('wxD').textContent=(W[c.weather_code]||'')+' · Boroughbridge';
+    document.getElementById('wx').hidden=false;document.getElementById('wxSep').hidden=false}).catch(function(){})}
+  wx();setInterval(wx,15*60000);
+
+  // tap: full screen and keep the screen awake (TVs, tablets)
+  var wl=null;
+  document.getElementById('tv').addEventListener('click',function(){var d=document.documentElement;if(!document.fullscreenElement&&d.requestFullscreen)d.requestFullscreen().catch(function(){});
+    if('wakeLock' in navigator&&!wl)navigator.wakeLock.request('screen').then(function(x){wl=x;x.addEventListener('release',function(){wl=null})}).catch(function(){})});
+  document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible'&&document.fullscreenElement&&'wakeLock' in navigator&&!wl)navigator.wakeLock.request('screen').then(function(x){wl=x}).catch(function(){})});
+})();
+</script>
+</body>
+</html>
