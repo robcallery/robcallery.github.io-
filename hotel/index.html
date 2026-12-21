@@ -57,7 +57,7 @@ h1 em{display:block;font-style:italic;font-weight:600;color:var(--gold2)}
   background:rgba(246,241,231,.97);color:var(--navy);border-radius:calc(var(--u)*.5);box-shadow:0 calc(var(--u)*1.5) calc(var(--u)*4) rgba(0,0,0,.4);overflow:hidden;display:flex;flex-direction:column}
 .panel::before{content:"";position:absolute;inset:calc(var(--u)*.6);border:1px solid rgba(184,149,90,.5);pointer-events:none;border-radius:2px}
 nav{display:flex;border-bottom:1px solid rgba(184,149,90,.45);margin:calc(var(--u)*1.2) calc(var(--u)*1.6) 0}
-nav button{flex:1;background:none;border:0;font:700 calc(var(--u)*.9)/1 "Open Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#8a7a62;padding:calc(var(--u)*1) 0 calc(var(--u)*.9);cursor:pointer;position:relative}
+nav button{flex:1 1 auto;background:none;border:0;font:700 calc(var(--u)*.9)/1 "Open Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#8a7a62;padding:calc(var(--u)*1) 0 calc(var(--u)*.9);cursor:pointer;position:relative}
 nav button.on{color:var(--navy)}
 nav button.on::after{content:"";position:absolute;left:20%;right:20%;bottom:-1px;height:2px;background:var(--gold)}
 .pages{position:relative;flex:1}
@@ -68,6 +68,7 @@ nav button.on::after{content:"";position:absolute;left:20%;right:20%;bottom:-1px
 dl{display:grid;grid-template-columns:auto 1fr;font-size:calc(var(--u)*1.08)}
 dt,dd{padding:calc(var(--u)*.34) calc(var(--u)*.8)}
 dt{font-weight:700}
+dl.loc{font-size:calc(var(--u)*1.2)}dl.loc dt,dl.loc dd{padding:calc(var(--u)*.75) calc(var(--u)*.9)}
 dl>:nth-child(4n+1),dl>:nth-child(4n+2){background:#ebe5d8}
 ul{list-style:none;font-size:calc(var(--u)*1.12);line-height:1.5}
 ul li{padding:calc(var(--u)*.38) 0 calc(var(--u)*.38) calc(var(--u)*1.6);position:relative}
@@ -126,7 +127,7 @@ footer{position:absolute;left:0;right:0;bottom:0;height:calc(var(--u)*5.4);displ
 
   <section class="panel" aria-label="Guest information">
     <nav id="nav">
-      <button type="button" class="on">Directory</button><button type="button">Policies</button><button type="button">Wi-Fi</button><button type="button">Reception</button>
+      <button type="button" class="on">Directory</button><button type="button">Policies</button><button type="button">Wi-Fi</button><button type="button">Local</button><button type="button">Reception</button>
     </nav>
     <div class="pages">
       <div class="pg on"><h2><small>At your service</small>Guest Directory</h2>
@@ -160,6 +161,15 @@ footer{position:absolute;left:0;right:0;bottom:0;height:calc(var(--u)*5.4);displ
           <div class="tip"><b>Technical support:</b> Rob.<br>Complaints about Wi-Fi speed are subject to a <span style="white-space:nowrap">call-out</span> charge.</div>
         </div>
       </div>
+      <div class="pg"><h2><small>Out and about</small>Local Information</h2>
+        <dl class="loc">
+          <dt>Pubs</dt><dd>The Black Bull · Tap on Tut</dd>
+          <dt>Supermarkets</dt><dd>Morrisons · Spa</dd>
+          <dt>Taxis</dt><dd>Uber, or Dad Taxis (subject to availability)</dd>
+          <dt>Local bus</dt><dd>lol</dd>
+          <dt>Trains</dt><dd>Last passenger train left in September 1950. You’ve missed it.</dd>
+        </dl>
+      </div>
       <div class="pg"><h2><small>Guest satisfaction</small>Reception</h2>
         <div class="rec">
           <p>For any issues during your stay, contact reception (shout downstairs).</p>
@@ -169,7 +179,7 @@ footer{position:absolute;left:0;right:0;bottom:0;height:calc(var(--u)*5.4);displ
         </div>
       </div>
     </div>
-    <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
+    <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i><i></i></div>
   </section>
   <button type="button" class="fs" id="fs" aria-label="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span id="fsT">Full screen</span></button>
   <div class="hint">← → to browse</div>
