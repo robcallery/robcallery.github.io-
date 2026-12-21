@@ -257,6 +257,13 @@ footer{position:absolute;left:0;right:0;bottom:0;height:calc(var(--u)*5.4);displ
     document.getElementById('wx').hidden=false;document.getElementById('wxSep').hidden=false}).catch(function(){})}
   wx();setInterval(wx,15*60000);
 
+  // updates: every 10 minutes, check whether the page has changed on the site and reload only if it has
+  // (so the screen picks up edits without leaving full screen for nothing)
+  var ver=null;
+  function getVer(){return fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():null}).catch(function(){return null})}
+  getVer().then(function(t){ver=t});
+  setInterval(function(){getVer().then(function(t){if(t&&ver&&t!==ver)location.reload();else if(t&&!ver)ver=t})},10*60000);
+
   // full screen: button (and a tap anywhere) on browsers that allow it; iPhone gets "Add to Home Screen" help
   var de=document.documentElement,wl=null,app=matchMedia('(display-mode: fullscreen),(display-mode: standalone)').matches||navigator.standalone;
   if(app)de.classList.add('app');
