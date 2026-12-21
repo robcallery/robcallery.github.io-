@@ -1,0 +1,22 @@
+{
+ "name": "The Owl & The Pussycat",
+ "short_name": "Owl & Pussycat",
+ "start_url": "/hotel/",
+ "scope": "/hotel/",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#0c1b29",
+ "theme_color": "#13283b",
+ "icons": [
+  {
+   "src": "/hotel/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/hotel/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

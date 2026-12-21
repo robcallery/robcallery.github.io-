@@ -2,7 +2,13 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Owl &amp; Pussycat">
+<link rel="manifest" href="/hotel/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/hotel/icon-180.png">
 <title>Welcome home, Adam · The Owl &amp; The Pussycat</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#13283b">
@@ -29,7 +35,7 @@ body{font-family:"Open Sans",system-ui,sans-serif;color:var(--cream);display:gri
 @keyframes fall{to{transform:translate(calc(var(--u)*3),calc(var(--u)*60))}}
 
 header{position:absolute;left:calc(var(--u)*4);right:calc(var(--u)*4);top:calc(var(--u)*3);display:flex;align-items:center;gap:calc(var(--u)*1.6)}
-header img{height:calc(var(--u)*6.4);width:auto}
+header .crest{height:calc(var(--u)*7);width:calc(var(--u)*9.69);flex:none}
 .brand b{display:block;font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:calc(var(--u)*2.1);letter-spacing:.06em}
 .brand span{display:block;font-weight:700;font-size:calc(var(--u)*.95);letter-spacing:.28em;color:var(--gold);margin-top:calc(var(--u)*.3)}
 .right{margin-left:auto;display:flex;align-items:center;gap:calc(var(--u)*2.4);text-align:right}
@@ -87,6 +93,13 @@ footer{position:absolute;left:0;right:0;bottom:0;height:calc(var(--u)*5.4);displ
 .tick span{margin-right:calc(var(--u)*4)}
 .tick span::before{content:"✦";color:var(--gold);margin-right:calc(var(--u)*1.2)}
 @keyframes tick{to{transform:translateX(-100%)}}
+.fs{position:absolute;left:calc(var(--u)*6);top:calc(var(--u)*48.6);display:flex;align-items:center;gap:calc(var(--u)*.6);background:rgba(12,27,41,.55);color:var(--gold2);border:1px solid rgba(184,149,90,.6);border-radius:calc(var(--u)*2);padding:calc(var(--u)*.55) calc(var(--u)*1.3);font:600 calc(var(--u)*.95)/1 "Open Sans",sans-serif;letter-spacing:.08em;cursor:pointer;z-index:5}
+.fs svg{width:calc(var(--u)*1.3);height:calc(var(--u)*1.3)}.fs:hover,.fs:focus-visible{background:rgba(184,149,90,.25)}
+.ios{position:fixed;inset:0;z-index:20;background:rgba(5,12,20,.75);display:grid;place-items:center;padding:16px}
+.ios[hidden]{display:none}.ios>div{max-width:420px;background:var(--cream);color:var(--navy);border-radius:12px;padding:22px 24px;font-size:16px;line-height:1.5;border:2px solid var(--gold)}
+.ios b{font-weight:700}.ios>div>b{display:block;font-family:"Playfair Display",serif;font-size:21px;margin-bottom:6px}.ios ol{margin:10px 0 16px 20px}.ios li{margin:4px 0}.ios .sh{display:inline-block;border:1px solid #888;border-radius:4px;padding:0 4px;font-size:13px}
+.ios button{background:var(--navy);color:var(--cream);border:0;border-radius:8px;padding:10px 18px;font:700 15px "Open Sans",sans-serif;cursor:pointer}
+:fullscreen .fs,.app .fs{display:none}
 .hint{position:absolute;right:calc(var(--u)*5);top:calc(var(--u)*49.3);font-size:calc(var(--u)*.85);color:rgba(246,241,231,.45);letter-spacing:.08em}
 @media (prefers-reduced-motion:reduce){.glow,.snow,.tick div{animation:none}.tick div{padding-left:2%}}
 </style>
@@ -96,7 +109,7 @@ footer{position:absolute;left:0;right:0;bottom:0;height:calc(var(--u)*5.4);displ
   <div class="glow"></div><div class="snow" id="snow" aria-hidden="true"></div><div class="frame"></div>
 
   <header>
-    <img src="/hotel/crest.webp" alt="The Owl &amp; The Pussycat crest" width="353" height="255">
+    <svg class="crest" viewBox="0 0 353 255" role="img" aria-label="The Owl &amp; The Pussycat crest, Boroughbridge"><image href="/hotel/crest.webp" width="353" height="255"/><path d="M58,204 Q177,232 296,204 L284,240 Q177,264 70,240 Z" fill="#1a2e45" stroke="#b8955a" stroke-width="2.2" stroke-linejoin="round"/><path d="M62.5,208.2 Q177,235 291.5,208.2 L281,236.6 Q177,259.8 73,236.6 Z" fill="none" stroke="#b8955a" stroke-width=".6" opacity=".7"/><path id="rib" d="M64,225.5 Q177,251.5 290,225.5" fill="none"/><text font-family="Playfair Display, Georgia, serif" font-weight="700" font-size="14.5" letter-spacing="2.4" fill="#e9d3a6"><textPath href="#rib" startOffset="50%" text-anchor="middle">BOROUGHBRIDGE</textPath></text></svg>
     <div class="brand"><b>THE OWL &amp; THE PUSSYCAT</b><span>BOUTIQUE FAMILY RESORT &amp; SPA</span></div>
     <div class="right">
       <div class="wx" id="wx" hidden><b id="wxT">–°</b><span id="wxD">Boroughbridge</span></div>
@@ -161,7 +174,9 @@ footer{position:absolute;left:0;right:0;bottom:0;height:calc(var(--u)*5.4);displ
     </div>
     <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
   </section>
-  <div class="hint">Tap for full screen · ← → to browse</div>
+  <button type="button" class="fs" id="fs" aria-label="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span id="fsT">Full screen</span></button>
+  <div class="hint">← → to browse</div>
+  <div class="ios" id="ios" hidden role="dialog" aria-label="Full screen on iPhone"><div><b>Full screen on iPhone</b><p>iPhone Safari doesn’t let web pages hide its bars, but you can open this page as an app instead:</p><ol><li>Tap the <b>Share</b> button <span class="sh">⬆︎</span> in Safari.</li><li>Choose <b>Add to Home Screen</b>, then <b>Add</b>.</li><li>Open <b>Owl &amp; Pussycat</b> from your home screen and turn the phone sideways.</li></ol><button type="button" id="iosX">Got it</button></div></div>
 
   <footer>
     <div class="tag">Resort news</div>
@@ -215,11 +230,21 @@ footer{position:absolute;left:0;right:0;bottom:0;height:calc(var(--u)*5.4);displ
     document.getElementById('wx').hidden=false;document.getElementById('wxSep').hidden=false}).catch(function(){})}
   wx();setInterval(wx,15*60000);
 
-  // tap: full screen and keep the screen awake (TVs, tablets)
-  var wl=null;
-  document.getElementById('tv').addEventListener('click',function(){var d=document.documentElement;if(!document.fullscreenElement&&d.requestFullscreen)d.requestFullscreen().catch(function(){});
-    if('wakeLock' in navigator&&!wl)navigator.wakeLock.request('screen').then(function(x){wl=x;x.addEventListener('release',function(){wl=null})}).catch(function(){})});
-  document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible'&&document.fullscreenElement&&'wakeLock' in navigator&&!wl)navigator.wakeLock.request('screen').then(function(x){wl=x}).catch(function(){})});
+  // full screen: button (and a tap anywhere) on browsers that allow it; iPhone gets "Add to Home Screen" help
+  var de=document.documentElement,wl=null,app=matchMedia('(display-mode: fullscreen),(display-mode: standalone)').matches||navigator.standalone;
+  if(app)de.classList.add('app');
+  var canFS=!!(de.requestFullscreen||de.webkitRequestFullscreen);
+  function isFS(){return !!(document.fullscreenElement||document.webkitFullscreenElement)}
+  function wake(){if('wakeLock' in navigator&&!wl)navigator.wakeLock.request('screen').then(function(x){wl=x;x.addEventListener('release',function(){wl=null})}).catch(function(){})}
+  function enter(){var r=de.requestFullscreen?de.requestFullscreen():de.webkitRequestFullscreen();if(r&&r.catch)r.catch(function(){});wake()}
+  function exit(){(document.exitFullscreen||document.webkitExitFullscreen).call(document)}
+  document.getElementById('fs').addEventListener('click',function(e){e.stopPropagation();
+    if(canFS){isFS()?exit():enter()}else document.getElementById('ios').hidden=false});
+  document.getElementById('iosX').addEventListener('click',function(e){e.stopPropagation();document.getElementById('ios').hidden=true});
+  document.getElementById('tv').addEventListener('click',function(){if(canFS&&!isFS())enter();else wake()});
+  ['fullscreenchange','webkitfullscreenchange'].forEach(function(ev){document.addEventListener(ev,function(){document.getElementById('fsT').textContent=isFS()?'Exit full screen':'Full screen'})});
+  if(app)wake();
+  document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible'&&(isFS()||app))wake()});
 })();
 </script>
 </body>
