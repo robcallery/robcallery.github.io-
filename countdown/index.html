@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Countdown to the Claude limit reset</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1b1714">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@500;600;700&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1b1714;--card:#26201b;--line:#3b322a;--ink:#f3ece2;--dim:#b3a698;--accent:#e07a54;--accent2:#f2b38f}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;overflow-x:hidden}
+.bg{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse 60% 50% at 50% 0%,rgba(224,122,84,.18),transparent 70%),radial-gradient(ellipse 50% 40% at 85% 100%,rgba(242,179,143,.08),transparent 70%)}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+main{position:relative;width:min(920px,100%);text-align:center}
+.kick{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent2);border:1px solid rgba(224,122,84,.45);border-radius:999px;padding:8px 16px}
+.kick i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(224,122,84,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(224,122,84,0)}100%{box-shadow:0 0 0 0 rgba(224,122,84,0)}}
+h1{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(2.1rem,6.4vw,4.4rem);line-height:1.05;margin:22px 0 10px;letter-spacing:-.01em}
+h1 em{font-style:italic;font-weight:500;color:var(--accent2);white-space:nowrap}
+.sub{color:var(--dim);font-size:clamp(1rem,2.2vw,1.2rem)}
+.clock{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(8px,2vw,18px);margin:clamp(28px,5vw,44px) 0 26px}
+.u{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(16px,3vw,26px) 6px clamp(12px,2vw,18px);position:relative;overflow:hidden}
+.u::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.35)}
+.n{display:block;font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:600;font-size:clamp(2.4rem,9.5vw,5.6rem);line-height:1;font-variant-numeric:tabular-nums}
+.n.tick{animation:flip .45s ease}
+@keyframes flip{0%{transform:translateY(-14%);opacity:.3}100%{transform:none;opacity:1}}
+.l{display:block;margin-top:10px;font-size:clamp(.7rem,1.6vw,.85rem);font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--dim)}
+.bar{height:10px;background:var(--card);border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:0 auto 10px;max-width:720px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:999px;transition:width 1s linear}
+.meta{display:flex;justify-content:space-between;max-width:720px;margin:0 auto;font-size:13px;color:var(--dim)}
+.note{margin-top:30px;color:var(--dim);font-size:15px;line-height:1.6}
+.note b{color:var(--ink)}
+.done h1 em{color:var(--accent)}
+.done .clock,.done .bar,.done .meta{opacity:.35}
+@media (prefers-reduced-motion:reduce){.kick i,.n.tick{animation:none}canvas{display:none}}
+</style>
+<script src="/consent.js" defer></script>
+</head>
+<body>
+<div class="bg"></div><canvas id="fx" aria-hidden="true"></canvas>
+<main id="m">
+  <span class="kick"><i></i><span id="kick">Spending limit reset</span></span>
+  <h1 id="h">The Claude limit resets in <em>…</em></h1>
+  <p class="sub" id="sub">Midnight, 1 January 2027 (UK time)</p>
+  <div class="clock" role="timer" aria-live="off">
+    <div class="u"><span class="n" id="d">0</span><span class="l">Days</span></div>
+    <div class="u"><span class="n" id="hh">00</span><span class="l">Hours</span></div>
+    <div class="u"><span class="n" id="mm">00</span><span class="l">Minutes</span></div>
+    <div class="u"><span class="n" id="ss">00</span><span class="l">Seconds</span></div>
+  </div>
+  <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+  <div class="meta"><span>1 Dec</span><span id="pct">0% of December used up</span><span>1 Jan</span></div>
+  <p class="note" id="note">Until then, every prompt counts. <b>Choose them wisely.</b></p>
+</main>
+<script>
+(function(){
+  var END=Date.UTC(2027,0,1,0,0,0), START=Date.UTC(2026,11,1,0,0,0);   // UK is on GMT (= UTC) in winter
+  var els={d:document.getElementById('d'),hh:document.getElementById('hh'),mm:document.getElementById('mm'),ss:document.getElementById('ss')},prev={};
+  function set(k,v){if(prev[k]!==v){els[k].textContent=v;els[k].classList.remove('tick');void els[k].offsetWidth;els[k].classList.add('tick');prev[k]=v}}
+  var done=false;
+  function tick(){
+    var now=Date.now(),left=Math.max(0,END-now),s=Math.floor(left/1000);
+    set('d',String(Math.floor(s/86400)));set('hh',String(Math.floor(s%86400/3600)).padStart(2,'0'));
+    set('mm',String(Math.floor(s%3600/60)).padStart(2,'0'));set('ss',String(s%60).padStart(2,'0'));
+    var p=Math.min(100,Math.max(0,(now-START)/(END-START)*100));
+    document.getElementById('bar').style.width=p.toFixed(2)+'%';
+    document.getElementById('pct').textContent=Math.floor(p)+'% of December used up';
+    var hrs=left/3600000,h=document.getElementById('h'),note=document.getElementById('note');
+    if(left<=0){if(!done){done=true;document.getElementById('m').classList.add('done');
+        document.getElementById('kick').textContent='Limit reset';h.innerHTML='The Claude limit has <em>reset!</em>';
+        document.getElementById('sub').textContent='Happy New Year! Fresh limit, fresh start.';note.innerHTML='Go on then. <b>Prompt away.</b> 🎉';fireworks()}}
+    else if(hrs<=1)note.innerHTML='<b>Less than an hour to go.</b> Hold that prompt.'
+    else if(hrs<=24)note.innerHTML='<b>Final day.</b> Nearly there.'
+    else note.innerHTML='Until then, every prompt counts. <b>Choose them wisely.</b>';
+    if(!done)h.innerHTML='The Claude limit resets in <em>'+(s>=86400?Math.floor(s/86400)+' day'+(s>=172800?'s':''):s>=3600?Math.floor(s/3600)+' hour'+(s>=7200?'s':''):Math.max(1,Math.ceil(s/60))+' min')+'</em>';
+  }
+  tick();setInterval(tick,1000);
+
+  // celebration fireworks once the limit resets
+  function fireworks(){
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    var cv=document.getElementById('fx'),cx=cv.getContext('2d'),sp=[],CW,CH,nx=0;
+    function size(){var dpr=Math.min(devicePixelRatio||1,2);CW=innerWidth;CH=innerHeight;cv.width=CW*dpr;cv.height=CH*dpr;cx.setTransform(dpr,0,0,dpr,0,0)}
+    size();addEventListener('resize',size);
+    var C=['224,122,84','242,179,143','243,236,226','255,210,120'];
+    function boom(){var x=CW*(.1+Math.random()*.8),y=CH*(.1+Math.random()*.4),c=C[Math.random()*C.length|0],n=70;
+      for(var i=0;i<n;i++){var a=Math.PI*2*i/n,v=2+Math.random()*3;sp.push({x:x,y:y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,c:c})}}
+    (function f(t){if(t>nx){boom();nx=t+600+Math.random()*900}
+      cx.clearRect(0,0,CW,CH);cx.globalCompositeOperation='lighter';
+      for(var i=sp.length-1;i>=0;i--){var p=sp[i];p.x+=p.vx;p.y+=p.vy;p.vy+=.04;p.vx*=.985;p.vy*=.985;p.l-=.012;if(p.l<=0){sp.splice(i,1);continue}
+        cx.fillStyle='rgba('+p.c+','+p.l.toFixed(2)+')';cx.beginPath();cx.arc(p.x,p.y,2.2,0,7);cx.fill()}
+      requestAnimationFrame(f)})(0);
+  }
+})();
+</script>
+</body>
+</html>
