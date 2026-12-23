@@ -169,6 +169,6 @@ window.BEERS = [
   { name: "Yellow Black Army IPA", added: "2026-10-21", date: "2021-12-26", style: "IPA", abv: 4, brewery: "Black Sheep Brewery", brewedIn: "Masham", brewedCountry: "England" },
   { name: "Yippy IPA", added: "2026-10-20", style: "IPA", abv: 5, brewery: "Porterhouse Brew Co.", brewedIn: "Dublin", brewedCountry: "Ireland" },
   { name: "Yorkshire Gold", added: "2026-10-21", date: "2019-02-23", brewerSays: "Golden, fruity ale - Chinook hops give great grapefruit citrus and a long finish.", style: "Golden", abv: 4, brewery: "Leeds Brewery", brewedIn: "Leeds", brewedCountry: "England" },
-  { name: "Yorkshire's Best", added: "2026-12-23", date: "2026-12-23", brewerSays: "A modern, classic best bitter. Gluten free, brewed with Challenger, First Gold and Ernest hops.", style: "Best Bitter", abv: 3.8, brewery: "Rooster's Brewing Co.", brewedIn: "Harrogate", brewedCountry: "England" },
+  { name: "Yorkshire's Best", added: "2026-12-23", date: "2026-12-23", rating: 4, brewerSays: "A modern, classic best bitter. Gluten free, brewed with Challenger, First Gold and Ernest hops.", style: "Best Bitter", abv: 3.8, brewery: "Rooster's Brewing Co.", brewedIn: "Harrogate", brewedCountry: "England" },
   { name: "YPA", added: "2026-10-21", date: "2019-02-23", brewerSays: "Yorkshire Pale Ale - a pale, aromatic summer ale with delicate peach and berry fruit.", style: "Pale", abv: 4.1, brewery: "Rooster's Brewing Co.", brewedIn: "Harrogate", brewedCountry: "England" }
 ];
