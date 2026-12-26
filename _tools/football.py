@@ -62,6 +62,7 @@ def card_svg(p, no):
     home_game = p['kind'] == 'home'
     frame, band, bandtxt = ('#ffcd00', '#ffcd00', '#1d428a') if home_game else ('#1d428a', '#1d428a', '#ffcd00')
     star = p['star']['first'] + ' ' + p['star']['last']
+    lab = star_label(p).upper()
     return (f'<svg viewBox="0 0 240 336" role="img" aria-label="Card {no}: {esc(h["name"])} {sc[0]}-{sc[1]} {esc(a["name"])}"><defs><clipPath id="pic{200 + no}">'
             '<rect x="18" y="44" width="204" height="196" rx="6"/></clipPath></defs><rect x="2" y="2" width="236" height="332" rx="14" fill="#ffffff" stroke="#d8d2c2" stroke-width="1.5"/>'
             f'<rect x="10" y="10" width="220" height="316" rx="10" fill="{frame}"/><g clip-path="url(#pic{200 + no})">{card_half(h["kit"], "home")}{card_half(a["kit"], "away")}'
@@ -74,7 +75,12 @@ def card_svg(p, no):
             '<rect x="18" y="246" width="204" height="72" rx="6" fill="#ffffff"/>'
             f'<text x="120" y="270" text-anchor="middle" font-family="Bebas Neue, Impact, sans-serif" font-size="21" fill="#0a1838" letter-spacing="1" textLength="190" lengthAdjust="spacingAndGlyphs">{esc(h["name"].upper())} V {esc(a["name"].upper())}</text>'
             f'<text x="120" y="288" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" fill="#4a5570">{esc(p["venue"])} · {kit.short_date(p["date"])}</text>'
-            f'<text x="120" y="308" text-anchor="middle" font-family="Bebas Neue, Impact, sans-serif" font-size="13" fill="#1d428a" letter-spacing="1.5" textLength="186" lengthAdjust="spacingAndGlyphs">STAR MAN: {esc(star.upper())}</text></svg>')
+            f'<text x="120" y="308" text-anchor="middle" font-family="Bebas Neue, Impact, sans-serif" font-size="13" fill="#1d428a" letter-spacing="1.5" textLength="186" lengthAdjust="spacingAndGlyphs">{esc(lab)}: {esc(star.upper())}</text></svg>')
+
+
+def star_label(p):
+    """'Star man' by default; star.label can change it (e.g. 'Villain of the match')."""
+    return p['star'].get('label') or 'Star man'
 
 
 def leeds_kit(p):
@@ -105,9 +111,9 @@ def star_art(p):
 def star_card(p):
     s = p['star']
     stats = ''.join(f'<div><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>' for k, v in s['stats'])
-    return (f'<aside class="tcard" aria-labelledby="sm-h"><div class="tc-in"><p class="tc-top"><span>Star man</span><span>MD{p["matchday"]}</span></p>'
+    return (f'<aside class="tcard" aria-labelledby="sm-h"><div class="tc-in"><p class="tc-top"><span>{esc(star_label(p))}</span><span>MD{p["matchday"]}</span></p>'
             f'<div class="tc-art">{star_art(p)}<span class="tc-no" aria-hidden="true"></span></div>'
-            f'<h2 class="tc-name" id="sm-h"><span class="vh">Star man: </span><small>{esc(s["first"])}</small>{esc(s["last"])}</h2>'
+            f'<h2 class="tc-name" id="sm-h"><span class="vh">{esc(star_label(p))}: </span><small>{esc(s["first"])}</small>{esc(s["last"])}</h2>'
             f'<p class="tc-pos">{esc(s["pos"])} · {esc(star_team(p)[0])}</p><dl class="tc-stats">{stats}</dl><p class="tc-line">{esc(s["line"])}</p></div></aside>')
 
 
@@ -234,7 +240,7 @@ def build(folder, dry=False):
              '<span class="tape t3" aria-hidden="true"></span></div></div>')
     t = re.sub(r'<div class="scrap" aria-label="From the scrapbook">.*?<span class="tape t3" aria-hidden="true"></span></div></div>', lambda m: scrap, t, count=1, flags=re.S)
     # the story
-    body = re.sub(r'(<h2 id="[^"]+">Star man[^<]*</h2>)', lambda m: m.group(1) + star_card(p), body, count=1) if p.get('star') else body
+    body = re.sub(r'(<h2 id="[^"]+">' + re.escape(star_label(p)) + r'[^<]*</h2>)' if p.get('star') else r'$^', lambda m: m.group(1) + star_card(p), body, count=1, flags=re.I) if p.get('star') else body
     body = re.sub(r'<h2 id="([^"]+)">My verdict[:–-]\s*(.*?)</h2>', r'<h2 class="verdict" id="my-verdict"><span class="vk">My verdict</span><span class="vh">: </span><span class="vt">\2</span></h2>', body, count=1)
     srcs = ''.join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(n)}</a></li>' for n, u in p.get('sources', []))
     story = (f'<div class="story paper">\n    <p class="kicker"><span>Match report</span>{esc(kicker)}</p>\n    <h1>{esc(title_disp, False)}</h1>\n'

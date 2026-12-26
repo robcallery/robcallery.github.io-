@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-26",
+ "competition": "Premier League",
+ "season": "26/27",
+ "matchday": 17,
+ "venue": "Villa Park",
+ "kind": "away",
+ "home": {
+  "name": "Aston Villa",
+  "short": "AVL",
+  "kit": [
+   "plain",
+   "#670e36",
+   "#95bfe5",
+   "#95bfe5"
+  ]
+ },
+ "away": {
+  "name": "Leeds United",
+  "short": "LEE",
+  "kit": [
+   "plain",
+   "#ffcd00",
+   "#1d428a",
+   "#ffcd00"
+  ]
+ },
+ "score": [
+  2,
+  0
+ ],
+ "scorers": "Jackson 16' · Gruev 28' (og)",
+ "slug": "aston-villa-2-0-leeds-2026-12-26",
+ "stats": [
+  [
+   "Possession",
+   "59%",
+   "41%"
+  ],
+  [
+   "Shots",
+   19,
+   9
+  ],
+  [
+   "Own goals",
+   0,
+   1
+  ],
+  [
+   "Points after",
+   28,
+   27
+  ]
+ ],
+ "teaser": "Nicolas Jackson scores early, Ilia Gruev's backpass rolls into his own net, and Villa leapfrog Leeds into fifth.",
+ "description": "Aston Villa 2–0 Leeds United at Villa Park on Boxing Day: Jackson's opener, Gruev's own goal and Leeds drop to sixth before Hull.",
+ "star": {
+  "label": "Villain of the match",
+  "first": "Ilia",
+  "last": "Gruev",
+  "pos": "Midfielder",
+  "stats": [
+   [
+    "Own goal",
+    "28'"
+   ],
+   [
+    "Backpass",
+    "30 yards"
+   ],
+   [
+    "Result",
+    "0–2"
+   ]
+  ],
+  "line": "Only one candidate. A 30-yard backpass that rolled past his own keeper.",
+  "big": "OG",
+  "caption": "28th minute"
+ },
+ "sources": [
+  [
+   "ESPN: Aston Villa 2-0 Leeds report",
+   "https://africa.espn.com/football/report/_/gameId/401878737"
+  ],
+  [
+   "Sky Sports: Aston Villa 2-0 Leeds report",
+   "https://www.skysports.com/football/aston-villa-vs-leeds-united/report/559604"
+  ],
+  [
+   "My Football Facts: match stats",
+   "https://www.myfootballfacts.com/match/english-premier-league-2026-2027-aston-villa-vs-leeds-united-2026-12-26/"
+  ]
+ ],
+ "board": [
+  "BOXING DAY",
+  "BLUES",
+  "AVL 2–0 LEE"
+ ],
+ "hub_kick": "Leeds United"
+}
