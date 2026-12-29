@@ -142,6 +142,7 @@ window.BEERS = [
   { name: "Sierra Nevada Torpedo Extra IPA", added: "2026-10-21", date: "2016-02-19", style: "American IPA", abv: 7.2, brewery: "Sierra Nevada Brewing Co", brewedIn: "Chico, California", brewedCountry: "USA" },
   { name: "Singha", added: "2026-10-21", date: "2016-02-20", style: "Lager", abv: 5, brewery: "Boon Rawd Brewery", brewedIn: "Bangkok", brewedCountry: "Thailand" },
   { name: "Smithwick's Irish Pale Ale", added: "2026-10-20", brewerSays: "Amarillo-hopped pale ale with 100% pale malt - rich golden, creamy head, long finish.", style: "Pale Ale", abv: 4.5, brewery: "Smithwick's", brewedIn: "Dublin", brewedCountry: "Ireland" },
+  { name: "Snow", added: "2026-12-29", date: "2026-12-29", brewerSays: "雪花啤酒 (Snowflake beer). Water, barley malt (75%), rice (25%) and hops; original gravity 11.0°P.", style: "Lager", abv: 4.2, brewery: "China Resources Snow Breweries", brewedIn: "Northeast China", brewedCountry: "China" },
   { name: "Springwell", added: "2026-10-21", date: "2022-11-06", style: "Pilsner", abv: 4.5, brewery: "North Brewing Co", brewedIn: "Leeds", brewedCountry: "England" },
   { name: "Square Ball Californian Pale Ale", added: "2026-10-21", date: "2022-10-08", style: "American Pale Ale", abv: 4.5, brewery: "North Brewing Co", brewedIn: "Leeds", brewedCountry: "England" },
   { name: "Stallion Amber", added: "2026-10-21", date: "2019-02-23", brewerSays: "Well-hopped, smooth-drinking best bitter.", style: "Bitter", abv: 4.2, brewery: "Hambleton Ales", brewedIn: "Melmerby, nr Ripon", brewedCountry: "England" },
