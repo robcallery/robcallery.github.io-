@@ -34,23 +34,23 @@
  "stats": [
   [
    "Possession",
-   "40%",
-   "60%"
+   "29%",
+   "71%"
   ],
   [
    "Shots",
-   15,
-   17
+   2,
+   15
   ],
   [
    "On target",
-   6,
-   9
+   2,
+   6
   ],
   [
-   "Goals",
-   0,
-   5
+   "xG",
+   0.13,
+   2.05
   ]
  ],
  "teaser": "Calvert-Lewin, Justin, Elvedi and a Stach double off the bench: Leeds end Hull's unbeaten home record and finish 2026 in the top four.",
@@ -85,10 +85,6 @@
   [
    "ESPN: Hull v Leeds",
    "https://www.espn.com/soccer/match/_/gameId/401879190"
-  ],
-  [
-   "Sporting Life: match stats",
-   "https://www.sportinglife.com/football/live/190209/hull-city-vs-leeds-united/stats"
   ]
  ],
  "board": [
