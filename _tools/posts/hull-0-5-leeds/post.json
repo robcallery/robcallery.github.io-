@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-29",
+ "competition": "Premier League",
+ "season": "26/27",
+ "matchday": 18,
+ "venue": "MKM Stadium",
+ "kind": "away",
+ "home": {
+  "name": "Hull City",
+  "short": "HUL",
+  "kit": [
+   "plain",
+   "#f5a623",
+   "#111111",
+   "#111111"
+  ]
+ },
+ "away": {
+  "name": "Leeds United",
+  "short": "LEE",
+  "kit": [
+   "plain",
+   "#ffffff",
+   "#1d428a",
+   "#ffcd00"
+  ]
+ },
+ "score": [
+  0,
+  5
+ ],
+ "scorers": "Calvert-Lewin 5' (pen) · Justin 37' · Elvedi 40' · Stach 80', 87'",
+ "slug": "hull-0-5-leeds-2026-12-29",
+ "stats": [
+  [
+   "Possession",
+   "40%",
+   "60%"
+  ],
+  [
+   "Shots",
+   15,
+   17
+  ],
+  [
+   "On target",
+   6,
+   9
+  ],
+  [
+   "Goals",
+   0,
+   5
+  ]
+ ],
+ "teaser": "Calvert-Lewin, Justin, Elvedi and a Stach double off the bench: Leeds end Hull's unbeaten home record and finish 2026 in the top four.",
+ "description": "Hull City 0–5 Leeds United at the MKM Stadium: a Calvert-Lewin penalty, Justin, Elvedi and two from substitute Anton Stach take Leeds into the top four.",
+ "star": {
+  "first": "Anton",
+  "last": "Stach",
+  "pos": "Midfielder",
+  "stats": [
+   [
+    "Goals",
+    "2"
+   ],
+   [
+    "On at",
+    "61'"
+   ],
+   [
+    "Scored",
+    "80', 87'"
+   ]
+  ],
+  "line": "Back from injury, off the bench and two goals in seven minutes.",
+  "big": "2",
+  "caption": "Off the bench"
+ },
+ "sources": [
+  [
+   "Sky Sports: Hull 0-5 Leeds live",
+   "https://www.skysports.com/football/live-blog/13610510/hull-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream"
+  ],
+  [
+   "ESPN: Hull v Leeds",
+   "https://www.espn.com/soccer/match/_/gameId/401879190"
+  ],
+  [
+   "Sporting Life: match stats",
+   "https://www.sportinglife.com/football/live/190209/hull-city-vs-leeds-united/stats"
+  ]
+ ],
+ "board": [
+  "ONE TEAM",
+  "IN YORKSHIRE",
+  "HUL 0–5 LEE"
+ ],
+ "hub_kick": "Leeds United"
+}
