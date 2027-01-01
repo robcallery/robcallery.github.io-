@@ -1,0 +1,374 @@
+{
+ "_about": "Lists used by the birthday statistics screen. 'from' = date taken office / held. Entries already in office on 31 Dec 1966 count too.",
+ "monarchs": [
+  {
+   "name": "Queen Elizabeth II",
+   "from": "1952-02-06"
+  },
+  {
+   "name": "King Charles III",
+   "from": "2022-09-08"
+  }
+ ],
+ "primeMinisters": [
+  {
+   "name": "Harold Wilson",
+   "from": "1964-10-16"
+  },
+  {
+   "name": "Edward Heath",
+   "from": "1970-06-19"
+  },
+  {
+   "name": "Harold Wilson",
+   "from": "1974-03-04"
+  },
+  {
+   "name": "James Callaghan",
+   "from": "1976-04-05"
+  },
+  {
+   "name": "Margaret Thatcher",
+   "from": "1979-05-04"
+  },
+  {
+   "name": "John Major",
+   "from": "1990-11-28"
+  },
+  {
+   "name": "Tony Blair",
+   "from": "1997-05-02"
+  },
+  {
+   "name": "Gordon Brown",
+   "from": "2007-06-27"
+  },
+  {
+   "name": "David Cameron",
+   "from": "2010-05-11"
+  },
+  {
+   "name": "Theresa May",
+   "from": "2016-07-13"
+  },
+  {
+   "name": "Boris Johnson",
+   "from": "2019-07-24"
+  },
+  {
+   "name": "Liz Truss",
+   "from": "2022-09-06"
+  },
+  {
+   "name": "Rishi Sunak",
+   "from": "2022-10-25"
+  },
+  {
+   "name": "Keir Starmer",
+   "from": "2024-07-05"
+  },
+  {
+   "name": "Andy Burnham",
+   "from": "2026-07-20"
+  }
+ ],
+ "usPresidents": [
+  {
+   "name": "Lyndon B. Johnson",
+   "from": "1963-11-22"
+  },
+  {
+   "name": "Richard Nixon",
+   "from": "1969-01-20"
+  },
+  {
+   "name": "Gerald Ford",
+   "from": "1974-08-09"
+  },
+  {
+   "name": "Jimmy Carter",
+   "from": "1977-01-20"
+  },
+  {
+   "name": "Ronald Reagan",
+   "from": "1981-01-20"
+  },
+  {
+   "name": "George H. W. Bush",
+   "from": "1989-01-20"
+  },
+  {
+   "name": "Bill Clinton",
+   "from": "1993-01-20"
+  },
+  {
+   "name": "George W. Bush",
+   "from": "2001-01-20"
+  },
+  {
+   "name": "Barack Obama",
+   "from": "2009-01-20"
+  },
+  {
+   "name": "Donald Trump",
+   "from": "2017-01-20"
+  },
+  {
+   "name": "Joe Biden",
+   "from": "2021-01-20"
+  },
+  {
+   "name": "Donald Trump",
+   "from": "2025-01-20"
+  }
+ ],
+ "worldCups": [
+  {
+   "year": 1970,
+   "final": "1970-06-21",
+   "host": "Mexico",
+   "winner": "Brazil"
+  },
+  {
+   "year": 1974,
+   "final": "1974-07-07",
+   "host": "West Germany",
+   "winner": "West Germany"
+  },
+  {
+   "year": 1978,
+   "final": "1978-06-25",
+   "host": "Argentina",
+   "winner": "Argentina"
+  },
+  {
+   "year": 1982,
+   "final": "1982-07-11",
+   "host": "Spain",
+   "winner": "Italy"
+  },
+  {
+   "year": 1986,
+   "final": "1986-06-29",
+   "host": "Mexico",
+   "winner": "Argentina"
+  },
+  {
+   "year": 1990,
+   "final": "1990-07-08",
+   "host": "Italy",
+   "winner": "West Germany"
+  },
+  {
+   "year": 1994,
+   "final": "1994-07-17",
+   "host": "USA",
+   "winner": "Brazil"
+  },
+  {
+   "year": 1998,
+   "final": "1998-07-12",
+   "host": "France",
+   "winner": "France"
+  },
+  {
+   "year": 2002,
+   "final": "2002-06-30",
+   "host": "South Korea & Japan",
+   "winner": "Brazil"
+  },
+  {
+   "year": 2006,
+   "final": "2006-07-09",
+   "host": "Germany",
+   "winner": "Italy"
+  },
+  {
+   "year": 2010,
+   "final": "2010-07-11",
+   "host": "South Africa",
+   "winner": "Spain"
+  },
+  {
+   "year": 2014,
+   "final": "2014-07-13",
+   "host": "Brazil",
+   "winner": "Germany"
+  },
+  {
+   "year": 2018,
+   "final": "2018-07-15",
+   "host": "Russia",
+   "winner": "France"
+  },
+  {
+   "year": 2022,
+   "final": "2022-12-18",
+   "host": "Qatar",
+   "winner": "Argentina"
+  },
+  {
+   "year": 2026,
+   "final": "2026-07-19",
+   "host": "USA, Canada & Mexico",
+   "winner": "Spain"
+  }
+ ],
+ "olympics": [
+  {
+   "name": "Grenoble",
+   "season": "Winter",
+   "opened": "1968-02-06"
+  },
+  {
+   "name": "Mexico City",
+   "season": "Summer",
+   "opened": "1968-10-12"
+  },
+  {
+   "name": "Sapporo",
+   "season": "Winter",
+   "opened": "1972-02-03"
+  },
+  {
+   "name": "Munich",
+   "season": "Summer",
+   "opened": "1972-08-26"
+  },
+  {
+   "name": "Innsbruck",
+   "season": "Winter",
+   "opened": "1976-02-04"
+  },
+  {
+   "name": "Montreal",
+   "season": "Summer",
+   "opened": "1976-07-17"
+  },
+  {
+   "name": "Lake Placid",
+   "season": "Winter",
+   "opened": "1980-02-13"
+  },
+  {
+   "name": "Moscow",
+   "season": "Summer",
+   "opened": "1980-07-19"
+  },
+  {
+   "name": "Sarajevo",
+   "season": "Winter",
+   "opened": "1984-02-08"
+  },
+  {
+   "name": "Los Angeles",
+   "season": "Summer",
+   "opened": "1984-07-28"
+  },
+  {
+   "name": "Calgary",
+   "season": "Winter",
+   "opened": "1988-02-13"
+  },
+  {
+   "name": "Seoul",
+   "season": "Summer",
+   "opened": "1988-09-17"
+  },
+  {
+   "name": "Albertville",
+   "season": "Winter",
+   "opened": "1992-02-08"
+  },
+  {
+   "name": "Barcelona",
+   "season": "Summer",
+   "opened": "1992-07-25"
+  },
+  {
+   "name": "Lillehammer",
+   "season": "Winter",
+   "opened": "1994-02-12"
+  },
+  {
+   "name": "Atlanta",
+   "season": "Summer",
+   "opened": "1996-07-19"
+  },
+  {
+   "name": "Nagano",
+   "season": "Winter",
+   "opened": "1998-02-07"
+  },
+  {
+   "name": "Sydney",
+   "season": "Summer",
+   "opened": "2000-09-15"
+  },
+  {
+   "name": "Salt Lake City",
+   "season": "Winter",
+   "opened": "2002-02-08"
+  },
+  {
+   "name": "Athens",
+   "season": "Summer",
+   "opened": "2004-08-13"
+  },
+  {
+   "name": "Turin",
+   "season": "Winter",
+   "opened": "2006-02-10"
+  },
+  {
+   "name": "Beijing",
+   "season": "Summer",
+   "opened": "2008-08-08"
+  },
+  {
+   "name": "Vancouver",
+   "season": "Winter",
+   "opened": "2010-02-12"
+  },
+  {
+   "name": "London",
+   "season": "Summer",
+   "opened": "2012-07-27"
+  },
+  {
+   "name": "Sochi",
+   "season": "Winter",
+   "opened": "2014-02-07"
+  },
+  {
+   "name": "Rio de Janeiro",
+   "season": "Summer",
+   "opened": "2016-08-05"
+  },
+  {
+   "name": "PyeongChang",
+   "season": "Winter",
+   "opened": "2018-02-09"
+  },
+  {
+   "name": "Tokyo (2020 Games)",
+   "season": "Summer",
+   "opened": "2021-07-23"
+  },
+  {
+   "name": "Beijing",
+   "season": "Winter",
+   "opened": "2022-02-04"
+  },
+  {
+   "name": "Paris",
+   "season": "Summer",
+   "opened": "2024-07-26"
+  },
+  {
+   "name": "Milan–Cortina",
+   "season": "Winter",
+   "opened": "2026-02-06"
+  }
+ ]
+}

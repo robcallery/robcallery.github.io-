@@ -1,0 +1,263 @@
+{
+ "_about": "Entertainment flashbacks. date: YYYY-MM-DD, YYYY-MM or YYYY.",
+ "numberOnes": [
+  {
+   "date": "1966-12-31",
+   "who": "Dad",
+   "song": "Green, Green Grass of Home",
+   "artist": "Tom Jones",
+   "note": "Christmas number one, seven weeks at the top"
+  }
+ ],
+ "films": [
+  {
+   "date": "1969",
+   "title": "The Italian Job"
+  },
+  {
+   "date": "1975",
+   "title": "Jaws"
+  },
+  {
+   "date": "1977",
+   "title": "Star Wars"
+  },
+  {
+   "date": "1982",
+   "title": "E.T. the Extra-Terrestrial"
+  },
+  {
+   "date": "1985",
+   "title": "Back to the Future"
+  },
+  {
+   "date": "1993",
+   "title": "Jurassic Park"
+  },
+  {
+   "date": "1994",
+   "title": "Four Weddings and a Funeral"
+  },
+  {
+   "date": "1995",
+   "title": "Toy Story"
+  },
+  {
+   "date": "1997",
+   "title": "The Full Monty"
+  },
+  {
+   "date": "1997",
+   "title": "Titanic"
+  },
+  {
+   "date": "2001-11-16",
+   "title": "Harry Potter and the Philosopher's Stone",
+   "note": "UK release"
+  },
+  {
+   "date": "2009",
+   "title": "Avatar"
+  }
+ ],
+ "tvPremieres": [
+  {
+   "date": "1968-07-31",
+   "title": "Dad's Army"
+  },
+  {
+   "date": "1969-10-05",
+   "title": "Monty Python's Flying Circus"
+  },
+  {
+   "date": "1972-10-16",
+   "title": "Emmerdale Farm"
+  },
+  {
+   "date": "1975-09-19",
+   "title": "Fawlty Towers"
+  },
+  {
+   "date": "1978-02-08",
+   "title": "Grange Hill"
+  },
+  {
+   "date": "1981-09-08",
+   "title": "Only Fools and Horses"
+  },
+  {
+   "date": "1982-11-02",
+   "title": "Countdown"
+  },
+  {
+   "date": "1985-02-19",
+   "title": "EastEnders"
+  },
+  {
+   "date": "1988-02-15",
+   "title": "Red Dwarf"
+  },
+  {
+   "date": "1998-09-04",
+   "title": "Who Wants to Be a Millionaire?"
+  },
+  {
+   "date": "2000-07-18",
+   "title": "Big Brother"
+  },
+  {
+   "date": "2004-05-15",
+   "title": "Strictly Come Dancing"
+  },
+  {
+   "date": "2007-05-09",
+   "title": "Gavin & Stacey"
+  },
+  {
+   "date": "2010-08-17",
+   "title": "The Great British Bake Off"
+  },
+  {
+   "date": "2013-09-12",
+   "title": "Peaky Blinders"
+  }
+ ],
+ "christmasTv": [
+  {
+   "date": "1977-12-25",
+   "title": "The Morecambe & Wise Christmas Show",
+   "note": "one of the most-watched Christmas shows ever"
+  },
+  {
+   "date": "1982-12-26",
+   "title": "The Snowman",
+   "note": "first shown on Channel 4"
+  },
+  {
+   "date": "1986-12-25",
+   "title": "EastEnders",
+   "note": "Den hands Angie the divorce papers"
+  },
+  {
+   "date": "1993-12-26",
+   "title": "Wallace & Gromit: The Wrong Trousers"
+  },
+  {
+   "date": "1996-12-29",
+   "title": "Only Fools and Horses: Time on Our Hands",
+   "note": "Del Boy and Rodney finally become millionaires"
+  },
+  {
+   "date": "2005-12-25",
+   "title": "Doctor Who: The Christmas Invasion"
+  },
+  {
+   "date": "2019-12-25",
+   "title": "Gavin & Stacey Christmas special"
+  }
+ ],
+ "born1966": [
+  {
+   "date": "1966-01-13",
+   "name": "Patrick Dempsey"
+  },
+  {
+   "date": "1966-01-19",
+   "name": "Stefan Edberg"
+  },
+  {
+   "date": "1966-02-06",
+   "name": "Rick Astley"
+  },
+  {
+   "date": "1966-02-20",
+   "name": "Cindy Crawford"
+  },
+  {
+   "date": "1966-05-16",
+   "name": "Janet Jackson"
+  },
+  {
+   "date": "1966-05-26",
+   "name": "Helena Bonham Carter"
+  },
+  {
+   "date": "1966-06-30",
+   "name": "Mike Tyson"
+  },
+  {
+   "date": "1966-08-14",
+   "name": "Halle Berry"
+  },
+  {
+   "date": "1966-09-02",
+   "name": "Salma Hayek"
+  },
+  {
+   "date": "1966-09-09",
+   "name": "Adam Sandler"
+  },
+  {
+   "date": "1966-10-09",
+   "name": "David Cameron"
+  },
+  {
+   "date": "1966-11-08",
+   "name": "Gordon Ramsay"
+  },
+  {
+   "date": "1966-12-21",
+   "name": "Kiefer Sutherland"
+  }
+ ],
+ "born1966Note": "Born on the very last day of the year, Dad is younger than every one of them.",
+ "toys": [
+  {
+   "date": "1966",
+   "title": "Action Man",
+   "note": "launched in Britain the year Dad was born"
+  },
+  {
+   "date": "1970s",
+   "title": "Space Hopper"
+  },
+  {
+   "date": "1978",
+   "title": "Hungry Hungry Hippos"
+  },
+  {
+   "date": "1980",
+   "title": "Rubik's Cube",
+   "note": "the puzzle craze reaches Britain"
+  },
+  {
+   "date": "1982",
+   "title": "Raleigh Burner BMX"
+  },
+  {
+   "date": "1983",
+   "title": "Cabbage Patch Kids"
+  },
+  {
+   "date": "1990",
+   "title": "Nintendo Game Boy",
+   "note": "European release"
+  },
+  {
+   "date": "1997",
+   "title": "Tamagotchi"
+  },
+  {
+   "date": "1998",
+   "title": "Furby"
+  },
+  {
+   "date": "2006",
+   "title": "Nintendo Wii"
+  },
+  {
+   "date": "2017",
+   "title": "Nintendo Switch"
+  }
+ ]
+}

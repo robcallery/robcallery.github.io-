@@ -1,0 +1,18 @@
+{
+ "_about": "Milestones shown in the timeline with a breaking-news intro.",
+ "milestones": [
+  {
+   "date": "1966-12-31",
+   "who": "Dad",
+   "headline": "The man, the myth, the legend is born",
+   "text": "On the final day of 1966, a new arrival begins what will become six decades of history."
+  },
+  {
+   "date": "2026-12-31",
+   "who": "Dad",
+   "headline": "Breaking news – Dad turns 60",
+   "text": "Celebrations are underway as Dad marks six decades on planet Earth."
+  }
+ ],
+ "photos": []
+}

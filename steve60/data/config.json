@@ -1,0 +1,26 @@
+{
+ "_about": "Main settings. birth.time is the assumed time of birth (24h, UK time); change it if you find out the real time.",
+ "channel": "Callery News 60",
+ "subject": "Dad",
+ "birth": {
+  "date": "1966-12-31",
+  "time": "00:00",
+  "timeKnown": false
+ },
+ "rotation": {
+  "minSeconds": 15,
+  "maxSeconds": 25,
+  "specialEvery": 5
+ },
+ "eraTakeoverChance": 0.4,
+ "checkForUpdatesMinutes": 30,
+ "newYear": {
+  "_about": "New Year's Eve: full-screen countdown from countdownFrom, BBC News live (official BBC News YouTube channel) with countdown overlay from newsFrom, back to normal at resumeAt (after midnight). Put a specific YouTube video id in youtubeVideo to force one stream.",
+  "date": "2026-12-31",
+  "countdownFrom": "23:45",
+  "newsFrom": "23:55",
+  "resumeAt": "00:30",
+  "youtubeChannel": "UC16niRr50-MSBwiO3YDb3RA",
+  "youtubeVideo": "70ht1k5KLXE"
+ }
+}

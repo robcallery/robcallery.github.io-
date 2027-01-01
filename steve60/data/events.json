@@ -1,0 +1,2418 @@
+{
+ "_about": "Historical archive for Callery News 60. Dates: YYYY-MM-DD (day known), YYYY-MM (month known) or YYYY (year known). Add an optional \"photo\": {\"src\": \"photos/file.jpg\" or a Wikimedia URL, \"credit\": \"…\", \"licence\": \"…\"}. \"tech\": true puts a story in Technology Through the Ages; cat leeds/sport go in Sporting Flashbacks; \"sensitive\": true gives it a sober treatment.",
+ "events": [
+  {
+   "date": "1967-04-08",
+   "cat": "culture",
+   "headline": "Sandie Shaw wins Eurovision",
+   "text": "Barefoot Sandie Shaw wins the Eurovision Song Contest in Vienna with Puppet on a String, the UK's first victory.",
+   "id": "e001",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandie_Shaw_3.jpg?width=1280",
+    "credit": "Ron Kroon / Nationaal Archief",
+    "licence": "CC BY-SA 3.0 NL",
+    "page": "https://commons.wikimedia.org/wiki/File:Sandie_Shaw_3.jpg"
+   }
+  },
+  {
+   "date": "1967-05-25",
+   "cat": "sport",
+   "headline": "Celtic become champions of Europe",
+   "text": "Celtic beat Inter Milan 2-1 in Lisbon. The 'Lisbon Lions' are the first British club to win the European Cup.",
+   "id": "e002",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Celtic_FC_-_Lisbon_Lions_Stand.JPG?width=1280",
+    "credit": "Aloba Øyvind Vik",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Celtic_FC_-_Lisbon_Lions_Stand.JPG"
+   }
+  },
+  {
+   "date": "1967-05-28",
+   "cat": "uk",
+   "headline": "Chichester sails around the world alone",
+   "text": "Francis Chichester sails Gipsy Moth IV into Plymouth after a solo voyage around the world with one stop, and is knighted.",
+   "id": "e003",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gipsy_MothIV.jpg?width=1280",
+    "credit": "Alkivar",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Gipsy_MothIV.jpg"
+   }
+  },
+  {
+   "date": "1967-06-27",
+   "cat": "everyday",
+   "headline": "The world's first cash machine",
+   "text": "Barclays opens the world's first cash machine at its Enfield branch in north London. Comedy actor Reg Varney makes the first withdrawal.",
+   "id": "e004"
+  },
+  {
+   "date": "1967-07-01",
+   "cat": "tv",
+   "headline": "Colour television arrives on BBC Two",
+   "text": "BBC Two begins Europe's first regular colour TV service with coverage of Wimbledon. A full colour service follows in December.",
+   "tech": true,
+   "id": "e005"
+  },
+  {
+   "date": "1967-07-27",
+   "cat": "uk",
+   "headline": "Sexual Offences Act becomes law",
+   "text": "The Sexual Offences Act partly decriminalises homosexuality in England and Wales.",
+   "id": "e006"
+  },
+  {
+   "date": "1967-09-30",
+   "cat": "culture",
+   "headline": "BBC Radio 1 goes on air",
+   "text": "Tony Blackburn opens BBC Radio 1, the BBC's first pop music station, at 7am.",
+   "id": "e007"
+  },
+  {
+   "date": "1967-11-18",
+   "cat": "money",
+   "headline": "The pound is devalued",
+   "text": "Harold Wilson's government devalues sterling by 14%, from $2.80 to $2.40.",
+   "id": "e008",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Gerald_Ford_and_British_Prime_Minister_Harold_Wilson_%28crop%29.jpg?width=1280",
+    "credit": "Gerald R. Ford Library",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Gerald_Ford_and_British_Prime_Minister_Harold_Wilson_%28crop%29.jpg"
+   }
+  },
+  {
+   "date": "1967-12-03",
+   "cat": "science",
+   "headline": "First human heart transplant",
+   "text": "Surgeon Christiaan Barnard performs the world's first human heart transplant in Cape Town.",
+   "id": "e009",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Heart_transplant_pioneer_Barnard_here_on_Visit_%28FL61733185%29.jpg?width=1280",
+    "credit": "IPPA",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Heart_transplant_pioneer_Barnard_here_on_Visit_%28FL61733185%29.jpg"
+   }
+  },
+  {
+   "date": "1968-03-02",
+   "cat": "leeds",
+   "headline": "Leeds win the League Cup",
+   "text": "Terry Cooper's goal beats Arsenal 1-0 at Wembley. It is the first major trophy in Leeds United's history.",
+   "id": "e010"
+  },
+  {
+   "date": "1968-04-04",
+   "cat": "world",
+   "headline": "Martin Luther King Jr is killed",
+   "text": "Civil rights leader Martin Luther King Jr is assassinated in Memphis, Tennessee.",
+   "sensitive": true,
+   "id": "e011",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin_Luther_King%2C_Jr._and_Lyndon_Johnson_%28cropped%29.jpg?width=1280",
+    "credit": "Yoichi Okamoto",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Martin_Luther_King%2C_Jr._and_Lyndon_Johnson_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "1968-07-31",
+   "cat": "tv",
+   "headline": "Dad's Army begins",
+   "text": "Dad's Army is first broadcast on BBC1. It will run for nine series.",
+   "id": "e012"
+  },
+  {
+   "date": "1968-08-11",
+   "cat": "uk",
+   "headline": "Last steam train on British Rail",
+   "text": "The 'Fifteen Guinea Special' runs from Liverpool to Carlisle and back: British Rail's last steam-hauled main-line passenger service.",
+   "id": "e013",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/LMS_5MT_45110_Barton_Moss_15_Gns_Spcl_11.08.68_edited-2.jpg?width=1280",
+    "credit": "RuthAS",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LMS_5MT_45110_Barton_Moss_15_Gns_Spcl_11.08.68_edited-2.jpg"
+   }
+  },
+  {
+   "date": "1968-09-11",
+   "cat": "leeds",
+   "headline": "Leeds win the Fairs Cup",
+   "text": "A goalless draw in Budapest seals a 1-0 aggregate win over Ferencváros. Leeds are the first British club to win the Inter-Cities Fairs Cup.",
+   "id": "e014"
+  },
+  {
+   "date": "1968-09-16",
+   "cat": "everyday",
+   "headline": "First and second class post begins",
+   "text": "The Post Office introduces two-tier post: 5d for first class and 4d for second class.",
+   "id": "e015"
+  },
+  {
+   "date": "1968-12-24",
+   "cat": "space",
+   "headline": "Apollo 8 orbits the Moon",
+   "text": "On Christmas Eve, Apollo 8's crew become the first people to orbit the Moon, and photograph Earth rising over its horizon.",
+   "id": "e016",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/NASA-Apollo8-Dec24-Earthrise.jpg?width=1280",
+    "credit": "NASA / Bill Anders",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg"
+   }
+  },
+  {
+   "date": "1969-03-02",
+   "cat": "aviation",
+   "headline": "Concorde flies for the first time",
+   "text": "The French-built Concorde prototype makes its maiden flight from Toulouse. The British prototype follows from Filton in April.",
+   "id": "e017",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/British_Airways_Concorde_G-BOAC_03.jpg?width=1280",
+    "credit": "Eduard Marmet",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg"
+   }
+  },
+  {
+   "date": "1969-04-28",
+   "cat": "leeds",
+   "headline": "Leeds are champions of England",
+   "text": "A goalless draw at Anfield clinches Leeds United's first league title, under Don Revie.",
+   "id": "e018"
+  },
+  {
+   "date": "1969-07-12",
+   "cat": "sport",
+   "headline": "Tony Jacklin wins the Open",
+   "text": "Tony Jacklin wins the Open at Royal Lytham, the first British winner for 18 years.",
+   "id": "e019"
+  },
+  {
+   "date": "1969-07-20",
+   "cat": "space",
+   "headline": "Man walks on the Moon",
+   "text": "Apollo 11's lunar module lands in the Sea of Tranquillity. In the early hours UK time Neil Armstrong becomes the first person to step on the Moon.",
+   "id": "e020",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Man_on_the_Moon%2C_AS11-40-5903_%28cropped%29.jpg?width=1280",
+    "credit": "NASA / Neil A. Armstrong",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon%2C_AS11-40-5903_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "1969-10-05",
+   "cat": "tv",
+   "headline": "Monty Python's Flying Circus begins",
+   "text": "The first episode of Monty Python's Flying Circus is shown on BBC1.",
+   "id": "e021",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/All_six_members_of_Monty_Python_in_1978.jpg?width=1280",
+    "credit": "Arista Records",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:All_six_members_of_Monty_Python_in_1978.jpg"
+   }
+  },
+  {
+   "date": "1969-10-14",
+   "cat": "money",
+   "headline": "The 50p coin arrives",
+   "text": "The seven-sided 50p coin enters circulation ahead of decimalisation, replacing the ten-shilling note.",
+   "id": "e022"
+  },
+  {
+   "date": "1969-11-15",
+   "cat": "tv",
+   "headline": "BBC1 and ITV switch to colour",
+   "text": "BBC1 and ITV begin colour broadcasts, joining BBC Two.",
+   "id": "e023"
+  },
+  {
+   "date": "1970-04-10",
+   "cat": "culture",
+   "headline": "The Beatles split",
+   "text": "Paul McCartney announces he has left The Beatles, effectively ending the band.",
+   "id": "e024",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg?width=1280",
+    "credit": "Dezo Hoffmann / Capitol Records",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg"
+   }
+  },
+  {
+   "date": "1970-04-17",
+   "cat": "space",
+   "headline": "Apollo 13 crew home safely",
+   "text": "Apollo 13's astronauts splash down safely after an oxygen tank explosion forced them to abandon their Moon landing.",
+   "id": "e025",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Apollo_13-insignia.png?width=1280",
+    "credit": "NASA",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_13-insignia.png"
+   }
+  },
+  {
+   "date": "1970-05-29",
+   "cat": "uk",
+   "headline": "Equal Pay Act becomes law",
+   "text": "The Equal Pay Act receives Royal Assent, outlawing unequal pay between men and women for the same work. It takes full effect in 1975.",
+   "id": "e026"
+  },
+  {
+   "date": "1970-06-19",
+   "cat": "politics",
+   "headline": "Edward Heath becomes Prime Minister",
+   "text": "The Conservatives win the general election and Edward Heath succeeds Harold Wilson.",
+   "id": "e027",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Heath_4_Allan_Warren.jpg?width=1280",
+    "credit": "Allan Warren",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edward_Heath_4_Allan_Warren.jpg"
+   }
+  },
+  {
+   "date": "1970-06-21",
+   "cat": "sport",
+   "headline": "Brazil win their third World Cup",
+   "text": "Pelé's Brazil beat Italy 4-1 in Mexico City to win the World Cup for the third time.",
+   "id": "e028",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brazil_v_italy_1970_06.jpg?width=1280",
+    "credit": "Unknown photographer",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Brazil_v_italy_1970_06.jpg"
+   }
+  },
+  {
+   "date": "1971-01",
+   "cat": "uk",
+   "headline": "The Open University opens",
+   "text": "The Open University's first students begin their courses, studying from home with BBC broadcasts.",
+   "id": "e029"
+  },
+  {
+   "date": "1971-02-15",
+   "cat": "money",
+   "headline": "Decimal Day",
+   "text": "Britain switches to decimal currency: 100 new pence to the pound, replacing 240 old pence.",
+   "id": "e030",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Decimal_Day_Coins.jpg?width=1280",
+    "credit": "Mandtplatt",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Decimal_Day_Coins.jpg"
+   }
+  },
+  {
+   "date": "1971-06-03",
+   "cat": "leeds",
+   "headline": "Leeds win the Fairs Cup again",
+   "text": "A 1-1 draw with Juventus at Elland Road wins the final on away goals: Leeds' second Fairs Cup.",
+   "id": "e031"
+  },
+  {
+   "date": "1972-03-30",
+   "cat": "culture",
+   "headline": "Treasures of Tutankhamun",
+   "text": "The Treasures of Tutankhamun exhibition opens at the British Museum. Queues stretch around the block for months.",
+   "id": "e032",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/CairoEgMuseumTaaMaskMostlyPhotographed.jpg?width=1280",
+    "credit": "Roland Unger",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg"
+   }
+  },
+  {
+   "date": "1972-05-06",
+   "cat": "leeds",
+   "headline": "Leeds win the FA Cup",
+   "text": "Allan Clarke's diving header beats Arsenal 1-0 in the Centenary FA Cup final at Wembley.",
+   "id": "e033"
+  },
+  {
+   "date": "1972-09",
+   "cat": "sport",
+   "headline": "Mary Peters wins Olympic gold",
+   "text": "Northern Ireland's Mary Peters wins the pentathlon at the Munich Olympics with a world record.",
+   "id": "e034"
+  },
+  {
+   "date": "1972-10-16",
+   "cat": "tv",
+   "headline": "Emmerdale Farm begins",
+   "text": "Emmerdale Farm is first broadcast on ITV, set in the Yorkshire Dales.",
+   "id": "e035"
+  },
+  {
+   "date": "1973-01-01",
+   "cat": "politics",
+   "headline": "Britain joins the EEC",
+   "text": "The UK, Ireland and Denmark join the European Economic Community.",
+   "id": "e036"
+  },
+  {
+   "date": "1973-04-01",
+   "cat": "money",
+   "headline": "VAT is introduced",
+   "text": "Value Added Tax replaces purchase tax, at a standard rate of 10%.",
+   "id": "e037"
+  },
+  {
+   "date": "1973-10-20",
+   "cat": "world",
+   "headline": "Sydney Opera House opens",
+   "text": "The Queen opens the Sydney Opera House.",
+   "id": "e038",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_opera_house_side_view.jpg?width=1280",
+    "credit": "Matthew Field",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg"
+   }
+  },
+  {
+   "date": "1973-11-14",
+   "cat": "royal",
+   "headline": "Princess Anne marries",
+   "text": "Princess Anne marries Captain Mark Phillips at Westminster Abbey.",
+   "id": "e039",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Anne%2C_Princess_Royal_%282025%29_%28cropped%29.jpg?width=1280",
+    "credit": "UK Home Office",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anne%2C_Princess_Royal_%282025%29_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "1974-01-01",
+   "cat": "uk",
+   "headline": "The Three-Day Week",
+   "text": "To save electricity during the miners' dispute, most businesses are limited to three days' power a week. TV closes down at 10.30pm.",
+   "id": "e040"
+  },
+  {
+   "date": "1974-03-04",
+   "cat": "politics",
+   "headline": "Harold Wilson returns",
+   "text": "After a hung Parliament, Harold Wilson becomes Prime Minister for a second time.",
+   "id": "e041",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Gerald_Ford_and_British_Prime_Minister_Harold_Wilson_%28crop%29.jpg?width=1280",
+    "credit": "Gerald R. Ford Library",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Gerald_Ford_and_British_Prime_Minister_Harold_Wilson_%28crop%29.jpg"
+   }
+  },
+  {
+   "date": "1974-04",
+   "cat": "leeds",
+   "headline": "Leeds champions again",
+   "text": "Don Revie's Leeds win their second league title, having gone their first 29 league games of the season unbeaten.",
+   "id": "e042",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Billy_Bremner_%281971%29.jpg?width=1280",
+    "credit": "Rob Mieremet / Anefo",
+    "licence": "CC BY-SA 3.0 NL",
+    "page": "https://commons.wikimedia.org/wiki/File:Billy_Bremner_%281971%29.jpg"
+   }
+  },
+  {
+   "date": "1974-04-06",
+   "cat": "culture",
+   "headline": "ABBA win Eurovision in Brighton",
+   "text": "Sweden's ABBA win the Eurovision Song Contest in Brighton with Waterloo.",
+   "id": "e043"
+  },
+  {
+   "date": "1974-08-09",
+   "cat": "world",
+   "headline": "Nixon resigns",
+   "text": "Richard Nixon resigns as US President over the Watergate scandal.",
+   "id": "e044",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Nixon_presidential_portrait_%282%29.jpg?width=1280",
+    "credit": "US Department of Defense",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Richard_Nixon_presidential_portrait_%282%29.jpg"
+   }
+  },
+  {
+   "date": "1974-09",
+   "cat": "leeds",
+   "headline": "Brian Clough's 44 days",
+   "text": "Brian Clough is sacked as Leeds manager after just 44 days in charge.",
+   "id": "e045",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aankomst_Nottingham_Forrest_op_Schiphol%2C_Ajax_1_tegenstanders_voor_de_Europa_Cup%2C_Bestanddeelnr_930-7831.jpg?width=1280",
+    "credit": "Hans van Dijk / Anefo",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aankomst_Nottingham_Forrest_op_Schiphol%2C_Ajax_1_tegenstanders_voor_de_Europa_Cup%2C_Bestanddeelnr_930-7831.jpg"
+   }
+  },
+  {
+   "date": "1975-02-11",
+   "cat": "politics",
+   "headline": "Thatcher leads the Conservatives",
+   "text": "Margaret Thatcher is elected leader of the Conservative Party, the first woman to lead a major British party.",
+   "id": "e046",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Margaret_Thatcher_stock_portrait_%28cropped%29.jpg?width=1280",
+    "credit": "Begoon (derivative work)",
+    "licence": "Copyrighted free use",
+    "page": "https://commons.wikimedia.org/wiki/File:Margaret_Thatcher_stock_portrait_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "1975-05-28",
+   "cat": "leeds",
+   "headline": "Leeds in the European Cup final",
+   "text": "Leeds reach the European Cup final in Paris but lose 2-0 to Bayern Munich.",
+   "id": "e047"
+  },
+  {
+   "date": "1975-06-05",
+   "cat": "politics",
+   "headline": "Britain votes to stay in Europe",
+   "text": "In the UK's first national referendum, 67% vote to stay in the European Community.",
+   "id": "e048"
+  },
+  {
+   "date": "1975-09-19",
+   "cat": "tv",
+   "headline": "Fawlty Towers opens for business",
+   "text": "Fawlty Towers is first shown on BBC Two. Only 12 episodes are ever made.",
+   "id": "e049"
+  },
+  {
+   "date": "1975-10-31",
+   "cat": "culture",
+   "headline": "Bohemian Rhapsody is released",
+   "text": "Queen release Bohemian Rhapsody. It spends nine weeks at number one.",
+   "id": "e050",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg?width=1280",
+    "credit": "Koh Hasebe / Elektra Records",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg"
+   }
+  },
+  {
+   "date": "1976",
+   "cat": "uk",
+   "headline": "The great heatwave and drought",
+   "text": "One of the hottest, driest summers on record. Standpipes appear in the streets and a Minister for Drought is appointed. Then it rains.",
+   "label": "Summer 1976",
+   "id": "e051"
+  },
+  {
+   "date": "1976-01-21",
+   "cat": "aviation",
+   "headline": "Concorde enters service",
+   "text": "British Airways and Air France launch the first supersonic passenger services: London to Bahrain and Paris to Rio.",
+   "id": "e052",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/British_Airways_Concorde_G-BOAC_03.jpg?width=1280",
+    "credit": "Eduard Marmet",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg"
+   }
+  },
+  {
+   "date": "1976-04-01",
+   "cat": "tech",
+   "headline": "Apple is founded",
+   "text": "Steve Jobs, Steve Wozniak and Ronald Wayne found Apple Computer in California.",
+   "tech": true,
+   "id": "e053",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/CopsonApple1_2k_cropped.jpg?width=1280",
+    "credit": "Achim Baqué",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CopsonApple1_2k_cropped.jpg"
+   }
+  },
+  {
+   "date": "1976-04-05",
+   "cat": "politics",
+   "headline": "James Callaghan becomes Prime Minister",
+   "text": "James Callaghan succeeds Harold Wilson, who resigned unexpectedly in March.",
+   "id": "e054",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Prime_Minister_James_Callaghan_%28cropped_2%29.jpg?width=1280",
+    "credit": "Marion S. Trikosko",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_James_Callaghan_%28cropped_2%29.jpg"
+   }
+  },
+  {
+   "date": "1976-10",
+   "cat": "tech",
+   "headline": "The VHS video recorder",
+   "text": "JVC launches the VHS video cassette recorder in Japan. VHS goes on to win the format war in British homes.",
+   "tech": true,
+   "id": "e055"
+  },
+  {
+   "date": "1976-10-24",
+   "cat": "sport",
+   "headline": "James Hunt is world champion",
+   "text": "James Hunt wins the Formula One world championship by a single point in a rain-soaked Japanese Grand Prix.",
+   "id": "e056",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/J._Hunt_in_1977_%28cropped%29.jpg?width=1280",
+    "credit": "Mr.choppers",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:J._Hunt_in_1977_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "1977-04-02",
+   "cat": "sport",
+   "headline": "Red Rum's third Grand National",
+   "text": "Red Rum wins the Grand National for a record third time.",
+   "id": "e057"
+  },
+  {
+   "date": "1977-06-07",
+   "cat": "royal",
+   "headline": "The Silver Jubilee",
+   "text": "Street parties across the country celebrate the Queen's 25 years on the throne.",
+   "id": "e058",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/First_London_Silver_Jubilee_Routemaster_SRM3_%28RM1650%29_%28650_DYE%29_heritage_route_9_Trafalgar_Square_9_December_2005.jpg?width=1280",
+    "credit": "Jon Bennett",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:First_London_Silver_Jubilee_Routemaster_SRM3_%28RM1650%29_%28650_DYE%29_heritage_route_9_Trafalgar_Square_9_December_2005.jpg"
+   }
+  },
+  {
+   "date": "1977-07-01",
+   "cat": "sport",
+   "headline": "Virginia Wade wins Wimbledon",
+   "text": "Virginia Wade wins the Wimbledon women's singles in the Queen's Jubilee year.",
+   "id": "e059",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Virginia_Wade_2026.jpg?width=1280",
+    "credit": "UKinUSA",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Wade_2026.jpg"
+   }
+  },
+  {
+   "date": "1977-08-16",
+   "cat": "culture",
+   "headline": "Elvis Presley dies",
+   "text": "Elvis Presley dies at Graceland, his home in Memphis, aged 42.",
+   "sensitive": true,
+   "id": "e060",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Elvis_Presley_promoting_Jailhouse_Rock.jpg?width=1280",
+    "credit": "Metro-Goldwyn-Mayer",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg"
+   }
+  },
+  {
+   "date": "1978-05-01",
+   "cat": "everyday",
+   "headline": "The first May Day bank holiday",
+   "text": "The new Early May bank holiday is observed for the first time in England and Wales.",
+   "id": "e061"
+  },
+  {
+   "date": "1978-07-25",
+   "cat": "science",
+   "headline": "First 'test-tube baby'",
+   "text": "Louise Brown, the world's first baby conceived through IVF, is born in Oldham.",
+   "id": "e062"
+  },
+  {
+   "date": "1979-01",
+   "cat": "uk",
+   "headline": "The Winter of Discontent",
+   "text": "Widespread strikes over pay through the winter of 1978-79, with bins piling up in the streets.",
+   "id": "e063"
+  },
+  {
+   "date": "1979-05-04",
+   "cat": "politics",
+   "headline": "Margaret Thatcher becomes Prime Minister",
+   "text": "The Conservatives win the general election and Margaret Thatcher becomes Britain's first woman Prime Minister.",
+   "id": "e064",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Margaret_Thatcher_stock_portrait_%28cropped%29.jpg?width=1280",
+    "credit": "Begoon (derivative work)",
+    "licence": "Copyrighted free use",
+    "page": "https://commons.wikimedia.org/wiki/File:Margaret_Thatcher_stock_portrait_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "1979-07-01",
+   "cat": "tech",
+   "headline": "The Sony Walkman",
+   "text": "Sony launches the Walkman portable cassette player in Japan. Music goes mobile.",
+   "tech": true,
+   "id": "e065"
+  },
+  {
+   "date": "1980-05-05",
+   "cat": "uk",
+   "headline": "The Iranian Embassy siege ends",
+   "text": "The SAS storm the Iranian Embassy in London, live on television, ending a six-day siege.",
+   "id": "e066",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Zz_embassy.jpg?width=1280",
+    "credit": "Steve White",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zz_embassy.jpg"
+   }
+  },
+  {
+   "date": "1980-08-01",
+   "cat": "sport",
+   "headline": "Coe and Ovett strike gold",
+   "text": "Sebastian Coe wins 1500m gold at the Moscow Olympics, days after Steve Ovett won the 800m.",
+   "id": "e067",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg?width=1280",
+    "credit": "World Economic Forum",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg"
+   }
+  },
+  {
+   "date": "1980-12-08",
+   "cat": "culture",
+   "headline": "John Lennon is killed",
+   "text": "John Lennon is shot dead outside his New York home.",
+   "sensitive": true,
+   "id": "e068",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_%28color%29_%28cropped%29.jpg?width=1280",
+    "credit": "Bob Gruen / Capitol Records",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_%28color%29_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "1981-03-29",
+   "cat": "sport",
+   "headline": "The first London Marathon",
+   "text": "Around 7,000 runners take part in the first London Marathon.",
+   "id": "e069"
+  },
+  {
+   "date": "1981-04-04",
+   "cat": "culture",
+   "headline": "Bucks Fizz win Eurovision",
+   "text": "Bucks Fizz win Eurovision with Making Your Mind Up, complete with skirt-ripping routine.",
+   "id": "e070",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bucks_Fizz_1984.jpg?width=1280",
+    "credit": "Tuzapicabit",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bucks_Fizz_1984.jpg"
+   }
+  },
+  {
+   "date": "1981-07-21",
+   "cat": "sport",
+   "headline": "Botham's Ashes at Headingley",
+   "text": "In Leeds, England beat Australia after following on, thanks to Ian Botham's 149 not out and Bob Willis's 8 for 43.",
+   "id": "e071"
+  },
+  {
+   "date": "1981-07-29",
+   "cat": "royal",
+   "headline": "Charles and Diana marry",
+   "text": "Prince Charles marries Lady Diana Spencer at St Paul's Cathedral, watched by a global TV audience.",
+   "id": "e072",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Wedding_of_Prince_Charles_and_Lady_Diana.jpg?width=1280",
+    "credit": "United Press International",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Wedding_of_Prince_Charles_and_Lady_Diana.jpg"
+   }
+  },
+  {
+   "date": "1981-08-12",
+   "cat": "tech",
+   "headline": "The IBM Personal Computer",
+   "text": "IBM launches its Personal Computer. 'PC' enters the language.",
+   "tech": true,
+   "id": "e073"
+  },
+  {
+   "date": "1981-09-08",
+   "cat": "tv",
+   "headline": "Only Fools and Horses begins",
+   "text": "Only Fools and Horses is first shown on BBC1.",
+   "id": "e074"
+  },
+  {
+   "date": "1982-04-02",
+   "cat": "uk",
+   "headline": "The Falklands conflict",
+   "text": "Argentine forces land on the Falkland Islands. The 74-day conflict ends on 14 June. 255 British service personnel, three islanders and 649 Argentine personnel lost their lives.",
+   "sensitive": true,
+   "id": "e075",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/HMS_Invincible_Returns_From_Falklands_War.jpg?width=1280",
+    "credit": "Royal Navy / Ministry of Defence",
+    "licence": "OGL 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:HMS_Invincible_Returns_From_Falklands_War.jpg"
+   }
+  },
+  {
+   "date": "1982-04-23",
+   "cat": "tech",
+   "headline": "The ZX Spectrum",
+   "text": "Sinclair Research launches the ZX Spectrum. A generation learns to type LOAD \"\" and wait.",
+   "tech": true,
+   "id": "e076",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/ZXSpectrum48k.jpg?width=1280",
+    "credit": "Bill Bertram",
+    "licence": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:ZXSpectrum48k.jpg"
+   }
+  },
+  {
+   "date": "1982-06-21",
+   "cat": "royal",
+   "headline": "Prince William is born",
+   "text": "Prince William is born at St Mary's Hospital, Paddington.",
+   "id": "e077"
+  },
+  {
+   "date": "1982-10-11",
+   "cat": "uk",
+   "headline": "The Mary Rose is raised",
+   "text": "Henry VIII's warship the Mary Rose is lifted from the Solent after 437 years on the seabed.",
+   "id": "e078",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/AnthonyRoll-2_Mary_Rose.jpg?width=1280",
+    "credit": "Anthony Anthony (c. 1546)",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:AnthonyRoll-2_Mary_Rose.jpg"
+   }
+  },
+  {
+   "date": "1982-11-02",
+   "cat": "tv",
+   "headline": "Channel 4 launches",
+   "text": "Channel 4 goes on air. Its first programme is Countdown.",
+   "id": "e079"
+  },
+  {
+   "date": "1983-01-17",
+   "cat": "tv",
+   "headline": "Breakfast television arrives",
+   "text": "BBC1's Breakfast Time becomes Britain's first national breakfast TV programme.",
+   "id": "e080"
+  },
+  {
+   "date": "1983-01-31",
+   "cat": "everyday",
+   "headline": "Seatbelts become compulsory",
+   "text": "Wearing a seatbelt in the front of a car becomes law.",
+   "id": "e081",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Female_driver_buckling_seatbelt.jpg?width=1280",
+    "credit": "State Farm",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Female_driver_buckling_seatbelt.jpg"
+   }
+  },
+  {
+   "date": "1983-04-21",
+   "cat": "money",
+   "headline": "The £1 coin arrives",
+   "text": "The round pound coin enters circulation. The £1 note is withdrawn in 1988.",
+   "id": "e082"
+  },
+  {
+   "date": "1983-06-15",
+   "cat": "tv",
+   "headline": "Blackadder is first shown",
+   "text": "The first series of Blackadder begins on BBC1.",
+   "id": "e083"
+  },
+  {
+   "date": "1984-01-24",
+   "cat": "tech",
+   "headline": "The Apple Macintosh",
+   "text": "Apple launches the Macintosh, bringing the mouse and on-screen windows to the mainstream.",
+   "tech": true,
+   "id": "e084",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Computer_macintosh_128k%2C_1984_%28all_about_Apple_onlus%29.jpg?width=1280",
+    "credit": "Sailko",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Computer_macintosh_128k%2C_1984_%28all_about_Apple_onlus%29.jpg"
+   }
+  },
+  {
+   "date": "1984-02-14",
+   "cat": "sport",
+   "headline": "Torvill and Dean's Boléro",
+   "text": "Jayne Torvill and Christopher Dean win Olympic gold in Sarajevo with a perfect set of artistic-impression sixes.",
+   "id": "e085",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jayne_Torvill_and_Christopher_Dean_-_Dancing_on_Ice_2011.jpg?width=1280",
+    "credit": "vagueonthehow",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jayne_Torvill_and_Christopher_Dean_-_Dancing_on_Ice_2011.jpg"
+   }
+  },
+  {
+   "date": "1984-03-12",
+   "cat": "uk",
+   "headline": "The miners' strike begins",
+   "text": "The year-long miners' strike begins, one of the most bitter industrial disputes in British history.",
+   "sensitive": true,
+   "id": "e086",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Support_the_Miners_March.Camberwell_Road%2C_SE5%2C_London._1984.jpg?width=1280",
+    "credit": "sludgegulper",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Support_the_Miners_March.Camberwell_Road%2C_SE5%2C_London._1984.jpg"
+   }
+  },
+  {
+   "date": "1984-09-15",
+   "cat": "royal",
+   "headline": "Prince Harry is born",
+   "text": "Prince Harry is born at St Mary's Hospital, Paddington.",
+   "id": "e087",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Prince_Harry_Visits_Arlington_National_Cemetery_%2855476826080%29_%28cropped%29.jpg?width=1280",
+    "credit": "Flickr user 60564189@N06",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Prince_Harry_Visits_Arlington_National_Cemetery_%2855476826080%29_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "1984-12-03",
+   "cat": "culture",
+   "headline": "Band Aid",
+   "text": "Do They Know It's Christmas? by Band Aid is released and becomes the UK's best-selling single to that date.",
+   "id": "e088"
+  },
+  {
+   "date": "1985-01-01",
+   "cat": "tech",
+   "headline": "Britain's first mobile phone call",
+   "text": "Comedian Ernie Wise makes the first call on Vodafone's UK mobile network.",
+   "tech": true,
+   "id": "e089",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2007Computex_e21Forum-MartinCooper.jpg?width=1280",
+    "credit": "Rico Shen",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2007Computex_e21Forum-MartinCooper.jpg"
+   }
+  },
+  {
+   "date": "1985-01-10",
+   "cat": "everyday",
+   "headline": "The Sinclair C5",
+   "text": "Sir Clive Sinclair launches the C5 electric trike. It is not a commercial success.",
+   "id": "e090",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinclair_C5_with_high_vis_mast.jpg?width=1280",
+    "credit": "Prioryman",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sinclair_C5_with_high_vis_mast.jpg"
+   }
+  },
+  {
+   "date": "1985-02-19",
+   "cat": "tv",
+   "headline": "EastEnders begins",
+   "text": "The first episode of EastEnders is shown on BBC1.",
+   "id": "e091"
+  },
+  {
+   "date": "1985-04-28",
+   "cat": "sport",
+   "headline": "Dennis Taylor's black-ball final",
+   "text": "Dennis Taylor beats Steve Davis on the final black in the World Snooker final, watched by a record late-night BBC Two audience.",
+   "id": "e092"
+  },
+  {
+   "date": "1985-07-13",
+   "cat": "culture",
+   "headline": "Live Aid",
+   "text": "Live Aid concerts at Wembley and Philadelphia raise money for famine relief in Ethiopia, watched by an estimated 1.9 billion people.",
+   "id": "e093"
+  },
+  {
+   "date": "1986-01-28",
+   "cat": "space",
+   "headline": "The Challenger disaster",
+   "text": "The Space Shuttle Challenger breaks apart shortly after launch, killing all seven crew.",
+   "sensitive": true,
+   "id": "e094",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Challenger_explosion.jpg?width=1280",
+    "credit": "NASA",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Challenger_explosion.jpg"
+   }
+  },
+  {
+   "date": "1986-04-26",
+   "cat": "world",
+   "headline": "Chernobyl",
+   "text": "An explosion at the Chernobyl nuclear plant in Soviet Ukraine causes the world's worst nuclear accident.",
+   "sensitive": true,
+   "id": "e095",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Chernobyl_NPP_Site_Panorama_with_NSC_Construction_-_June_2013.jpg?width=1280",
+    "credit": "Ingmar Runge",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chernobyl_NPP_Site_Panorama_with_NSC_Construction_-_June_2013.jpg"
+   }
+  },
+  {
+   "date": "1986-06-22",
+   "cat": "sport",
+   "headline": "The 'Hand of God'",
+   "text": "Diego Maradona's handball and wonder goal knock England out of the World Cup in Mexico.",
+   "id": "e096"
+  },
+  {
+   "date": "1986-07-23",
+   "cat": "royal",
+   "headline": "Andrew and Sarah marry",
+   "text": "Prince Andrew marries Sarah Ferguson at Westminster Abbey.",
+   "id": "e097",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrew_Sarah_wedding_19860723.jpg?width=1280",
+    "credit": "Elke Wetzig",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Andrew_Sarah_wedding_19860723.jpg"
+   }
+  },
+  {
+   "date": "1986-10-27",
+   "cat": "money",
+   "headline": "The City's 'Big Bang'",
+   "text": "Deregulation transforms the London Stock Exchange overnight, ushering in electronic trading.",
+   "id": "e098"
+  },
+  {
+   "date": "1987-06-11",
+   "cat": "politics",
+   "headline": "Thatcher wins a third term",
+   "text": "Margaret Thatcher wins her third general election in a row.",
+   "id": "e099"
+  },
+  {
+   "date": "1987-10-16",
+   "cat": "uk",
+   "headline": "The Great Storm",
+   "text": "Hurricane-force winds sweep southern England overnight, felling an estimated 15 million trees.",
+   "id": "e100"
+  },
+  {
+   "date": "1987-10-19",
+   "cat": "money",
+   "headline": "Black Monday",
+   "text": "Stock markets crash around the world. The FTSE 100 falls by more than 10% in a day.",
+   "id": "e101"
+  },
+  {
+   "date": "1988-02-05",
+   "cat": "tv",
+   "headline": "The first Red Nose Day",
+   "text": "Comic Relief's first Red Nose Day is held, with a night of comedy on BBC1.",
+   "id": "e102"
+  },
+  {
+   "date": "1988-02-15",
+   "cat": "tv",
+   "headline": "Red Dwarf is launched",
+   "text": "Red Dwarf begins on BBC Two.",
+   "id": "e103"
+  },
+  {
+   "date": "1988-12-21",
+   "cat": "aviation",
+   "headline": "Lockerbie",
+   "text": "Pan Am Flight 103 is destroyed by a bomb over Lockerbie. 270 people are killed, 11 of them on the ground.",
+   "sensitive": true,
+   "id": "e104",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pan_Am_Flight_103._Crashed_Lockerbie%2C_Scotland%2C_21_December_1988.jpg?width=1280",
+    "credit": "Air Accidents Investigation Branch",
+    "licence": "OGL 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pan_Am_Flight_103._Crashed_Lockerbie%2C_Scotland%2C_21_December_1988.jpg"
+   }
+  },
+  {
+   "date": "1989-02-05",
+   "cat": "tech",
+   "headline": "Sky Television launches",
+   "text": "Sky Television launches four satellite channels to British homes.",
+   "tech": true,
+   "id": "e105"
+  },
+  {
+   "date": "1989-03",
+   "cat": "tech",
+   "headline": "The World Wide Web is proposed",
+   "text": "At CERN, Tim Berners-Lee writes his proposal for an information system that becomes the World Wide Web.",
+   "tech": true,
+   "id": "e106",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tim_Berners-Lee_at_the_2025_Web_Summit_%28Cropped%29.jpg?width=1280",
+    "credit": "Web Summit",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tim_Berners-Lee_at_the_2025_Web_Summit_%28Cropped%29.jpg"
+   }
+  },
+  {
+   "date": "1989-11-09",
+   "cat": "world",
+   "headline": "The Berlin Wall falls",
+   "text": "East Germany opens its border and Berliners begin tearing down the Wall that had divided the city since 1961.",
+   "id": "e107",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg?width=1280",
+    "credit": "Unknown photographer",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg"
+   }
+  },
+  {
+   "date": "1989-11-21",
+   "cat": "politics",
+   "headline": "The Commons is televised",
+   "text": "Proceedings in the House of Commons are televised for the first time.",
+   "id": "e108"
+  },
+  {
+   "date": "1990-02-11",
+   "cat": "world",
+   "headline": "Nelson Mandela is freed",
+   "text": "Nelson Mandela walks free after 27 years in prison.",
+   "id": "e109",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nelson_Mandela_1994.jpg?width=1280",
+    "credit": "John Mathew Smith / celebrity-photos.com",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg"
+   }
+  },
+  {
+   "date": "1990-05-05",
+   "cat": "leeds",
+   "headline": "Leeds win the Second Division",
+   "text": "A 1-0 win at Bournemouth, with a Lee Chapman header, wins the title and returns Leeds to the top flight after eight years.",
+   "id": "e110"
+  },
+  {
+   "date": "1990-07-04",
+   "cat": "sport",
+   "headline": "Gazza's tears at Italia 90",
+   "text": "England lose their World Cup semi-final to West Germany on penalties. Paul Gascoigne's tears become an enduring image.",
+   "id": "e111",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Gascoigne_2021.png?width=1280",
+    "credit": "James English",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paul_Gascoigne_2021.png"
+   }
+  },
+  {
+   "date": "1990-10-03",
+   "cat": "world",
+   "headline": "Germany is reunified",
+   "text": "East and West Germany become one country again.",
+   "id": "e112",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg?width=1280",
+    "credit": "Unknown photographer",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg"
+   }
+  },
+  {
+   "date": "1990-11-28",
+   "cat": "politics",
+   "headline": "John Major becomes Prime Minister",
+   "text": "Margaret Thatcher leaves Downing Street after 11 years and John Major succeeds her.",
+   "id": "e113",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Major_1993_%283%29.jpg?width=1280",
+    "credit": "White House (Clinton Administration)",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:John_Major_1993_%283%29.jpg"
+   }
+  },
+  {
+   "date": "1990-12-01",
+   "cat": "uk",
+   "headline": "The Channel Tunnel breakthrough",
+   "text": "British and French tunnellers meet beneath the Channel and shake hands through the gap.",
+   "id": "e114",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/TGV_TMST_3011-2_-_Sortie_Tunnel_sous_la_Manche_%C3%A0_Coquelles.jpg?width=1280",
+    "credit": "Billy69150",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:TGV_TMST_3011-2_-_Sortie_Tunnel_sous_la_Manche_%C3%A0_Coquelles.jpg"
+   }
+  },
+  {
+   "date": "1991-05-18",
+   "cat": "space",
+   "headline": "Helen Sharman: first Briton in space",
+   "text": "Helen Sharman launches to the Mir space station, becoming the first British astronaut.",
+   "id": "e115",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr._Helen_Sharman_%28cropped%29.jpg?width=1280",
+    "credit": "Anne-Katrin Purkiss",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dr._Helen_Sharman_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "1991-08-06",
+   "cat": "tech",
+   "headline": "The first website goes public",
+   "text": "Tim Berners-Lee makes the World Wide Web available to the public.",
+   "tech": true,
+   "id": "e116",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/NeXTcube.jpg?width=1280",
+    "credit": "Wikimedia Commons contributor",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:NeXTcube.jpg"
+   }
+  },
+  {
+   "date": "1991-12-25",
+   "cat": "world",
+   "headline": "The Soviet Union ends",
+   "text": "Mikhail Gorbachev resigns and the Soviet Union is formally dissolved.",
+   "id": "e117"
+  },
+  {
+   "date": "1992-04-26",
+   "cat": "leeds",
+   "headline": "Leeds: the last champions",
+   "text": "A 3-2 win at Sheffield United, then Manchester United's defeat at Liverpool, makes Leeds the last champions of the old First Division.",
+   "id": "e118",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Elland_Road_2023_cropped.jpg?width=1280",
+    "credit": "Arne Müseler",
+    "licence": "CC BY-SA 3.0 DE",
+    "page": "https://commons.wikimedia.org/wiki/File:Elland_Road_2023_cropped.jpg"
+   }
+  },
+  {
+   "date": "1992-08-08",
+   "cat": "leeds",
+   "headline": "Cantona hat-trick wins the Charity Shield",
+   "text": "Leeds beat Liverpool 4-3 at Wembley, with Eric Cantona scoring a hat-trick.",
+   "id": "e119"
+  },
+  {
+   "date": "1992-08-15",
+   "cat": "sport",
+   "headline": "The Premier League kicks off",
+   "text": "The first round of matches in the new FA Premier League is played.",
+   "id": "e120"
+  },
+  {
+   "date": "1992-09-16",
+   "cat": "money",
+   "headline": "Black Wednesday",
+   "text": "The UK is forced out of the European Exchange Rate Mechanism.",
+   "id": "e121"
+  },
+  {
+   "date": "1992-11-20",
+   "cat": "royal",
+   "headline": "Fire at Windsor Castle",
+   "text": "Fire badly damages Windsor Castle in what the Queen calls her 'annus horribilis'.",
+   "id": "e122",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Windsor_Castle_at_Sunset_-_Nov_2006.jpg?width=1280",
+    "credit": "Diliff",
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_at_Sunset_-_Nov_2006.jpg"
+   }
+  },
+  {
+   "date": "1992-12-03",
+   "cat": "tech",
+   "headline": "The first text message",
+   "text": "Engineer Neil Papworth sends the first SMS, 'Merry Christmas', to a Vodafone colleague's phone.",
+   "tech": true,
+   "id": "e123",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Party_SMS.jpg?width=1280",
+    "credit": "Thomas van de Weerd",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Party_SMS.jpg"
+   }
+  },
+  {
+   "date": "1993-04-30",
+   "cat": "tech",
+   "headline": "The web is made free for all",
+   "text": "CERN puts the World Wide Web software into the public domain.",
+   "tech": true,
+   "id": "e124"
+  },
+  {
+   "date": "1994-03-12",
+   "cat": "uk",
+   "headline": "First women priests in the Church of England",
+   "text": "The Church of England ordains its first women priests at Bristol Cathedral.",
+   "id": "e125"
+  },
+  {
+   "date": "1994-05-06",
+   "cat": "uk",
+   "headline": "The Channel Tunnel opens",
+   "text": "The Queen and President Mitterrand open the Channel Tunnel.",
+   "id": "e126",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Croisement_Thalys-Eurostar_Neige_en_Savoie_%28f%C3%A9vrier_2023%29.JPG?width=1280",
+    "credit": "Florian Pépellin",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Croisement_Thalys-Eurostar_Neige_en_Savoie_%28f%C3%A9vrier_2023%29.JPG"
+   }
+  },
+  {
+   "date": "1994-11-19",
+   "cat": "everyday",
+   "headline": "The first National Lottery draw",
+   "text": "The first National Lottery draw is broadcast live on BBC1.",
+   "id": "e127"
+  },
+  {
+   "date": "1995-08-14",
+   "cat": "culture",
+   "headline": "Blur v Oasis",
+   "text": "The 'Battle of Britpop': Blur's Country House and Oasis's Roll With It are released on the same day. Blur win the chart race.",
+   "id": "e128"
+  },
+  {
+   "date": "1995-09-29",
+   "cat": "tech",
+   "headline": "The PlayStation arrives in the UK",
+   "text": "Sony's PlayStation goes on sale in Britain.",
+   "tech": true,
+   "id": "e129"
+  },
+  {
+   "date": "1996-06-08",
+   "cat": "sport",
+   "headline": "Euro 96: football comes home",
+   "text": "England hosts the European Championship. Gazza scores against Scotland and England reach the semi-finals, losing to Germany on penalties.",
+   "id": "e130",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Wembley_Stadium_Twin_Towers.jpg?width=1280",
+    "credit": "Merv Payne",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wembley_Stadium_Twin_Towers.jpg"
+   }
+  },
+  {
+   "date": "1996-07-05",
+   "cat": "science",
+   "headline": "Dolly the sheep is born",
+   "text": "Dolly, the first mammal cloned from an adult cell, is born at the Roslin Institute near Edinburgh.",
+   "id": "e131"
+  },
+  {
+   "date": "1996-10-13",
+   "cat": "sport",
+   "headline": "Damon Hill is world champion",
+   "text": "Damon Hill wins the Formula One world championship, as his father Graham had done twice.",
+   "id": "e132",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Damon_Hill_at_the_Atlassian_Williams_Racing_Fan_Zone_of_2026_%28028A8241%29.jpg?width=1280",
+    "credit": "Yu Chu Chin",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Damon_Hill_at_the_Atlassian_Williams_Racing_Fan_Zone_of_2026_%28028A8241%29.jpg"
+   }
+  },
+  {
+   "date": "1996-11-01",
+   "cat": "tech",
+   "headline": "DVD arrives",
+   "text": "DVD players go on sale in Japan. Britain follows in 1998.",
+   "tech": true,
+   "id": "e133",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/DVD-R_bottom-side.jpg?width=1280",
+    "credit": "Wanted / Ochro",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:DVD-R_bottom-side.jpg"
+   }
+  },
+  {
+   "date": "1997-03-30",
+   "cat": "tv",
+   "headline": "Channel 5 launches",
+   "text": "Channel 5 launches, introduced by the Spice Girls.",
+   "id": "e134"
+  },
+  {
+   "date": "1997-05-02",
+   "cat": "politics",
+   "headline": "Tony Blair becomes Prime Minister",
+   "text": "Labour win by a landslide and Tony Blair becomes Prime Minister.",
+   "id": "e135",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tony_Blair_%282010%29.jpg?width=1280",
+    "credit": "Pavel Golovkin",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tony_Blair_%282010%29.jpg"
+   }
+  },
+  {
+   "date": "1997-06-26",
+   "cat": "culture",
+   "headline": "Harry Potter is published",
+   "text": "Harry Potter and the Philosopher's Stone is published by Bloomsbury.",
+   "id": "e136",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/J._K._Rowling_2010.jpg?width=1280",
+    "credit": "Daniel Ogren",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:J._K._Rowling_2010.jpg"
+   }
+  },
+  {
+   "date": "1997-07-01",
+   "cat": "world",
+   "headline": "Hong Kong is handed back",
+   "text": "Britain hands Hong Kong back to China.",
+   "id": "e137"
+  },
+  {
+   "date": "1997-08-31",
+   "cat": "royal",
+   "headline": "Diana, Princess of Wales, dies",
+   "text": "Diana, Princess of Wales, dies after a car crash in Paris. Her funeral is watched by millions.",
+   "sensitive": true,
+   "id": "e138",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Diana%2C_Princess_of_Wales_1997_%282%29.jpg?width=1280",
+    "credit": "John Mathew Smith / celebrity-photos.com",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Diana%2C_Princess_of_Wales_1997_%282%29.jpg"
+   }
+  },
+  {
+   "date": "1998-04-10",
+   "cat": "politics",
+   "headline": "The Good Friday Agreement",
+   "text": "The Good Friday Agreement is signed in Belfast.",
+   "id": "e139"
+  },
+  {
+   "date": "1998-09-04",
+   "cat": "tech",
+   "headline": "Google is founded",
+   "text": "Larry Page and Sergey Brin incorporate Google in California.",
+   "tech": true,
+   "id": "e140",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Google_page_brin.jpg?width=1280",
+    "credit": "Ehud Kenan",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Google_page_brin.jpg"
+   }
+  },
+  {
+   "date": "1998-10-01",
+   "cat": "tv",
+   "headline": "Digital television arrives",
+   "text": "Sky Digital launches, followed by ONdigital in November.",
+   "id": "e141"
+  },
+  {
+   "date": "1999-04-01",
+   "cat": "everyday",
+   "headline": "The minimum wage arrives",
+   "text": "The National Minimum Wage comes into force at £3.60 an hour for adults.",
+   "id": "e142"
+  },
+  {
+   "date": "1999-05-06",
+   "cat": "politics",
+   "headline": "Devolution",
+   "text": "The first elections to the Scottish Parliament and the National Assembly for Wales are held.",
+   "id": "e143",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Scottish_Parliament_Debating_Chamber_3.jpg?width=1280",
+    "credit": "Colin",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Scottish_Parliament_Debating_Chamber_3.jpg"
+   }
+  },
+  {
+   "date": "1999-08-11",
+   "cat": "science",
+   "headline": "Total eclipse",
+   "text": "A total solar eclipse is seen from Cornwall and parts of Devon.",
+   "id": "e144",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Solar_eclipse_1999_4.jpg?width=1280",
+    "credit": "Luc Viatour",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg"
+   }
+  },
+  {
+   "date": "2000-01-01",
+   "cat": "world",
+   "headline": "The new millennium",
+   "text": "Fireworks across the world welcome the year 2000. The feared 'millennium bug' causes little trouble.",
+   "id": "e145",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Countdown_1999_noch_11_Stunden_bis_zum_Jahr_2000_am_Eiffelturm_in_Paris_Foto_1999_Wolfgang_Pehlemann_Wiesbaden.jpg?width=1280",
+    "credit": "Wolfgang Pehlemann",
+    "licence": "CC BY-SA 3.0 DE",
+    "page": "https://commons.wikimedia.org/wiki/File:Countdown_1999_noch_11_Stunden_bis_zum_Jahr_2000_am_Eiffelturm_in_Paris_Foto_1999_Wolfgang_Pehlemann_Wiesbaden.jpg"
+   }
+  },
+  {
+   "date": "2000-03",
+   "cat": "uk",
+   "headline": "The London Eye opens",
+   "text": "The London Eye opens to the public.",
+   "id": "e146",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/London-Eye-2009.JPG?width=1280",
+    "credit": "Khamtran",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:London-Eye-2009.JPG"
+   }
+  },
+  {
+   "date": "2000-09-23",
+   "cat": "sport",
+   "headline": "Redgrave's fifth gold",
+   "text": "Steve Redgrave wins his fifth Olympic gold in five Games, at Sydney.",
+   "id": "e147",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Steve_Redgrave_at_Laureus_World_Sports_Awards_%28cropped%29.jpg?width=1280",
+    "credit": "Barcex",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Steve_Redgrave_at_Laureus_World_Sports_Awards_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "2001-01-15",
+   "cat": "tech",
+   "headline": "Wikipedia is launched",
+   "text": "Wikipedia goes online.",
+   "tech": true,
+   "id": "e148"
+  },
+  {
+   "date": "2001-04",
+   "cat": "leeds",
+   "headline": "Leeds in the Champions League semi-finals",
+   "text": "Leeds beat Deportivo La Coruña to reach the Champions League semi-finals, where they lose to Valencia.",
+   "id": "e149"
+  },
+  {
+   "date": "2001-09-01",
+   "cat": "sport",
+   "headline": "Germany 1 England 5",
+   "text": "Michael Owen scores a hat-trick as England win 5-1 in Munich.",
+   "id": "e150"
+  },
+  {
+   "date": "2001-09-11",
+   "cat": "world",
+   "headline": "The September 11 attacks",
+   "text": "Terrorist attacks in the United States kill nearly 3,000 people, including 67 Britons.",
+   "sensitive": true,
+   "id": "e151",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/World_Trade_Center_9-11_P9110006.jpeg?width=1280",
+    "credit": "Kenneth Gross / NIST",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:World_Trade_Center_9-11_P9110006.jpeg"
+   }
+  },
+  {
+   "date": "2001-10-23",
+   "cat": "tech",
+   "headline": "The iPod",
+   "text": "Apple introduces the iPod: '1,000 songs in your pocket'.",
+   "tech": true,
+   "id": "e152"
+  },
+  {
+   "date": "2002-01-01",
+   "cat": "money",
+   "headline": "Euro notes and coins",
+   "text": "Euro notes and coins go into circulation in 12 countries.",
+   "id": "e153",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Euro_banknotes%2C_Europa_series.png?width=1280",
+    "credit": "Bericht",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Euro_banknotes%2C_Europa_series.png"
+   }
+  },
+  {
+   "date": "2002-03-30",
+   "cat": "royal",
+   "headline": "The Queen Mother dies",
+   "text": "Queen Elizabeth the Queen Mother dies at Windsor, aged 101.",
+   "sensitive": true,
+   "id": "e154",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen_Elizabeth_the_Queen_Mother_portrait.jpg?width=1280",
+    "credit": "Richard Stone",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_the_Queen_Mother_portrait.jpg"
+   }
+  },
+  {
+   "date": "2002-06-03",
+   "cat": "royal",
+   "headline": "The Golden Jubilee",
+   "text": "Brian May plays the national anthem on the roof of Buckingham Palace at the Party at the Palace.",
+   "id": "e155"
+  },
+  {
+   "date": "2002-10-30",
+   "cat": "tv",
+   "headline": "Freeview launches",
+   "text": "Freeview brings free-to-air digital channels to homes with a set-top box.",
+   "id": "e156"
+  },
+  {
+   "date": "2003-02-17",
+   "cat": "everyday",
+   "headline": "London's congestion charge",
+   "text": "Drivers entering central London start paying a £5 daily charge.",
+   "id": "e157",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/London_CC_12_2012_5037.JPG?width=1280",
+    "credit": "Mario Roberto Durán Ortiz",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:London_CC_12_2012_5037.JPG"
+   }
+  },
+  {
+   "date": "2003-03-20",
+   "cat": "world",
+   "headline": "The Iraq War begins",
+   "text": "US and British forces invade Iraq.",
+   "sensitive": true,
+   "id": "e158",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/USMarineTankinBaghdad.jpg?width=1280",
+    "credit": "US Marine Corps",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:USMarineTankinBaghdad.jpg"
+   }
+  },
+  {
+   "date": "2003-10-24",
+   "cat": "aviation",
+   "headline": "Concorde's last flight",
+   "text": "Concorde's final commercial flight lands at Heathrow, ending 27 years of supersonic passenger travel.",
+   "id": "e159",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/British_Airways_Concorde_G-BOAC_03.jpg?width=1280",
+    "credit": "Eduard Marmet",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg"
+   }
+  },
+  {
+   "date": "2003-11-22",
+   "cat": "sport",
+   "headline": "England win the Rugby World Cup",
+   "text": "Jonny Wilkinson's extra-time drop goal beats Australia in Sydney.",
+   "id": "e160",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Telstra_Stadium_and_Acer_Arena.jpg?width=1280",
+    "credit": "Mark Pegrum",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Telstra_Stadium_and_Acer_Arena.jpg"
+   }
+  },
+  {
+   "date": "2004-02-04",
+   "cat": "tech",
+   "headline": "Facebook is launched",
+   "text": "Mark Zuckerberg launches 'TheFacebook' for Harvard students.",
+   "tech": true,
+   "id": "e161"
+  },
+  {
+   "date": "2004-05-15",
+   "cat": "tv",
+   "headline": "Strictly Come Dancing begins",
+   "text": "The first series of Strictly Come Dancing begins on BBC One.",
+   "id": "e162"
+  },
+  {
+   "date": "2004-08-28",
+   "cat": "sport",
+   "headline": "Kelly Holmes's double gold",
+   "text": "Kelly Holmes wins the 1500m in Athens, adding to her 800m gold.",
+   "id": "e163"
+  },
+  {
+   "date": "2004-12-26",
+   "cat": "world",
+   "headline": "The Indian Ocean tsunami",
+   "text": "An undersea earthquake causes a tsunami that kills more than 200,000 people around the Indian Ocean.",
+   "sensitive": true,
+   "id": "e164",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/US_Navy_050102-N-9593M-040_A_village_near_the_coast_of_Sumatra_lays_in_ruin_after_the_Tsunami_that_struck_South_East_Asia.jpg?width=1280",
+    "credit": "US Navy / Philip A. McDaniel",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:US_Navy_050102-N-9593M-040_A_village_near_the_coast_of_Sumatra_lays_in_ruin_after_the_Tsunami_that_struck_South_East_Asia.jpg"
+   }
+  },
+  {
+   "date": "2005-03-26",
+   "cat": "tv",
+   "headline": "Doctor Who returns",
+   "text": "Doctor Who returns to BBC One with Christopher Eccleston as the Doctor.",
+   "id": "e165",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Christopher_Eccleston_Photo_Op_GalaxyCon_Louisville_2019.jpg?width=1280",
+    "credit": "Super Festivals",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Christopher_Eccleston_Photo_Op_GalaxyCon_Louisville_2019.jpg"
+   }
+  },
+  {
+   "date": "2005-04-09",
+   "cat": "royal",
+   "headline": "Charles and Camilla marry",
+   "text": "Prince Charles marries Camilla Parker Bowles at Windsor Guildhall.",
+   "id": "e166"
+  },
+  {
+   "date": "2005-04-23",
+   "cat": "tech",
+   "headline": "The first YouTube video",
+   "text": "'Me at the zoo', the first video on YouTube, is uploaded.",
+   "tech": true,
+   "id": "e167"
+  },
+  {
+   "date": "2005-07-06",
+   "cat": "sport",
+   "headline": "London wins the 2012 Olympics",
+   "text": "London is chosen to host the 2012 Olympic and Paralympic Games.",
+   "id": "e168",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/15-11-05_101_Monument.jpg?width=1280",
+    "credit": "Michael Pead",
+    "licence": "CC BY-SA 2.0 UK",
+    "page": "https://commons.wikimedia.org/wiki/File:15-11-05_101_Monument.jpg"
+   }
+  },
+  {
+   "date": "2005-07-07",
+   "cat": "uk",
+   "headline": "The London bombings",
+   "text": "Bombs on three Underground trains and a bus kill 52 people in London.",
+   "sensitive": true,
+   "id": "e169",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Russell_square_ambulances.jpg?width=1280",
+    "credit": "Francis Tyers",
+    "licence": "GFDL",
+    "page": "https://commons.wikimedia.org/wiki/File:Russell_square_ambulances.jpg"
+   }
+  },
+  {
+   "date": "2005-09-12",
+   "cat": "sport",
+   "headline": "England regain the Ashes",
+   "text": "A draw at the Oval seals England's first Ashes series win since 1987.",
+   "id": "e170",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ashes_Urn.jpg?width=1280",
+    "credit": "danielgreef",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ashes_Urn.jpg"
+   }
+  },
+  {
+   "date": "2007-01-09",
+   "cat": "tech",
+   "headline": "The iPhone",
+   "text": "Steve Jobs unveils the iPhone. It goes on sale in the UK on 9 November 2007.",
+   "tech": true,
+   "id": "e171"
+  },
+  {
+   "date": "2007-06-27",
+   "cat": "politics",
+   "headline": "Gordon Brown becomes Prime Minister",
+   "text": "Gordon Brown succeeds Tony Blair.",
+   "id": "e172",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gordon_Brown_%282008%29.jpg?width=1280",
+    "credit": "HM Government",
+    "licence": "OGL 3",
+    "page": "https://commons.wikimedia.org/wiki/File:Gordon_Brown_%282008%29.jpg"
+   }
+  },
+  {
+   "date": "2007-07-01",
+   "cat": "everyday",
+   "headline": "Smoking ban in England",
+   "text": "Smoking is banned in pubs, restaurants and enclosed workplaces in England.",
+   "id": "e173"
+  },
+  {
+   "date": "2007-09-14",
+   "cat": "money",
+   "headline": "Run on Northern Rock",
+   "text": "Savers queue outside Northern Rock branches in the first run on a British bank for well over a century.",
+   "id": "e174"
+  },
+  {
+   "date": "2007-12-25",
+   "cat": "tech",
+   "headline": "BBC iPlayer: streaming TV",
+   "text": "BBC iPlayer launches, letting viewers catch up on TV online.",
+   "tech": true,
+   "id": "e175"
+  },
+  {
+   "date": "2008-03-27",
+   "cat": "aviation",
+   "headline": "Heathrow Terminal 5 opens",
+   "text": "Heathrow's Terminal 5 opens, with chaotic baggage problems in its first days.",
+   "id": "e176",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Terminal_5_at_London_Heathrow_Airport%2C_2008.jpg?width=1280",
+    "credit": "Warren Rohner",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Terminal_5_at_London_Heathrow_Airport%2C_2008.jpg"
+   }
+  },
+  {
+   "date": "2008-09-10",
+   "cat": "science",
+   "headline": "The Large Hadron Collider",
+   "text": "The world's largest particle accelerator is switched on at CERN.",
+   "id": "e177"
+  },
+  {
+   "date": "2008-09-15",
+   "cat": "money",
+   "headline": "The global financial crisis",
+   "text": "US bank Lehman Brothers collapses, deepening a worldwide financial crisis. Britain's government steps in to rescue major banks.",
+   "sensitive": true,
+   "id": "e178",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lehman_Brothers_Times_Square_by_David_Shankbone.jpg?width=1280",
+    "credit": "David Shankbone",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lehman_Brothers_Times_Square_by_David_Shankbone.jpg"
+   }
+  },
+  {
+   "date": "2008-11-04",
+   "cat": "world",
+   "headline": "Obama is elected",
+   "text": "Barack Obama is elected the first Black President of the United States.",
+   "id": "e179",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Barack_Obama.jpg?width=1280",
+    "credit": "White House / Pete Souza",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg"
+   }
+  },
+  {
+   "date": "2009-01-15",
+   "cat": "aviation",
+   "headline": "The Miracle on the Hudson",
+   "text": "Captain Chesley 'Sully' Sullenberger lands US Airways Flight 1549 on the Hudson River. All 155 on board survive.",
+   "id": "e180",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/US_Airways_Flight_1549_%28N106US%29_after_crashing_into_the_Hudson_River_%28crop_2%29.jpg?width=1280",
+    "credit": "Greg L",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:US_Airways_Flight_1549_%28N106US%29_after_crashing_into_the_Hudson_River_%28crop_2%29.jpg"
+   }
+  },
+  {
+   "date": "2010-04-03",
+   "cat": "tech",
+   "headline": "The iPad",
+   "text": "Apple's iPad goes on sale in the US. It reaches the UK in May.",
+   "tech": true,
+   "id": "e181"
+  },
+  {
+   "date": "2010-04-15",
+   "cat": "aviation",
+   "headline": "The ash cloud",
+   "text": "Ash from Iceland's Eyjafjallajökull volcano closes UK airspace for days.",
+   "id": "e182"
+  },
+  {
+   "date": "2010-05-08",
+   "cat": "leeds",
+   "headline": "Leeds promoted from League One",
+   "text": "A 2-1 win over Bristol Rovers at a packed Elland Road seals promotion to the Championship.",
+   "id": "e183"
+  },
+  {
+   "date": "2010-05-11",
+   "cat": "politics",
+   "headline": "David Cameron becomes Prime Minister",
+   "text": "David Cameron forms a coalition government with the Liberal Democrats.",
+   "id": "e184",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Cameron_Official_Portrait_2023_%28cropped%29.jpg?width=1280",
+    "credit": "Lauren Hurley / No 10 Downing Street",
+    "licence": "OGL 3",
+    "page": "https://commons.wikimedia.org/wiki/File:David_Cameron_Official_Portrait_2023_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "2011-04-29",
+   "cat": "royal",
+   "headline": "William and Catherine marry",
+   "text": "Prince William marries Catherine Middleton at Westminster Abbey.",
+   "id": "e185",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/All_smiles_Wedding_of_Prince_William_of_Wales_and_Kate_Middleton.jpg?width=1280",
+    "credit": "Robbie Dale",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:All_smiles_Wedding_of_Prince_William_of_Wales_and_Kate_Middleton.jpg"
+   }
+  },
+  {
+   "date": "2012-01-09",
+   "cat": "tech",
+   "headline": "Netflix arrives in the UK",
+   "text": "Netflix launches its streaming service in the UK and Ireland.",
+   "tech": true,
+   "id": "e186"
+  },
+  {
+   "date": "2012-06-03",
+   "cat": "royal",
+   "headline": "The Diamond Jubilee",
+   "text": "A flotilla of 1,000 boats sails down the Thames for the Queen's Diamond Jubilee.",
+   "id": "e187",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/HM_the_Queen%27s_Diamond_Jubilee_River_Pageant_in_London_MOD_45154237.jpg?width=1280",
+    "credit": "PO Phot Terry Seward / MOD",
+    "licence": "OGL 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:HM_the_Queen%27s_Diamond_Jubilee_River_Pageant_in_London_MOD_45154237.jpg"
+   }
+  },
+  {
+   "date": "2012-07-22",
+   "cat": "sport",
+   "headline": "Wiggins wins the Tour de France",
+   "text": "Bradley Wiggins becomes the first British winner of the Tour de France.",
+   "id": "e188",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2015_UEC_Track_Elite_European_Championships_158_%28cropped%29.JPG?width=1280",
+    "credit": "Nicola",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2015_UEC_Track_Elite_European_Championships_158_%28cropped%29.JPG"
+   }
+  },
+  {
+   "date": "2012-07-27",
+   "cat": "sport",
+   "headline": "London 2012",
+   "text": "Danny Boyle's opening ceremony begins the London Olympics. Team GB win 29 golds.",
+   "id": "e189",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2012_Summer_Olympics_opening_ceremony_%2811%29.jpg?width=1280",
+    "credit": "Matt Lancashire",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2012_Summer_Olympics_opening_ceremony_%2811%29.jpg"
+   }
+  },
+  {
+   "date": "2012-08-04",
+   "cat": "sport",
+   "headline": "Super Saturday",
+   "text": "Jessica Ennis, Greg Rutherford and Mo Farah win gold in 44 minutes at the Olympic Stadium.",
+   "id": "e190",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jessica_Ennis-Hill_-_240422_175644_%28cropped%29.jpg?width=1280",
+    "credit": "Barcex",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jessica_Ennis-Hill_-_240422_175644_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "2012-10-24",
+   "cat": "tv",
+   "headline": "The analogue TV switch-off is complete",
+   "text": "Northern Ireland completes the UK's switch to digital television.",
+   "id": "e191"
+  },
+  {
+   "date": "2013-07-07",
+   "cat": "sport",
+   "headline": "Andy Murray wins Wimbledon",
+   "text": "Andy Murray becomes the first British man to win the Wimbledon singles since Fred Perry in 1936.",
+   "id": "e192",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2015_Australian_Open_-_Andy_Murray_12_%28cropped%29.jpg?width=1280",
+    "credit": "Brendan Dennis",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2015_Australian_Open_-_Andy_Murray_12_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "2013-07-22",
+   "cat": "royal",
+   "headline": "Prince George is born",
+   "text": "Prince George of Cambridge is born.",
+   "id": "e193",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Trooping_the_Colour_2023_%28GovPM_41%29_crop_2.jpg?width=1280",
+    "credit": "Simon Dawson / No 10 Downing Street",
+    "licence": "OGL 3",
+    "page": "https://commons.wikimedia.org/wiki/File:Trooping_the_Colour_2023_%28GovPM_41%29_crop_2.jpg"
+   }
+  },
+  {
+   "date": "2014-03-29",
+   "cat": "uk",
+   "headline": "First same-sex marriages",
+   "text": "The first same-sex marriages take place in England and Wales.",
+   "id": "e194"
+  },
+  {
+   "date": "2014-07-05",
+   "cat": "sport",
+   "headline": "Tour de France starts in Leeds",
+   "text": "The Tour de France's Grand Départ leaves Leeds, watched by huge crowds across Yorkshire.",
+   "id": "e195"
+  },
+  {
+   "date": "2014-09-18",
+   "cat": "politics",
+   "headline": "Scotland votes to stay",
+   "text": "Scotland votes 55% to 45% to remain part of the UK.",
+   "id": "e196"
+  },
+  {
+   "date": "2015-09-09",
+   "cat": "royal",
+   "headline": "Longest-reigning monarch",
+   "text": "Queen Elizabeth II becomes the longest-reigning monarch in British history.",
+   "id": "e197",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29_%283-to-4_aspect_ratio%29.jpg?width=1280",
+    "credit": "Donald McKague",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29_%283-to-4_aspect_ratio%29.jpg"
+   }
+  },
+  {
+   "date": "2015-10-05",
+   "cat": "everyday",
+   "headline": "The 5p carrier bag charge",
+   "text": "Large shops in England start charging 5p for plastic carrier bags.",
+   "id": "e198"
+  },
+  {
+   "date": "2015-12-15",
+   "cat": "space",
+   "headline": "Tim Peake goes to space",
+   "text": "Tim Peake launches to the International Space Station, the first British ESA astronaut.",
+   "id": "e199",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Timothy_Peake%2C_official_portrait.jpg?width=1280",
+    "credit": "NASA / Robert Markowitz",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Timothy_Peake%2C_official_portrait.jpg"
+   }
+  },
+  {
+   "date": "2016-05-02",
+   "cat": "sport",
+   "headline": "Leicester City are champions",
+   "text": "5,000-1 outsiders Leicester City win the Premier League.",
+   "id": "e200",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/LCFC_lift_the_Premier_League_Trophy_%2826943755296%29_%28cropped%29.jpg?width=1280",
+    "credit": "Peter Woodentop",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LCFC_lift_the_Premier_League_Trophy_%2826943755296%29_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "2016-06-23",
+   "cat": "politics",
+   "headline": "The EU referendum",
+   "text": "The UK votes by 52% to 48% to leave the European Union.",
+   "id": "e201"
+  },
+  {
+   "date": "2016-07-13",
+   "cat": "politics",
+   "headline": "Theresa May becomes Prime Minister",
+   "text": "Theresa May succeeds David Cameron.",
+   "id": "e202",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Official_portrait_of_Baroness_May_of_Maidenhead_crop_2.jpg?width=1280",
+    "credit": "Roger Harris",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Baroness_May_of_Maidenhead_crop_2.jpg"
+   }
+  },
+  {
+   "date": "2016-09-13",
+   "cat": "money",
+   "headline": "The plastic fiver",
+   "text": "A polymer £5 note featuring Winston Churchill enters circulation.",
+   "id": "e203"
+  },
+  {
+   "date": "2017-03-28",
+   "cat": "money",
+   "headline": "The 12-sided pound coin",
+   "text": "A new 12-sided £1 coin enters circulation.",
+   "id": "e204"
+  },
+  {
+   "date": "2018-05-19",
+   "cat": "royal",
+   "headline": "Harry and Meghan marry",
+   "text": "Prince Harry marries Meghan Markle at St George's Chapel, Windsor.",
+   "id": "e205",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Prince_Harry_and_Meghan%E2%80%99s_carriage_procession_through_streets_of_Windsor_04.jpg?width=1280",
+    "credit": "Londisland",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Prince_Harry_and_Meghan%E2%80%99s_carriage_procession_through_streets_of_Windsor_04.jpg"
+   }
+  },
+  {
+   "date": "2019-07-14",
+   "cat": "sport",
+   "headline": "England win the Cricket World Cup",
+   "text": "England beat New Zealand at Lord's after a tied match and a tied super over.",
+   "id": "e206",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Englandteamcarrycwctrophy_%28cropped%29.png?width=1280",
+    "credit": "Andrew1829",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Englandteamcarrycwctrophy_%28cropped%29.png"
+   }
+  },
+  {
+   "date": "2019-07-24",
+   "cat": "politics",
+   "headline": "Boris Johnson becomes Prime Minister",
+   "text": "Boris Johnson succeeds Theresa May.",
+   "id": "e207",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Boris_Johnson_official_portrait_%28cropped%29.jpg?width=1280",
+    "credit": "Ben Shread",
+    "licence": "OGL 3",
+    "page": "https://commons.wikimedia.org/wiki/File:Boris_Johnson_official_portrait_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "2019-08-25",
+   "cat": "sport",
+   "headline": "Stokes at Headingley",
+   "text": "In Leeds, Ben Stokes's unbeaten 135 wins an Ashes Test England looked certain to lose.",
+   "id": "e208"
+  },
+  {
+   "date": "2020-01-31",
+   "cat": "politics",
+   "headline": "The UK leaves the EU",
+   "text": "The UK leaves the European Union at 11pm.",
+   "id": "e209"
+  },
+  {
+   "date": "2020-03-23",
+   "cat": "uk",
+   "headline": "Lockdown",
+   "text": "The Prime Minister tells the nation to stay at home to slow the spread of COVID-19.",
+   "sensitive": true,
+   "id": "e210",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Marylebone_Station%2C_London_UK_Empty_due_to_COVID-19_lockdown.jpg?width=1280",
+    "credit": "Kwh1050",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marylebone_Station%2C_London_UK_Empty_due_to_COVID-19_lockdown.jpg"
+   }
+  },
+  {
+   "date": "2020-07-17",
+   "cat": "leeds",
+   "headline": "Leeds are back in the Premier League",
+   "text": "After 16 years away, Marcelo Bielsa's Leeds are promoted. The Championship title follows the next day.",
+   "id": "e211",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcelo_Bielsa_2018_%28cropped%29.jpg?width=1280",
+    "credit": "Newell's Old Boys",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marcelo_Bielsa_2018_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "2020-12-08",
+   "cat": "science",
+   "headline": "The first COVID vaccination",
+   "text": "Margaret Keenan, 90, receives the world's first clinically approved COVID-19 vaccine in Coventry.",
+   "id": "e212",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vial_and_syringe_used_for_first_COVID-19_vaccination.jpg?width=1280",
+    "credit": "The wub",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vial_and_syringe_used_for_first_COVID-19_vaccination.jpg"
+   }
+  },
+  {
+   "date": "2021-04-09",
+   "cat": "royal",
+   "headline": "Prince Philip dies",
+   "text": "The Duke of Edinburgh dies at Windsor Castle, aged 99.",
+   "sensitive": true,
+   "id": "e213",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Duke_of_Edinburgh_33_Allan_Warren.jpg?width=1280",
+    "credit": "Allan Warren",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Duke_of_Edinburgh_33_Allan_Warren.jpg"
+   }
+  },
+  {
+   "date": "2021-07-11",
+   "cat": "sport",
+   "headline": "England reach the Euro 2020 final",
+   "text": "England reach their first major men's final since 1966 but lose to Italy on penalties at Wembley.",
+   "id": "e214",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/UEFA_Euro_2020_Final%2C_Wembley_Stadium.jpg?width=1280",
+    "credit": "Presidenza della Repubblica",
+    "licence": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:UEFA_Euro_2020_Final%2C_Wembley_Stadium.jpg"
+   }
+  },
+  {
+   "date": "2021-09-11",
+   "cat": "sport",
+   "headline": "Raducanu wins the US Open",
+   "text": "Emma Raducanu, 18, wins the US Open as a qualifier.",
+   "id": "e215",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Transylvania_Open_2026_-_Emma_Raducanu_vs_Greet_Minnen_6-0%2C_6-4_-_01.02.2026_%2855076013277%29_%28cropped%29.jpg?width=1280",
+    "credit": "Nuță Lucian",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Transylvania_Open_2026_-_Emma_Raducanu_vs_Greet_Minnen_6-0%2C_6-4_-_01.02.2026_%2855076013277%29_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "2022-02-24",
+   "cat": "world",
+   "headline": "Russia invades Ukraine",
+   "text": "Russia launches a full-scale invasion of Ukraine.",
+   "sensitive": true,
+   "id": "e216",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/House_on_Bohatyrska_Street_after_shelling_of_14_March_2022_%2801%29.jpg?width=1280",
+    "credit": "State Emergency Service of Ukraine (dsns.gov.ua)",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:House_on_Bohatyrska_Street_after_shelling_of_14_March_2022_%2801%29.jpg"
+   }
+  },
+  {
+   "date": "2022-06-02",
+   "cat": "royal",
+   "headline": "The Platinum Jubilee",
+   "text": "Four days of celebrations mark the Queen's 70 years on the throne.",
+   "id": "e217",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Royal_Family_Platinum_Jubilee_Balcony_Appearance_2022.jpg?width=1280",
+    "credit": "Number 10",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Family_Platinum_Jubilee_Balcony_Appearance_2022.jpg"
+   }
+  },
+  {
+   "date": "2022-07-19",
+   "cat": "uk",
+   "headline": "Britain hits 40°C",
+   "text": "A temperature of 40.3°C is recorded at Coningsby, Lincolnshire: a UK record.",
+   "id": "e218",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/UK_from_ISS_on_12_Aug_22.jpg?width=1280",
+    "credit": "NASA",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:UK_from_ISS_on_12_Aug_22.jpg"
+   }
+  },
+  {
+   "date": "2022-07-31",
+   "cat": "sport",
+   "headline": "The Lionesses win Euro 2022",
+   "text": "England beat Germany 2-1 after extra time at Wembley to win the European Championship.",
+   "id": "e219",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Euro_2022_Final_England_v_Germany_%2852254784059%29.jpg?width=1280",
+    "credit": "Daniel from Glasgow",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Euro_2022_Final_England_v_Germany_%2852254784059%29.jpg"
+   }
+  },
+  {
+   "date": "2022-09-06",
+   "cat": "politics",
+   "headline": "Liz Truss becomes Prime Minister",
+   "text": "Liz Truss succeeds Boris Johnson. She resigns after 49 days.",
+   "id": "e220",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Official_portrait_of_Liz_Truss_%283x4_cropped_b%29.jpg?width=1280",
+    "credit": "Prime Minister's Office",
+    "licence": "OGL 3",
+    "page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Liz_Truss_%283x4_cropped_b%29.jpg"
+   }
+  },
+  {
+   "date": "2022-09-08",
+   "cat": "royal",
+   "headline": "Queen Elizabeth II dies",
+   "text": "Queen Elizabeth II dies at Balmoral after 70 years on the throne. Charles III becomes King.",
+   "sensitive": true,
+   "id": "e221",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29_%283-to-4_aspect_ratio%29.jpg?width=1280",
+    "credit": "Donald McKague",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29_%283-to-4_aspect_ratio%29.jpg"
+   }
+  },
+  {
+   "date": "2022-10-25",
+   "cat": "politics",
+   "headline": "Rishi Sunak becomes Prime Minister",
+   "text": "Rishi Sunak succeeds Liz Truss.",
+   "id": "e222",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Prime_Minister_Rishi_Sunak_%28cropped%29.jpg?width=1280",
+    "credit": "Prime Minister's Office",
+    "licence": "OGL 3",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Prime_Minister_Rishi_Sunak_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "2022-11-30",
+   "cat": "tech",
+   "headline": "Generative AI goes mainstream",
+   "text": "OpenAI releases ChatGPT. Within months, AI chatbots that write, explain and create are used by millions.",
+   "tech": true,
+   "id": "e223"
+  },
+  {
+   "date": "2023-05-06",
+   "cat": "royal",
+   "headline": "The Coronation",
+   "text": "King Charles III and Queen Camilla are crowned at Westminster Abbey.",
+   "id": "e224",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2023_Coronation_Balcony.jpg?width=1280",
+    "credit": "HM Government",
+    "licence": "OGL 3",
+    "page": "https://commons.wikimedia.org/wiki/File:2023_Coronation_Balcony.jpg"
+   }
+  },
+  {
+   "date": "2024-07-05",
+   "cat": "politics",
+   "headline": "Keir Starmer becomes Prime Minister",
+   "text": "Labour win the general election by a landslide and Keir Starmer becomes Prime Minister.",
+   "id": "e225",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Prime_Minister_Keir_Starmer_Portrait_%28cropped%29.jpg?width=1280",
+    "credit": "Prime Minister's Office",
+    "licence": "OGL 3",
+    "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_Portrait_%28cropped%29.jpg"
+   }
+  },
+  {
+   "date": "2025-05-03",
+   "cat": "leeds",
+   "headline": "Leeds win the Championship",
+   "text": "Manor Solomon's stoppage-time winner at Plymouth snatches the title from Burnley on goal difference, with both clubs on 100 points.",
+   "source": "https://www.aol.com/leeds-goes-premier-league-second-153447021.html",
+   "id": "e226"
+  },
+  {
+   "date": "2025-07-27",
+   "cat": "sport",
+   "headline": "The Lionesses retain their title",
+   "text": "England beat Spain on penalties in Basel to win the European Championship again.",
+   "id": "e227",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/StJakobParkB.JPG?width=1280",
+    "credit": "Sven Scharr",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:StJakobParkB.JPG"
+   }
+  },
+  {
+   "date": "2026-07-19",
+   "cat": "sport",
+   "headline": "Spain win the 2026 World Cup",
+   "text": "Spain beat Argentina 1-0 after extra time in New Jersey, in the first 48-team World Cup.",
+   "source": "https://inside.fifa.com/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey",
+   "id": "e228",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Spain_World_Cup_Winners_Argentina_v_Spain_19_July_2026-1.jpg?width=1280",
+    "credit": "Bryan Berlin",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spain_World_Cup_Winners_Argentina_v_Spain_19_July_2026-1.jpg"
+   }
+  },
+  {
+   "date": "2026-07-20",
+   "cat": "politics",
+   "headline": "Andy Burnham becomes Prime Minister",
+   "text": "Andy Burnham succeeds Keir Starmer, becoming the seventh Prime Minister since 2016.",
+   "source": "https://www.wowt.com/2026/07/20/starmer-says-his-work-is-done-andy-burnham-prepares-take-office-uk-prime-minister/",
+   "id": "e229",
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Prime_Minister_Andy_Burnham_portrait_%28cropped%29.jpg?width=1280",
+    "credit": "Prime Minister's Office",
+    "licence": "OGL 3",
+    "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Andy_Burnham_portrait_%28cropped%29.jpg"
+   }
+  }
+ ]
+}

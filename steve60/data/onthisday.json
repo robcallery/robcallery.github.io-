@@ -1,0 +1,159 @@
+{
+ "_about": "The 'On this day: 31 December 1966' segment. Each panel becomes one screen.",
+ "panels": [
+  {
+   "title": "Who was in charge",
+   "rows": [
+    [
+     "Monarch",
+     "Queen Elizabeth II"
+    ],
+    [
+     "Prime Minister",
+     "Harold Wilson (Labour)"
+    ],
+    [
+     "US President",
+     "Lyndon B. Johnson"
+    ],
+    [
+     "World champions",
+     "England – since 30 July 1966"
+    ]
+   ]
+  },
+  {
+   "title": "Number one single",
+   "big": "Green, Green Grass of Home",
+   "sub": "Tom Jones",
+   "text": "Number one from the start of December 1966 for seven weeks: the Christmas number one, and the best-selling single of 1966.",
+   "source": "Official Charts",
+   "sourceUrl": "https://officialcharts.com/songs/tom-jones-green-green-grass-of-home"
+  },
+  {
+   "title": "England: champions of the world",
+   "big": "4–2",
+   "sub": "England v West Germany, Wembley, 30 July 1966",
+   "text": "Geoff Hurst's hat-trick won the World Cup five months before Dad was born. England were still world champions on the day he arrived."
+  },
+  {
+   "title": "On the telly",
+   "rows": [
+    [
+     "Channels",
+     "Three: BBC1, BBC2 and ITV"
+    ],
+    [
+     "Colour?",
+     "Not yet – regular colour starts on BBC Two in July 1967"
+    ],
+    [
+     "Watching",
+     "Doctor Who (Patrick Troughton had just taken over), Coronation Street, Top of the Pops, Till Death Us Do Part"
+    ],
+    [
+     "Renting",
+     "Many families rented their set: one Manchester firm raised rental from 5s to 7s a week in July 1966"
+    ]
+   ]
+  },
+  {
+   "title": "The year's news",
+   "rows": [
+    [
+     "March",
+     "Labour win the general election with a majority of 96"
+    ],
+    [
+     "March",
+     "The World Cup trophy is stolen – and found in a hedge by a dog called Pickles"
+    ],
+    [
+     "June",
+     "Barclaycard, Britain's first credit card, launches"
+    ],
+    [
+     "September",
+     "The Severn Bridge opens"
+    ],
+    [
+     "October",
+     "Aberfan: 144 people, 116 of them children, lose their lives when a colliery tip collapses onto the Welsh village"
+    ]
+   ],
+   "sensitive": true
+  },
+  {
+   "title": "What things cost",
+   "rows": [
+    [
+     "Pint of beer",
+     "about 2s (10p)"
+    ],
+    [
+     "Pint of milk",
+     "4d, delivered"
+    ],
+    [
+     "Gallon of petrol",
+     "5s to 5s 5d"
+    ],
+    [
+     "Average house",
+     "about £3,600"
+    ],
+    [
+     "19-inch black & white TV",
+     "£72 19s 6d"
+    ]
+   ],
+   "source": "PA via Yahoo News; ITV News; Retrowow"
+  },
+  {
+   "title": "On the roads",
+   "rows": [
+    [
+     "Popular cars",
+     "Mini, Ford Anglia, Austin/Morris 1100"
+    ],
+    [
+     "Brand new",
+     "The Mark II Ford Cortina, launched in October 1966"
+    ],
+    [
+     "A new Mini",
+     "around £470–£500"
+    ],
+    [
+     "Steam trains",
+     "still running on British Rail until August 1968"
+    ]
+   ]
+  },
+  {
+   "title": "Technology in 1966",
+   "rows": [
+    [
+     "Phones",
+     "Rotary dial, mostly shared or at the phone box"
+    ],
+    [
+     "Music",
+     "Vinyl singles, transistor radios"
+    ],
+    [
+     "Money",
+     "Pounds, shillings and pence – decimal is five years away"
+    ],
+    [
+     "Computers",
+     "Room-sized machines in offices and universities"
+    ],
+    [
+     "Space",
+     "Nobody has been to the Moon yet"
+    ]
+   ]
+  }
+ ]
+}

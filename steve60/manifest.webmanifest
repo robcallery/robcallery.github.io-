@@ -1,0 +1,2 @@
+{ "name": "Callery News 60", "short_name": "News 60", "start_url": "./", "display": "fullscreen", "orientation": "landscape", "background_color": "#0b1630", "theme_color": "#0b1630",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }] }

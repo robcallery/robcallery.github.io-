@@ -1,0 +1,160 @@
+{
+ "_about": "Then versus now. Each item needs a source for both figures. Different measures are labelled.",
+ "prices": [
+  {
+   "item": "Pint of beer",
+   "then": "2s (10p)",
+   "thenNote": "1966",
+   "now": "£5.34",
+   "nowNote": "average draught pint, April 2026",
+   "sources": [
+    "PA via Yahoo News (2021)",
+    "The Morning Advertiser (May 2026)"
+   ]
+  },
+  {
+   "item": "Average house price",
+   "then": "£3,620",
+   "thenNote": "1966",
+   "now": "£273,000",
+   "nowNote": "UK average, October 2026",
+   "sources": [
+    "PA via Yahoo News (2021)",
+    "ONS / HM Land Registry"
+   ]
+  },
+  {
+   "item": "Average wage",
+   "then": "£1,220 a year",
+   "thenNote": "average for men, 1966",
+   "now": "£40,911 a year",
+   "nowNote": "median full-time pay, 2026",
+   "sources": [
+    "PA via Yahoo News (2021)",
+    "ONS ASHE 2026"
+   ]
+  },
+  {
+   "item": "Pint of milk",
+   "then": "4d",
+   "thenNote": "delivered, 1966",
+   "now": "£1.65 for 4 pints",
+   "nowNote": "Tesco semi-skimmed, 2026",
+   "sources": [
+    "ITV News (2021)",
+    "Tesco / ClearScore (Sept 2026)"
+   ]
+  },
+  {
+   "item": "Loaf of bread",
+   "then": "1s 2½d",
+   "thenNote": "large sliced, Co-op, 1966",
+   "now": "£1.41",
+   "nowNote": "Warburtons 800g white, Dec 2026",
+   "sources": [
+    "Retrowow",
+    "Trolley.co.uk"
+   ]
+  },
+  {
+   "item": "Petrol",
+   "then": "5s a gallon",
+   "thenNote": "about 5½p a litre, 1966",
+   "now": "149.39p a litre",
+   "nowNote": "UK average, 14 Dec 2026",
+   "sources": [
+    "ITV News (2021)",
+    "RAC Fuel Watch"
+   ]
+  },
+  {
+   "item": "First-class stamp",
+   "then": "5d",
+   "thenNote": "when first class began, 16 Sept 1968",
+   "now": "£1.80",
+   "nowNote": "since 7 April 2026",
+   "sources": [
+    "Postal Museum",
+    "Royal Mail / MoneySavingExpert"
+   ]
+  },
+  {
+   "item": "Football ticket",
+   "then": "£3 17s",
+   "thenNote": "1966 World Cup standing ticket for 10 matches incl. the final",
+   "now": "£30",
+   "nowNote": "Premier League away-ticket cap, to 2027-28",
+   "sources": [
+    "ESPN",
+    "Premier League"
+   ]
+  },
+  {
+   "item": "New car",
+   "then": "£470",
+   "thenNote": "Austin/Morris Mini, late 1965",
+   "now": "£11,990",
+   "nowNote": "Dacia Spring, cheapest new car, 2026",
+   "sources": [
+    "Retrowow (Motor magazine)",
+    "Auto Express"
+   ]
+  },
+  {
+   "item": "Television set",
+   "then": "£72 19s 6d",
+   "thenNote": "19-inch black & white Pye, 1966",
+   "now": "£179",
+   "nowNote": "43-inch 4K smart TV, 2026",
+   "sources": [
+    "Retrowow",
+    "Choose.co.uk"
+   ]
+  }
+ ],
+ "comparisons": [
+  {
+   "item": "UK population",
+   "then": "54.6 million",
+   "thenNote": "1966",
+   "now": "69.6 million",
+   "nowNote": "mid-2026, provisional",
+   "sources": [
+    "World Bank via FRED",
+    "ONS"
+   ]
+  },
+  {
+   "item": "TV channels",
+   "then": "3",
+   "thenNote": "BBC1, BBC2, ITV – black and white",
+   "now": "Hundreds",
+   "nowNote": "plus on-demand streaming",
+   "sources": []
+  },
+  {
+   "item": "Technology at home",
+   "then": "Rotary phone, radiogram, telly",
+   "thenNote": "",
+   "now": "Smartphone, broadband, smart speakers, AI",
+   "nowNote": "",
+   "sources": []
+  },
+  {
+   "item": "Getting about",
+   "then": "Steam trains, no Channel Tunnel, Concorde not yet flown",
+   "thenNote": "",
+   "now": "Electric cars, Eurostar to Paris, low-cost flights",
+   "nowNote": "",
+   "sources": []
+  },
+  {
+   "item": "Holidays",
+   "then": "British seaside and holiday camps; package trips to Spain just taking off",
+   "thenNote": "",
+   "now": "Spain the favourite, plus long-haul and city breaks",
+   "nowNote": "",
+   "sources": []
+  }
+ ]
+}
