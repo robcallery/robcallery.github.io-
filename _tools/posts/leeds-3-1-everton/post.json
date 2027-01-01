@@ -1,0 +1,101 @@
+{
+ "date": "2027-01-01",
+ "competition": "Premier League",
+ "season": "26/27",
+ "matchday": 19,
+ "venue": "Elland Road",
+ "attendance": "37,060",
+ "kind": "home",
+ "home": {
+  "name": "Leeds United",
+  "short": "LEE",
+  "kit": [
+   "plain",
+   "#ffffff",
+   "#1d428a",
+   "#ffcd00"
+  ]
+ },
+ "away": {
+  "name": "Everton",
+  "short": "EVE",
+  "kit": [
+   "plain",
+   "#1b458f",
+   "#ffffff",
+   "#ffffff"
+  ]
+ },
+ "score": [
+  3,
+  1
+ ],
+ "scorers": "Okafor 9', Longstaff 24', Calvert-Lewin 45+1' · Alcaraz 80'",
+ "slug": "leeds-3-1-everton-2027-01-01",
+ "stats": [
+  [
+   "Possession",
+   "55%",
+   "45%"
+  ],
+  [
+   "Shots",
+   14,
+   8
+  ],
+  [
+   "Box touches",
+   24,
+   12
+  ],
+  [
+   "xG",
+   2.41,
+   0.68
+  ]
+ ],
+ "teaser": "Okafor, Longstaff and Calvert-Lewin against his old club: Leeds start 2027 with another win under the Elland Road lights.",
+ "description": "Leeds United 3–1 Everton at Elland Road on New Year's Day: Okafor, Longstaff and Dominic Calvert-Lewin score before Alcaraz pulls one back late.",
+ "star": {
+  "first": "Ao",
+  "last": "Tanaka",
+  "pos": "Midfielder",
+  "stats": [
+   [
+    "Assists",
+    "1"
+   ],
+   [
+    "Set up",
+    "24'"
+   ],
+   [
+    "Result",
+    "3–1"
+   ]
+  ],
+  "line": "Energy, composure and the assist for Longstaff's goal.",
+  "big": "1",
+  "caption": "Assist"
+ },
+ "sources": [
+  [
+   "FotMob: Leeds United 3-1 Everton",
+   "https://www.fotmob.com/en-GB/matches/leeds-united-vs-everton/2fdf72"
+  ],
+  [
+   "Sky Sports: Leeds United vs Everton",
+   "https://www.skysports.com/football/leeds-united-vs-everton/teams/4698429843558961232"
+  ],
+  [
+   "ESPN: Leeds v Everton",
+   "https://www.espn.co.uk/football/match/_/gameId/401879182"
+  ]
+ ],
+ "board": [
+  "NEW YEAR",
+  "SAME LEEDS",
+  "LEE 3–1 EVE"
+ ],
+ "hub_kick": "Leeds United"
+}
